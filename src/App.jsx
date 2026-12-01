@@ -61,9 +61,9 @@ function getHistory() {
 }
 
 export default function App() {
-  // A test in progress is saved in the browser and resumed after a refresh.
+  // A test in progress is saved in the browser; the home screen offers to resume it.
   const [saved] = useState(getSession);
-  const [screen, setScreen] = useState(saved ? "quiz" : "home");
+  const [screen, setScreen] = useState("home");
   const [course, setCourse] = useState(saved?.course || courses[0]?.code || "");
   const [level, setLevel] = useState(saved?.level || "easy");
   const [minutes, setMinutes] = useState(saved?.minutes ?? 60);
