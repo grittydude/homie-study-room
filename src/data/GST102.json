@@ -1,0 +1,2886 @@
+{
+ "code": "GST102",
+ "title": "Use of English and Communication Skills II",
+ "questions": [
+  {
+   "difficulty": "easy",
+   "question": "A piece of writing unified by a central, controlling idea is a:",
+   "options": [
+    "Paragraph",
+    "Sentence",
+    "Clause",
+    "Phrase"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The central idea is the topic of the paragraph."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The sentence that expresses the central idea of a paragraph is the:",
+   "options": [
+    "Topic sentence",
+    "Concluding sentence",
+    "Transitional sentence",
+    "Supporting sentence"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It may be a statement, a generalisation or a problem."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Where is the topic sentence most frequently found?",
+   "options": [
+    "At the beginning of the paragraph",
+    "Always at the end",
+    "Never in the paragraph",
+    "In the title"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It can also come at the end or in the middle, or be implied."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Words like 'firstly', 'moreover' and 'similarly' that link sentences are called:",
+   "options": [
+    "Transitional devices",
+    "Topic sentences",
+    "Relative clauses",
+    "Glossaries"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They act like signposts in a paragraph."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Therefore', 'consequently' and 'hence' are transitional devices that express:",
+   "options": [
+    "Result",
+    "Contrast",
+    "Addition",
+    "Time"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They show a result."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'However', 'nevertheless' and 'on the other hand' express:",
+   "options": [
+    "Contrast",
+    "Result",
+    "Sequence",
+    "Example"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Contrast devices."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Moreover', 'furthermore' and 'in addition' express:",
+   "options": [
+    "Addition",
+    "Contrast",
+    "Comparison",
+    "Time"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Addition devices."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'For example' and 'for instance' are used to:",
+   "options": [
+    "Give examples",
+    "Express contrast",
+    "Indicate time",
+    "Express result"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Also used to introduce illustrations."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Developing a paragraph by giving examples is called:",
+   "options": [
+    "Illustration",
+    "Description",
+    "Definition",
+    "Contrast"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: One of the easiest ways to develop a topic."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A paragraph that creates a word picture of a person, place or object uses:",
+   "options": [
+    "Description",
+    "Cause and effect",
+    "Definition",
+    "Comparison"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: It is concerned with detail."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A paragraph explaining 'Why did it happen?' is developed by:",
+   "options": [
+    "Cause and effect",
+    "Description",
+    "Illustration",
+    "Definition"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: E.g. the causes of erosion."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The simplest way to define a term is by:",
+   "options": [
+    "Giving a synonym or placing it in a general class",
+    "Writing an essay",
+    "Drawing a picture",
+    "Using a transitional device"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Such definitions are formal, like dictionaries."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which relative pronoun is used ONLY for things?",
+   "options": [
+    "Which",
+    "Who",
+    "Whom",
+    "Whose"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: 'That' can refer to persons or things."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In formal letters, contracted forms like 'meeting'll' are:",
+   "options": [
+    "Generally avoided",
+    "Preferred",
+    "Compulsory",
+    "Used in the title"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Write 'The meeting will commence at 4 p.m.'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "In a formal letter, the writer's address goes in the:",
+   "options": [
+    "Top right-hand corner",
+    "Bottom left corner",
+    "Centre of the page",
+    "After the signature"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Don't put your name above it."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Complimentary closes like 'Yours sincerely' are always followed by a:",
+   "options": [
+    "Comma",
+    "Full stop",
+    "Colon",
+    "Semicolon"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Then the typed name four spaces below."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A letter replying to a letter of complaint is technically called a(n):",
+   "options": [
+    "Adjustment letter",
+    "Application letter",
+    "Covering letter",
+    "Circular"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: First investigate what happened."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When writing a letter of complaint, you should NOT:",
+   "options": [
+    "Apologise for complaining",
+    "State facts accurately",
+    "Be polite but firm",
+    "Write promptly"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: Apologising weakens your case."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Paragraph division also prevents boredom because it:",
+   "options": [
+    "Provides a physical break on the page",
+    "Shortens the essay",
+    "Adds pictures",
+    "Removes topic sentences"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Paragraphs introduce new ideas to develop the theme."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Could you please send me some information...' is an example of the language of a:",
+   "options": [
+    "Letter of request",
+    "Letter of complaint",
+    "Adjustment letter",
+    "Report"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: There are several ways to make requests."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What is the advantage of placing the topic sentence at the end of a paragraph?",
+   "options": [
+    "All sentences build up to it, so the conclusion is more effective",
+    "It is easier to write",
+    "The reader knows the idea at once",
+    "It removes the need for coherence"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: But it is a more difficult skill."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why does beginning with a topic sentence help both writer and reader?",
+   "options": [
+    "The writer relates every sentence to it; the reader knows at once what the paragraph is about",
+    "It makes the paragraph shorter",
+    "It removes the need for examples",
+    "It is a grammar rule"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It promotes unity."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A paragraph is said to have 'unity' when:",
+   "options": [
+    "Every sentence contributes to the central idea",
+    "It has many topics",
+    "It is very long",
+    "It has no topic sentence"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Irrelevant details should be left out."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A coherent paragraph is one where:",
+   "options": [
+    "The writer leads the reader logically and smoothly from one idea to the next",
+    "Every sentence starts with 'and'",
+    "There are no examples",
+    "Ideas are randomly ordered"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Each sentence logically leads to the next."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'First, second, then, next, finally' are transitional devices that express:",
+   "options": [
+    "Sequence",
+    "Addition",
+    "Contrast",
+    "Result"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Time devices include now, later and meanwhile."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'Similarly' and 'likewise' express:",
+   "options": [
+    "Comparison",
+    "Contrast",
+    "Result",
+    "Time"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: In the example, 'similarly' links macaques and baboons."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which method of paragraph development involves a second topic?",
+   "options": [
+    "Comparison and contrast",
+    "Illustration",
+    "Description",
+    "Definition"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: The others stay strictly within one topic."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Good descriptions usually progress:",
+   "options": [
+    "From the general to the more specific",
+    "From the specific to the general",
+    "Randomly",
+    "From the end to the beginning"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Begin with the general appearance."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When several parallel causes contribute to one result, a good strategy is to:",
+   "options": [
+    "Begin with the least important cause and end with the most important",
+    "List the most important first only",
+    "Mention just one cause",
+    "Ignore the minor causes"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: The erosion example ends with water as the greatest cause."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the erosion paragraph, the greatest cause of erosion is:",
+   "options": [
+    "The action of water on rocks",
+    "Glaciers",
+    "Frost",
+    "Strong winds"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Softening by water is called weathering."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Definitions of abstract concepts like 'freedom' or 'democracy' usually need:",
+   "options": [
+    "Extended definitions with specific examples",
+    "A single synonym",
+    "No definition",
+    "A dictionary entry only"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Add uses, parts, examples and similarities."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A defining relative clause is:",
+   "options": [
+    "Never separated from its noun by commas",
+    "Always set off by commas",
+    "Optional to the sentence's meaning",
+    "A type of main clause"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: It specifies the noun and is essential."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which grammatical structure is more common in formal writing?",
+   "options": [
+    "The passive voice and 'it' as an impersonal subject",
+    "Phrasal verbs",
+    "Contractions",
+    "Slang"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: e.g. 'It is suggested that candidates...'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "In formal written language, the writer generally avoids:",
+   "options": [
+    "Referring directly to himself or readers with I, you, we",
+    "Complete sentences",
+    "Paragraphs",
+    "Punctuation"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: This makes it impersonal."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which sentence is the most formal?",
+   "options": [
+    "On his father's demise, Mr Ramesh Chandra was obliged to seek employment.",
+    "When his father died, Ramesh had to look for a job.",
+    "After his father's death, Ramesh had to find a job.",
+    "Ramesh's dad died so he got a job."
+   ],
+   "answer": 0,
+   "explanation": "M1U4: There are degrees of formality."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Topics too complex for a normal formal letter are usually made the subject of:",
+   "options": [
+    "Reports",
+    "Postcards",
+    "Telegrams",
+    "Informal letters"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: A covering letter may accompany the report."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In general, which voice has a friendlier, more courteous tone in letters?",
+   "options": [
+    "The active voice",
+    "The passive voice",
+    "The interrogative",
+    "The imperative"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: The passive tends to sound impersonal."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A woman without a professional title who has not stated a preference should be addressed as:",
+   "options": [
+    "Ms",
+    "Miss",
+    "Mrs",
+    "Madam only"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Honour her preference if she states one."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Delay in sending a letter of complaint is unwise because:",
+   "options": [
+    "It weakens your case and people may forget the details",
+    "Complaints expire legally",
+    "It is rude",
+    "Post offices close"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: Do not delay."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In an adjustment letter, the first thing to do is:",
+   "options": [
+    "Acknowledge receipt, thank the person and apologise immediately",
+    "Blame the customer",
+    "Ask for payment",
+    "Ignore the complaint"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: Then explain and state the remedy."
+  },
+  {
+   "difficulty": "hard",
+   "question": "What is wrong with 'I am very sorry to bring this up...' at the start of a complaint letter?",
+   "options": [
+    "It weakens the case; you should come directly to the point",
+    "It is too rude",
+    "It is too informal",
+    "It is grammatically wrong"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: There is no need to apologise when complaining."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When replying to an unjustified complaint, you should be:",
+   "options": [
+    "Firm but polite",
+    "Rude and dismissive",
+    "Apologetic and accept all blame",
+    "Silent"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: E.g. offering to charge only for parts as a goodwill gesture."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which of these is a coherence technique?",
+   "options": [
+    "Using transitional devices between sentences",
+    "Adding unrelated details",
+    "Repeating the topic sentence in every line",
+    "Removing examples"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Logical order is another."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the porpoise paragraph, the writer describes the subject:",
+   "options": [
+    "Without specifically mentioning the author's feelings, moving from general to specific details",
+    "Using only feelings",
+    "With a list of causes",
+    "By comparing it with the moon"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: It creates an accurate word picture."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT a guideline for developing a paragraph by illustration?",
+   "options": [
+    "Use as few examples as possible",
+    "There should be enough examples to support your point",
+    "Each example should relate logically to the main idea",
+    "Examples should represent a reasonable cross-section"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Each example should also be developed with details."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In a chain of cause and effect where A causes B and B causes C, B is:",
+   "options": [
+    "Both a consequence of A and a cause of C",
+    "Only a cause",
+    "Only an effect",
+    "Irrelevant"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: The sun paragraph illustrates this."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The earthquake paragraph illustrates developing a paragraph by:",
+   "options": [
+    "Listing effects",
+    "Listing causes",
+    "Definition",
+    "Comparison"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: It sums up with statistics (Lisbon 1755, Peru 1970)."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The hierarchy paragraph comparing people and monkeys is organised by:",
+   "options": [
+    "Discussing one subject, then comparing it with the other",
+    "Alternating point by point only",
+    "Listing causes",
+    "Definition"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Its topic sentence links order and discipline to hierarchy."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the three purposes of comparison and contrast?",
+   "options": [
+    "To hide the differences between two things",
+    "To point out distinctions to give information",
+    "To clarify the unfamiliar by comparison with the familiar",
+    "To show the superiority of one thing over another"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: These are the three basic purposes."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Choose the correct relative pronoun: 'Mammals are a class of animals ____ young are fed on the mother's milk.'",
+   "options": [
+    "whose",
+    "which",
+    "who",
+    "whom"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: 'Whose' is possessive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Choose the correct relative pronoun: 'Darwin was the person ____ wrote The Origin of Species.'",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: 'Who' is used for persons as subject."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which pair shows a formal versus an informal question?",
+   "options": [
+    "'In which street do you live?' versus 'Which street d'you live in?'",
+    "'Where are you?' versus 'Where you dey?'",
+    "'Hello' versus 'Hi'",
+    "'Thanks' versus 'Thank you'"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Preposition placement distinguishes formality."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why was the first watch-company letter in the course judged poorly organised?",
+   "options": [
+    "It had unnecessary, distracting details instead of clear, precise points",
+    "It was too short",
+    "It had no salutation",
+    "It was handwritten"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: The rewrite was brief and pointed."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which phrase should you AVOID in a modern business letter?",
+   "options": [
+    "'Be advised that...'",
+    "'Thank you for your enquiry'",
+    "'Please let us know'",
+    "'We look forward to hearing from you'"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Avoid outdated jargon like 'of the 7th instant'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's three-part plan for organising a formal letter is:",
+   "options": [
+    "Say why you're writing, highlight the important facts, say what you want the reader to do",
+    "Greet, chat, close",
+    "Complain, threaten, sign",
+    "Introduce, argue, apologise"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: After an outline and a rough draft."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'Re:' at the top of a letter's title indicates that the letter:",
+   "options": [
+    "Replies to a former letter, discussion or issue",
+    "Is a request",
+    "Is confidential",
+    "Is informal"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: All formal letters should have a title."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Where is additional information such as 'Enclosure' or 'cc' placed in a formal letter?",
+   "options": [
+    "On the left, two spaces below the complimentary close",
+    "At the top right",
+    "In the salutation",
+    "Before the date"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: It shows enclosures or copies sent."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's advice on formal style in formal letters is:",
+   "options": [
+    "Keep the form, but avoid sounding stilted or pompous; appear natural and friendly",
+    "Use the most formal language possible",
+    "Use slang to sound friendly",
+    "Use legal jargon throughout"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Formality has degrees."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is the best opening of a complaint about a faded T-shirt?",
+   "options": [
+    "'I bought a T-shirt from your shop last week. The cash memo no. is 6234. After the first wash it faded and lost its shape.'",
+    "'With great reluctance I bring it to your notice...'",
+    "'I must bring it to your attention... This has shocked me very much indeed.'",
+    "'I am very sorry to bother you...'"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: It is factual and direct, and gives details."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When using 'also' in a letter of request, the writer is:",
+   "options": [
+    "Making a second request or asking for more information",
+    "Complaining",
+    "Closing the letter",
+    "Apologising"
+   ],
+   "answer": 0,
+   "explanation": "M1U5: e.g. 'I would be grateful if you could also enclose...'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "A short written account of your education and past employment is a:",
+   "options": [
+    "Curriculum vitae",
+    "Letter of request",
+    "Report",
+    "Summary"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It is sent with a letter of application."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The personal covering letter sent with a curriculum vitae is the:",
+   "options": [
+    "Letter of application",
+    "Letter of complaint",
+    "Adjustment letter",
+    "Order letter"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Treat the two as inseparable."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The main aim of a letter of application is to get:",
+   "options": [
+    "An interview",
+    "A salary",
+    "A refund",
+    "A complaint resolved"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It should give convincing reasons to meet you."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A letter of application should ideally be:",
+   "options": [
+    "One page",
+    "Five pages",
+    "Handwritten on lined paper",
+    "Without a salutation"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It should achieve three objectives in one page."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How soon should you write a letter accepting a job offer?",
+   "options": [
+    "As soon as possible, certainly within a week",
+    "After a month",
+    "Only after resuming work",
+    "Never in writing"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It should be brief."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When you decline a job offer, your letter should be:",
+   "options": [
+    "Tactful and courteous",
+    "Rude",
+    "Very long",
+    "Unsigned"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Part company as friends."
+  },
+  {
+   "difficulty": "easy",
+   "question": "An order letter must be:",
+   "options": [
+    "Specific and complete",
+    "Vague",
+    "Emotional",
+    "Very long"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Give the exact name, part number, size, style, colour and quantity."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A report is defined as an organised, factual and ______ presentation of information.",
+   "options": [
+    "Objective",
+    "Emotional",
+    "Fictional",
+    "Subjective"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Not influenced by personal feelings."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The three main parts of a report are:",
+   "options": [
+    "Introduction, body and conclusion",
+    "Title, date and signature",
+    "Salutation, body and close",
+    "Aim, apparatus and graph"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Plan an outline first."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Language full of special words known only to a certain group is called:",
+   "options": [
+    "Jargon",
+    "Ambiguity",
+    "Synonym",
+    "Slang"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Avoid it for non-specialist readers."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When a word or sentence can be understood in more than one way, it is:",
+   "options": [
+    "Ambiguous",
+    "Concise",
+    "Objective",
+    "Formal"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Avoid ambiguity to be clear."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In experiment reports, which voice is more suitable?",
+   "options": [
+    "The passive voice",
+    "The active voice",
+    "The imperative",
+    "The interrogative"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: e.g. 'The apparatus is set up...'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the chemistry experiment, hydrogen gas is prepared by the action of dilute sulphuric acid on:",
+   "options": [
+    "Granulated zinc",
+    "Copper",
+    "Iron filings",
+    "Magnesium oxide"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The gas is collected by displacement of water."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which illustrations are best for displaying mathematical data in compact form?",
+   "options": [
+    "Tables",
+    "Maps",
+    "Drawings",
+    "Photographs"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Graphs show trends; maps show geographical distribution."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Maps are used in reports to show:",
+   "options": [
+    "Geographical distribution of data",
+    "Trends over time",
+    "Apparatus set-up",
+    "Compact numbers"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Each illustration has its purpose."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Summarising mainly involves separating:",
+   "options": [
+    "Essential from non-essential ideas",
+    "Nouns from verbs",
+    "Long from short words",
+    "Fact from fiction"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Details are lost in summaries."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In a summary, repeated ideas should be:",
+   "options": [
+    "Removed",
+    "Doubled",
+    "Underlined",
+    "Kept in full"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Remove repetition and restatement."
+  },
+  {
+   "difficulty": "easy",
+   "question": "IPM in the summary passage stands for:",
+   "options": [
+    "Integrated Pest Management",
+    "International Plant Monitoring",
+    "Insect Prevention Method",
+    "Integrated Plant Medicine"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: It combines several pest-control methods."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to the course, the first step in summarising a passage paragraph by paragraph is to:",
+   "options": [
+    "Isolate the main point(s) in each paragraph",
+    "Count the words",
+    "Copy the first sentence",
+    "Add your opinion"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Then put them together and check for repetition."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The jojoba plant grows wild in the dry regions of:",
+   "options": [
+    "The south-western United States and northern Mexico",
+    "West Africa",
+    "Northern Europe",
+    "India"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Its fruit is 40-60% liquid wax."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is NOT one of the three things a letter of application must do?",
+   "options": [
+    "Explain your family background",
+    "Catch the reader's attention favourably",
+    "Convince the reader you are qualified",
+    "Ask for an interview"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Achieve all three in one page."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why should you identify the advertised job by title and source?",
+   "options": [
+    "The organisation may have advertised several jobs at once",
+    "It is required by law",
+    "It shortens the letter",
+    "It shows you read newspapers"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Otherwise you confuse the reader."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How does a covering letter differ from a curriculum vitae?",
+   "options": [
+    "The CV presents facts; the letter interprets them for a specific job",
+    "They are identical",
+    "The letter lists only education",
+    "The CV asks for the interview"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: The letter shows your ability to select and organise information."
+  },
+  {
+   "difficulty": "medium",
+   "question": "If you are entering a new field without experience, the course advises you to:",
+   "options": [
+    "Admit it frankly and give persuasive reasons for the change",
+    "Hide it",
+    "Exaggerate your experience",
+    "Not apply"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Show keen interest in the new area."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is the best way to request an interview?",
+   "options": [
+    "'I will appreciate an opportunity to talk to you in person... and will be available at your convenience.'",
+    "'I hope my letter receives your kind favour...'",
+    "'I am sure you will see I am best qualified.'",
+    "'Give me the job.'"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Be polite but direct; don't beg or demand."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When placing an order on an official order form, you should always send it with a:",
+   "options": [
+    "Covering letter",
+    "Curriculum vitae",
+    "Complaint",
+    "Report"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It lets you confirm the terms agreed."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why should an order letter advise how goods are to be packed and sent?",
+   "options": [
+    "If goods arrive late or damaged, the letter is evidence of your instructions",
+    "To save paper",
+    "To impress the supplier",
+    "It is not necessary"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: E.g. fragile crockery packed in crates."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A letter of complaint about a bill should be addressed to the:",
+   "options": [
+    "Accounts Officer",
+    "Chairman",
+    "Gatekeeper",
+    "Customers"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Address the appropriate person."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Letters of request asking an organisation to solve a problem are organised as:",
+   "options": [
+    "State the problem, request a solution with details, ask for immediate action",
+    "Apologise, complain, threaten",
+    "Greet, chat, close",
+    "Thank, praise, sign"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: E.g. the request for better bus service."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is the correct order of stages in planning a report?",
+   "options": [
+    "Ask questions and gather material with notes, prepare an outline, then decide the language",
+    "Write first, then outline",
+    "Choose the language, then the topic",
+    "Write the conclusion first"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Notes mean you needn't rely on memory."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is NOT one of the language rules for reports?",
+   "options": [
+    "Use jargon to impress readers",
+    "Be clear",
+    "Be simple and brief",
+    "Avoid repetition"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Write to communicate, not to impress or mystify."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In an accident report, the beginning should state:",
+   "options": [
+    "The nature of the accident, injuries or damage, and the precise time, date and place",
+    "Your opinion of the victims",
+    "A poem",
+    "Only the conclusion"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also give witnesses and sources."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What caused the Lokoja fire in the course's report?",
+   "options": [
+    "An electrical short-circuit on the fifth floor",
+    "Arson",
+    "Lightning",
+    "A gas explosion"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Safety precautions had been neglected."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Experimentation is described as:",
+   "options": [
+    "Observation carried out under specific conditions",
+    "Guessing results",
+    "Reading textbooks",
+    "Writing summaries"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Eliminate outside influences."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How was the gas confirmed to be hydrogen in the course's experiment?",
+   "options": [
+    "It was colourless, odourless, combustible and lighter than air",
+    "It was green",
+    "It extinguished a splint",
+    "It smelled of eggs"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: A lighted splinter made it burn at the jar's mouth."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the Nile summary, which clause could be removed because it only gives further information?",
+   "options": [
+    "'when the melting snows and the rains on the mountains far to the south swell its tributaries'",
+    "'The great river Nile flows'",
+    "'in the first half of the year'",
+    "'but later on the Nile overflows'"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: The main statement must remain."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why could 'in the first half of the year' NOT be removed from the Nile sentence?",
+   "options": [
+    "It contrasts with 'but later on', which the sentence needs",
+    "It is the subject",
+    "It is a proper noun",
+    "It is repeated"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Removing it destroys the meaning."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the Nile passage, 'stone implements, flint and copper' were condensed by:",
+   "options": [
+    "Writing a generalisation: 'They learnt the art of tool-making...'",
+    "Deleting the sentence",
+    "Listing more examples",
+    "Adding dates"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: A generalisation covers the examples."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the IPM passage, sentence 1 states the problem. Sentences 4 and 5 state:",
+   "options": [
+    "The solution (Integrated Pest Management)",
+    "An example",
+    "A repetition",
+    "An irrelevant detail"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: The rest of the passage expands the solution."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why was 'The U.N.' abbreviated but 'Environmental Programme' kept in full?",
+   "options": [
+    "The UN is well known by its initials; its Environment Programme is not",
+    "To save space only",
+    "It is a rule for all names",
+    "By mistake"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Abbreviate only what readers will recognise."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which phrase is too weak for requesting an interview, according to the course?",
+   "options": [
+    "'I hope that my letter receives your kind favour and you will give me a chance...'",
+    "'I will appreciate an opportunity to talk to you in person.'",
+    "'Could you fix an interview to discuss my qualifications?'",
+    "'I will be happy to meet you at your convenience.'"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It sounds like begging."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The last paragraph of a letter of application is also the place to state:",
+   "options": [
+    "Restrictions on your availability and how to contact you",
+    "Your salary demands",
+    "Your complaints about your current employer",
+    "Your family history"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: E.g. 'With a week's notice I can travel to Abuja.'"
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why must a letter refusing a job offer be tactful?",
+   "options": [
+    "The employer invested time, chose you and may have to redo work",
+    "It is legally required",
+    "To get a better offer",
+    "Because refusal is illegal"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Give honest, sincere reasons."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In an order letter, why re-read and check price calculations?",
+   "options": [
+    "Even a misplaced decimal point can cause a serious error",
+    "Suppliers can't read",
+    "It is a legal requirement",
+    "To make it longer"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Be accurate."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which should NOT be included in an order letter?",
+   "options": [
+    "Why you need the items and who will use them",
+    "Quantity of each item",
+    "Exact name and part number",
+    "Delivery date required"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Don't clutter the letter."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When writing a letter of complaint to authorities, if you have complained before you should:",
+   "options": [
+    "Say so in your letter",
+    "Hide it",
+    "Write to a different office",
+    "Not complain again"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Also end forcefully and suggest a solution."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When writing letters of instruction (e.g. change of address), the two key points are:",
+   "options": [
+    "Give essential information clearly and completely, and leave a clear understanding of what you expect",
+    "Be emotional and long",
+    "Use jargon and abbreviations",
+    "Avoid giving the new address"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: E.g. the Vanguard subscription example."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence shows needless repetition that should be fixed in a report?",
+   "options": [
+    "'This narration is narrated by a narrator who we cannot completely believe.'",
+    "'The fire was extinguished at 3.30 p.m.'",
+    "'The gas is colourless.'",
+    "'Three persons were killed.'"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Use synonyms or rewrite."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the course's types of report?",
+   "options": [
+    "Reports on dreams",
+    "Reports on events",
+    "Reports on interviews",
+    "Reports on surveys"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also reports on meetings and on tests and experiments."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which feature is NOT typical of an experiment report?",
+   "options": [
+    "Personal feelings of the experimenter",
+    "Impersonal language without I or we",
+    "Systematic, logical pattern",
+    "Clearly labelled diagrams"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Experiment reports are objective."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Before planning an experiment, you should:",
+   "options": [
+    "Understand the problem and related theory, and formulate a hypothesis",
+    "Write the conclusion",
+    "Buy new apparatus",
+    "Ask a friend for results"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Know clearly what is to be tested."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In a lab notebook, you should record:",
+   "options": [
+    "What is actually seen, including things you don't fully understand yet",
+    "Only expected results",
+    "Only successful results",
+    "Nothing until the end"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Avoid carelessness or dishonesty."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The contents of an experiment report, in order, are:",
+   "options": [
+    "Subject, apparatus, procedure, observations, conclusions, and diagrams",
+    "Conclusion, apparatus, subject",
+    "Observations only",
+    "Title and signature"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The conclusion may include recommendations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the jojoba summary, 'scientists' and 'records' were replaced by 'they' and 'these'. This technique is:",
+   "options": [
+    "Substituting pronouns for repeated words",
+    "Adding details",
+    "Generalising examples",
+    "Changing the sequence"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: It removes repetition."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why must 'rich' and 'fertile' be kept when summarising the Nile's action?",
+   "options": [
+    "They carry the essential meaning of the river's effect on the land",
+    "They are adjectives",
+    "They are long words",
+    "They are repeated"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: 'Muddy' and 'green' are mere details."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the IPM summary, why was a linking phrase like 'As a result of using the IPM' added?",
+   "options": [
+    "To connect the Texas cotton example to the main idea",
+    "To lengthen the summary",
+    "To add a new fact",
+    "To remove repetition"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Summaries must read as a connected argument."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the earthworm summary, why was the Worm Growers' Association sentence dropped?",
+   "options": [
+    "It had no connection with the sentence before it and was not essential",
+    "It was false",
+    "It was too short",
+    "It repeated a fact"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Summaries must flow logically."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, a summary must:",
+   "options": [
+    "Develop a clear line of argument, not necessarily in the original sequence",
+    "Always follow the original order exactly",
+    "Include all details",
+    "Be longer than the original"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Clarity of argument matters most."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In a general summary, figures like '223 pests resistant to insecticides' are best:",
+   "options": [
+    "Contained within a generalisation such as 'a large number of pests'",
+    "Listed in full",
+    "Doubled for emphasis",
+    "Turned into a table"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Specific examples are usually left out."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the earthworm summary, the line 'Worms offer all these benefits, yet they make few demands' was added to:",
+   "options": [
+    "Signal the shift from the functions of worms to their needs",
+    "Repeat the benefits",
+    "End the summary",
+    "Introduce Weigel"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: It marks a contrast between ideas."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In English, the relationship between letters and sounds is:",
+   "options": [
+    "Not one-to-one",
+    "Perfectly one-to-one",
+    "Identical to Nigerian languages",
+    "Fixed by the alphabet"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: There are more sounds than letters."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Extra force used in speaking on a particular word or syllable is called:",
+   "options": [
+    "Stress",
+    "Intonation",
+    "Pitch",
+    "Accent"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Stress can change meaning."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A minimal rhythmic unit of spoken language is a:",
+   "options": [
+    "Syllable",
+    "Letter",
+    "Phoneme symbol",
+    "Tone group"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Words have one or more syllables."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many syllables does 'foundation' have?",
+   "options": [
+    "Three",
+    "Two",
+    "Four",
+    "One"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: foun.da.tion."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many syllables does 'pronunciation' have?",
+   "options": [
+    "Five",
+    "Four",
+    "Three",
+    "Six"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: pro.nun.ci.a.tion."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The change in pitch from high to low is called the:",
+   "options": [
+    "Falling tone",
+    "Rising tone",
+    "Level tone",
+    "Stress"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Low to high is the rising tone."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which tone is generally used for ordinary statements?",
+   "options": [
+    "Falling tone",
+    "Rising tone",
+    "No tone",
+    "Level tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: e.g. 'I'm going home.'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which tone is used for yes/no questions?",
+   "options": [
+    "Rising tone",
+    "Falling tone",
+    "Level tone",
+    "No tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: e.g. 'Have they gone?'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "The pronunciation standard used for English vowels in the course is:",
+   "options": [
+    "Received Pronunciation (RP)",
+    "American English",
+    "Nigerian Pidgin",
+    "Indian English"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Also called Standard Southern British."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many consonant sounds does English have?",
+   "options": [
+    "24",
+    "20",
+    "26",
+    "12"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Only eight need new symbols."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many vowel sounds of British RP are listed in the course?",
+   "options": [
+    "20",
+    "24",
+    "12",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: This includes the diphthongs."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Slanting bars, e.g. /p/, show that the symbol represents a:",
+   "options": [
+    "Sound",
+    "Letter",
+    "Word",
+    "Syllable"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: This distinguishes sounds from letters."
+  },
+  {
+   "difficulty": "easy",
+   "question": "An interview is often called a:",
+   "options": [
+    "Personality test",
+    "Written test",
+    "Seminar",
+    "Public speech"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: It shows your capacity to think and act responsibly."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Why is English generally used for interviews in Nigeria?",
+   "options": [
+    "It is the language of administration and a link language among educated people",
+    "It is the only language",
+    "It is easiest",
+    "The law requires it"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: You need good communication skills in English."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A gathering where experts present papers on a subject is a:",
+   "options": [
+    "Seminar",
+    "Rally",
+    "Interview",
+    "Debate club"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Discussion follows each paper."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A seminar is usually opened by:",
+   "options": [
+    "A distinguished person invited by the organisers",
+    "The youngest participant",
+    "A student",
+    "The cleaner"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: This is the inaugural speech."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The long list of dignitaries recognised at the start of a Nigerian public speech is called the:",
+   "options": [
+    "Protocol list",
+    "Agenda",
+    "Bibliography",
+    "Minutes"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Omitting it seems impolite."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The protocol list in a Nigerian speech should end with:",
+   "options": [
+    "Ladies and Gentlemen",
+    "Thank you",
+    "God bless Nigeria",
+    "Your Excellency"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: It gives prominence to the gathering."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the NOUN welcome address, which saying opened the argument for mass education?",
+   "options": [
+    "'If education is very expensive, try ignorance.'",
+    "'Knowledge is power.'",
+    "'Education is light.'",
+    "'Learning never ends.'"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: It is the premise of the speech."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who gave the NOUN welcome address used in the course?",
+   "options": [
+    "Professor Olugbemiro Jegede",
+    "Professor Babalola Borishade",
+    "Prince Abubakar Audu",
+    "General Buhari"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: As National Coordinator of NOUN."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which spellings all represent the same vowel sound as in 'see'?",
+   "options": [
+    "even, green, field, key, people",
+    "bough, cough, rough",
+    "cut, cart, cot",
+    "pull, full, fool"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The same sound has many spellings."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Words spelt with '-ough' (bough, cough, though, rough, through) show that:",
+   "options": [
+    "One spelling can represent different pronunciations",
+    "All -ough words rhyme",
+    "Spelling always matches sound",
+    "English has no silent letters"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: There is no one-to-one correspondence."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which pair is distinguished by different vowel sounds?",
+   "options": [
+    "peak and pick",
+    "seat and seat",
+    "cat and cat",
+    "pen and pen"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: You must keep such distinctions to speak English well."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Where is the main stress in the verb 'present'?",
+   "options": [
+    "On the second syllable (pre-SENT)",
+    "On the first syllable",
+    "On both syllables",
+    "There is no stress"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The noun has stress on the first syllable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'EXport' versus 'exPORT' shows that wrong stress can:",
+   "options": [
+    "Change meaning and cause misunderstanding",
+    "Have no effect",
+    "Make words longer",
+    "Change spelling"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The course contrasts verb and noun."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which word has stress on the first of three syllables?",
+   "options": [
+    "Bulletin",
+    "Objective",
+    "Important",
+    "Discussion"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The others are stressed on the second syllable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why might Igbo and Yoruba speakers be hard to understand in English, according to the course?",
+   "options": [
+    "They may transfer strong stress on every word into English",
+    "They speak too softly",
+    "They use no stress",
+    "They speak too fast"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Learn English stress patterns."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Longer sentences are divided into breath groups, also called:",
+   "options": [
+    "Tone groups",
+    "Syllables",
+    "Clauses",
+    "Paragraphs"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: e.g. 'When I went to see him / he was still in bed.'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "The last important word in a tone group, where the pitch moves, carries the:",
+   "options": [
+    "Nucleus",
+    "Prefix",
+    "Suffix",
+    "Article"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The pitch falls or rises on its stressed syllable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which tone is used for wh- questions like 'Where's he gone?'",
+   "options": [
+    "Falling tone",
+    "Rising tone",
+    "Level tone",
+    "No tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Unless said in a warm, friendly way."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which tone is used on 'If it rains /' in 'If it rains / we'll go by taxi'?",
+   "options": [
+    "Rising tone (incomplete utterance)",
+    "Falling tone",
+    "No tone",
+    "Level tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Subordinate clauses are often incomplete utterances."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which tone is used for polite requests like 'Could I borrow your pen?'",
+   "options": [
+    "Rising tone",
+    "Falling tone",
+    "Level tone",
+    "Stress only"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Also encouraging invitations."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which pair differs only in one consonant sound?",
+   "options": [
+    "peas and peace",
+    "cat and dog",
+    "pen and pan",
+    "bed and bad"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The final sounds are /z/ and /s/."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, when should you begin preparing for an interview?",
+   "options": [
+    "The day you finish your written test, when an interview is possible",
+    "A day before",
+    "On the morning of the interview",
+    "Never; just relax"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Mental readiness improves your chances."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why does the course stress dress and appearance at interviews?",
+   "options": [
+    "They reflect personality; first impressions can be lasting",
+    "They are graded",
+    "Boards only judge clothes",
+    "They replace knowledge"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: A neat appearance suggests a methodical person."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Besides your subject, interview preparation should include:",
+   "options": [
+    "A general overview of current affairs",
+    "Only your favourite novel",
+    "Memorising the panel's names",
+    "Nothing else"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Boards test awareness of trends in culture, politics and economy."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In a seminar, the person who presides over a session:",
+   "options": [
+    "Invites papers and questions and keeps discussion from becoming a heated argument",
+    "Writes all the papers",
+    "Only takes attendance",
+    "Marks the papers"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: A session covers one broad aspect of the topic."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How should a seminar paper begin?",
+   "options": [
+    "By focusing attention on the main points to be discussed",
+    "With a joke only",
+    "With the conclusion",
+    "With references"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: e.g. Reddy's 'What, Why and How' of distance education."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In a public speech, unlike an essay, the body should:",
+   "options": [
+    "Use personal pronouns and spoken expressions",
+    "Avoid all pronouns",
+    "Use heavy jargon",
+    "Have no structure"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: e.g. 'My first point...'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "The three components of a good conclusion to a public speech are:",
+   "options": [
+    "Appreciation, the major take-home focus, and a valedictory salutation or prayer",
+    "Jokes, songs and dances",
+    "Statistics, tables and charts",
+    "Questions, answers and debate"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Never end abruptly."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which word has main stress on the third syllable and secondary stress on the first?",
+   "options": [
+    "Conversation",
+    "Customer",
+    "Important",
+    "Bicycle"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: con-ver-SA-tion."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'Turn on the red light' can mean either 'switch on the red light' or 'turn when you reach the red light', depending on:",
+   "options": [
+    "Where the stress falls",
+    "The spelling",
+    "The tone group",
+    "The vowel sounds"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Stress changes meaning."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which tone is used on a question tag when agreement is expected, e.g. 'It's rather hot today, isn't it?'",
+   "options": [
+    "Falling tone",
+    "Rising tone",
+    "Level tone",
+    "No tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The speaker expects 'yes'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In 'Would you like tea / coffee / or a soft drink?', the falling tone falls on:",
+   "options": [
+    "The last item (soft drink), with rising tones on the earlier items",
+    "Every item equally",
+    "The first item only",
+    "None of the items"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: This pattern signals a list of choices."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is used with a falling tone in the course?",
+   "options": [
+    "Commands such as 'Close the door.'",
+    "Yes/no questions",
+    "Polite requests",
+    "Incomplete utterances"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Exclamations also take a falling tone."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A wh- question said in a warm, friendly way, e.g. 'What's your name?' to a child, takes:",
+   "options": [
+    "A rising tone",
+    "A falling tone",
+    "No tone",
+    "A level tone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Normally wh- questions fall."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In Longman's dictionary, a vowel symbol printed in italics means:",
+   "options": [
+    "The speaker may choose whether to pronounce it",
+    "It is always silent",
+    "It is stressed",
+    "It is a consonant"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Some words show a choice of two vowels."
+  },
+  {
+   "difficulty": "hard",
+   "question": "What does the course say about Nigerian variants of RP vowels?",
+   "options": [
+    "They are not acceptable presently; only the cited RP sounds are",
+    "They are preferred",
+    "They replace RP",
+    "They are optional in exams"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Aim for accurate RP sounds."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which word contains the consonant sound /ŋ/ (as in 'sung')?",
+   "options": [
+    "Finger",
+    "Knob",
+    "Known",
+    "Knock"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The 'ng' sound; the k in knob, known and knock is silent."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is Mr Nwafor's FIRST interview an example of how NOT to behave?",
+   "options": [
+    "Sloppy dress, no greeting, criticising his boss, and accepting a corrupt contract",
+    "He was too polite",
+    "He was too modest",
+    "He arrived early"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: 'The end justifies the means' showed poor ethics."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How did Mr Nwafor answer the dishonest-contractor question in his SECOND interview?",
+   "options": [
+    "'Certainly not. I would rather give up my job instead.'",
+    "'Yes, the end justifies the means.'",
+    "'I don't know.'",
+    "'Ask my boss.'"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: This showed integrity."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When an interviewer asks a provoking question, the course advises you to:",
+   "options": [
+    "Respond calmly with a balanced, logical answer",
+    "Get angry",
+    "Refuse to answer",
+    "Walk out"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Boards may test how you react."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is a WRONG notion about interviews, according to the course?",
+   "options": [
+    "That it is a battle where the board wants to prove you a fool",
+    "That preparation helps",
+    "That appearance matters",
+    "That current affairs matter"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Fear and nervousness don't help."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why did the board ask Mrs Imam about her biodata even though they had it?",
+   "options": [
+    "To hear her express it and gauge her personality and communication",
+    "They had lost it",
+    "To fill time",
+    "It is a legal requirement"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Interviews test personality."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about seminars is correct?",
+   "options": [
+    "One aim is to make recommendations for improving a system",
+    "Seminars discuss participants' personal problems",
+    "Discussions must be heated",
+    "Papers must be read in a cold, dispassionate voice"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Discussion should be constructive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should you read seminar papers distributed before a session?",
+   "options": [
+    "To note points needing clarification or disagreement for constructive discussion",
+    "To memorise them",
+    "To find spelling errors",
+    "It is not necessary"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Criticism should be constructive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A good seminar conclusion should:",
+   "options": [
+    "Bring all sections together and may use an anecdote, story or quotation to clinch the talk",
+    "Introduce new topics",
+    "Be the longest part",
+    "Repeat the introduction word for word"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Reddy used the story of Ekalavya from mythology."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the NOUN speech, why was Lokoja chosen for the course materials workshop?",
+   "options": [
+    "It has historical links to distance education in Nigeria",
+    "It is the capital of Nigeria",
+    "It is the coolest city",
+    "NOUN's headquarters is there"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Emirs banished there in the colonial era practised distance learning."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Repeated phrases like 'First, Lokoja...', 'Second, Lokoja...' and 'Your Excellencies, Ladies and Gentlemen' serve to:",
+   "options": [
+    "Get and keep the audience's attention and make the speech easy to follow",
+    "Fill time",
+    "Confuse the audience",
+    "Show off vocabulary"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: They wake the audience up."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT a quality of a speech written to be spoken?",
+   "options": [
+    "Heavy use of jargon",
+    "Spoken expressions",
+    "Logical presentation of ideas",
+    "Easy to follow"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: The speaker avoided distance-education jargon for a mixed audience."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'A' and 'an' are called:",
+   "options": [
+    "Indefinite articles",
+    "Definite articles",
+    "Pronouns",
+    "Prepositions"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'The' is the definite article."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'An' is used before:",
+   "options": [
+    "A vowel sound",
+    "A consonant sound",
+    "All nouns",
+    "Plural nouns"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: e.g. an old man."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Agreement in grammar between subject and verb is called:",
+   "options": [
+    "Concord",
+    "Tense",
+    "Voice",
+    "Mood"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: e.g. 'He is' versus 'They are'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Choose the correct form: 'I ____ a Nigerian.'",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'Am' goes with I in the present."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Choose the correct form: 'Einstein ____ a famous scientist.'",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "be"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'Was' with singular subjects in the past."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Choose the correct form: '____ your father work at the bank?'",
+   "options": [
+    "Does",
+    "Do",
+    "Is",
+    "Have"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'Does' with third person singular."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A sentence that asks a question is called:",
+   "options": [
+    "Interrogative",
+    "Imperative",
+    "Assertive",
+    "Exclamatory"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: e.g. 'Why do people work?'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Close the door' is an example of which type of sentence?",
+   "options": [
+    "Imperative (command)",
+    "Interrogative",
+    "Assertive",
+    "Exclamatory"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Commands and requests."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A sentence ending with an exclamation mark, like 'Life is short!', is:",
+   "options": [
+    "Exclamatory",
+    "Interrogative",
+    "Imperative",
+    "Compound"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It expresses strong feeling."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'The sun rises in the east' uses which tense?",
+   "options": [
+    "Simple present",
+    "Present continuous",
+    "Simple past",
+    "Present perfect"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: For things that are always true."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'I am painting a picture' is in the:",
+   "options": [
+    "Present continuous tense",
+    "Simple present tense",
+    "Past continuous tense",
+    "Present perfect tense"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: be + -ing, for an action going on now."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The past tense of 'teach' is:",
+   "options": [
+    "taught",
+    "teached",
+    "teaching",
+    "taughted"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Some verbs change letters in the past."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A verbal noun ending in -ing, as in 'Flying can be dangerous', is a:",
+   "options": [
+    "Gerund",
+    "Participle",
+    "Infinitive",
+    "Modal"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It functions as a noun."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Choose the correct sentence:",
+   "options": [
+    "Your case will be considered.",
+    "Your case will be consider.",
+    "Your case will considered.",
+    "Your case will be considering."
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Nigerians often omit the participle ending."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'John ate the yam' is in the:",
+   "options": [
+    "Active voice",
+    "Passive voice",
+    "Infinitive",
+    "Gerund form"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: The subject does the action."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'The yam was eaten by John' is in the:",
+   "options": [
+    "Passive voice",
+    "Active voice",
+    "Imperative",
+    "Future tense"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: The object becomes the subject."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The form used after 'to', as in 'I want to go', is the:",
+   "options": [
+    "Infinitive",
+    "Gerund",
+    "Participle",
+    "Modal"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Also used after other verbs."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a modal auxiliary?",
+   "options": [
+    "Can",
+    "Run",
+    "Beautiful",
+    "Quickly"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: Others are may, must, ought to, should and would."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which modal expresses ability?",
+   "options": [
+    "Can",
+    "May",
+    "Must",
+    "Ought to"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: e.g. 'I can swim well.'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "The polite way to ask to enter someone's office is:",
+   "options": [
+    "May I come in?",
+    "Must I come in?",
+    "Ought I come in?",
+    "Can't I come in?"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'May' expresses permission politely."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Choose the correct articles: 'Yesterday I met ____ old man. ____ man standing there is a friend of mine.'",
+   "options": [
+    "an ... The",
+    "a ... A",
+    "the ... An",
+    "an ... An"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'The' refers to a particular man."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, common article errors by Nigerian users are:",
+   "options": [
+    "Omitting articles where needed and using them where they shouldn't be",
+    "Always using 'an'",
+    "Never using 'the'",
+    "Using articles with verbs"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Always use articles correctly."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Choose the correct form: 'There ____ fifty students in this class.'",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: With 'there', the verb agrees with the true subject that follows."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Choose the correct form: 'A dozen people ____ injured in yesterday's accident.'",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "has"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Plural subject, past tense."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Choose the correct form: '____ he arrived already?'",
+   "options": [
+    "Has",
+    "Have",
+    "Is",
+    "Do"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'Has' with third person singular."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'Ngozi and her husband went home' is an example of a sentence with:",
+   "options": [
+    "A compound subject",
+    "No subject",
+    "A complex clause",
+    "An imperative verb"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: The course treats such sentences as compound."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'The man that you saw yesterday was the former President' is a:",
+   "options": [
+    "Complex sentence",
+    "Simple sentence",
+    "Compound sentence",
+    "Exclamatory sentence"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It has an embedded clause."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'Susan is a girl' is a:",
+   "options": [
+    "Simple sentence",
+    "Compound sentence",
+    "Complex sentence",
+    "Compound-complex sentence"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: One subject and one predicate."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I know the Principal very well.",
+    "I am knowing the Principal very well.",
+    "I am know the Principal very well.",
+    "I knowing the Principal very well."
+   ],
+   "answer": 0,
+   "explanation": "M4U2: 'Know' is not normally used in the continuous."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I hear a strange noise.",
+    "I am hearing a strange noise.",
+    "I hearing a strange noise.",
+    "I am heard a strange noise."
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Verbs of perception are not normally continuous."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'It is going to rain' expresses:",
+   "options": [
+    "Likelihood in the future",
+    "A past habit",
+    "A present truth",
+    "Obligation"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: 'We are going to spend the vacation in Delhi' expresses intention."
+  },
+  {
+   "difficulty": "medium",
+   "question": "With 'did' in questions and negatives, the main verb takes the:",
+   "options": [
+    "Simple present (base) form",
+    "Past form",
+    "Past participle",
+    "-ing form"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: e.g. 'Did the Nightingale sacrifice her life?'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "The present perfect is formed with:",
+   "options": [
+    "has/have + past participle",
+    "had + past participle",
+    "was/were + -ing",
+    "will + base form"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: e.g. 'I have read all of Hardy's novels.'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I have just written a letter.",
+    "I have written a letter an hour ago.",
+    "I have wrote a letter.",
+    "I has written a letter."
+   ],
+   "answer": 0,
+   "explanation": "M4U2: The present perfect is not used with past time expressions."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'The farmers have been ploughing their fields for two hours now' is in the:",
+   "options": [
+    "Present perfect continuous",
+    "Past continuous",
+    "Present perfect",
+    "Past perfect"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: An action that began in the past and is still continuing."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In 'A loving mother', the word 'loving' is a:",
+   "options": [
+    "Present participle used as an adjective",
+    "Gerund",
+    "Infinitive",
+    "Past participle"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Participles can act as adjectives."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In 'He had a worried look', 'worried' is a:",
+   "options": [
+    "Past participle used as an adjective",
+    "Present participle",
+    "Gerund",
+    "Modal"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Verb + -ed + noun."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which pair shows the past tense and past participle of 'write'?",
+   "options": [
+    "wrote, written",
+    "written, wrote",
+    "writed, written",
+    "wrote, wrote"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Sometimes they differ, as here."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In passive sentences, the main verb is in the:",
+   "options": [
+    "Past participle, preceded by a form of 'be'",
+    "-ing form only",
+    "Base form",
+    "Infinitive"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: e.g. 'The answer will be known some day.'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which modal expresses possibility?",
+   "options": [
+    "May",
+    "Must",
+    "Can",
+    "Ought to"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: e.g. 'He may come or he may not.'"
+  },
+  {
+   "difficulty": "hard",
+   "question": "Fill in: 'Please, close ____ door. It is rather cold today.'",
+   "options": [
+    "the",
+    "a",
+    "an",
+    "no article"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: A specific, known door."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Fill in: 'What ____ beautiful shirt!'",
+   "options": [
+    "a",
+    "the",
+    "an",
+    "no article"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Exclamations with a singular countable noun take 'a'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence shows correct concord?",
+   "options": [
+    "There was an interesting programme on television yesterday evening.",
+    "There were an interesting programme on television yesterday.",
+    "There is hundreds of people here.",
+    "There are a girl in that room."
+   ],
+   "answer": 0,
+   "explanation": "M4U1: The verb agrees with the noun that follows 'there'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'John and Mary whom you have left and some food items have finally taken us to court' is described as:",
+   "options": [
+    "Compound-complex",
+    "Simple",
+    "Compound only",
+    "Imperative"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It has a compound subject and complex embedding."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence correctly uses the past perfect to show the earlier of two past actions?",
+   "options": [
+    "Before Morrison put Manning's head on the oven, he had taken off his shoes.",
+    "Before Morrison had put Manning's head on the oven, he took off his shoes.",
+    "Before Morrison puts Manning's head on the oven, he takes off his shoes.",
+    "Before Morrison put Manning's head on the oven, he has taken off his shoes."
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Past perfect for the earlier action, simple past for the later."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'If Karim had looked for his wife during the day, he would not have got lost' uses the past perfect to express:",
+   "options": [
+    "A hypothetical condition",
+    "A habit",
+    "A present truth",
+    "A future plan"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: This is one of five uses of the past perfect."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which pair contrasts correctly?",
+   "options": [
+    "'The farmers were ploughing when it started raining' (past continuous) versus 'have been ploughing for some time now' (still going on)",
+    "Both mean exactly the same",
+    "Both are simple past",
+    "Both are past perfect"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: The present perfect continuous action is still continuing."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence is correct?",
+   "options": [
+    "The doctor advised him to stop drinking.",
+    "The doctor advised him stop to drink.",
+    "The doctor advised him to stop drink.",
+    "The doctor advised him stopping to drink."
+   ],
+   "answer": 0,
+   "explanation": "M4U3: 'Advise + to-infinitive', and 'stop + gerund'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence is correct?",
+   "options": [
+    "Would you mind coming with me?",
+    "Would you mind to come with me?",
+    "Would you mind come with me?",
+    "Would you mind came with me?"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: 'Mind' takes a gerund."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence uses the participle correctly?",
+   "options": [
+    "He interrogated me and got me confused.",
+    "He interrogated me and got me confuse.",
+    "He interrogated me and got me confusing.",
+    "He interrogate me and got me confuse."
+   ],
+   "answer": 0,
+   "explanation": "M4U3: A common Nigerian error is omitting -ed."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, 'The boy is in the garden' cannot be made passive because:",
+   "options": [
+    "It has a complement, not an object that can be inverted",
+    "It has no subject",
+    "It is a question",
+    "It is in the past tense"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Complement objects can't form the passive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The passive voice is used when:",
+   "options": [
+    "We are more interested in the action than in the doer",
+    "We want to name the doer first",
+    "We give commands",
+    "We ask questions"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: e.g. 'He was killed in a fight.'"
+  },
+  {
+   "difficulty": "hard",
+   "question": "Choose the correct passive form: 'Food production ____ increased.'",
+   "options": [
+    "can be",
+    "can being",
+    "can been",
+    "can is"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: modal + be + past participle."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Combine using 'too... to': 'He was quite angry. He couldn't speak.'",
+   "options": [
+    "He was too angry to speak.",
+    "He was too angry for speak.",
+    "He was angry too to speak.",
+    "He was too angry speaking."
+   ],
+   "answer": 0,
+   "explanation": "M4U4: 'Too X to Y' means so X that he couldn't Y."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I did not see him to tell him.",
+    "I did not see him to told him.",
+    "I did not see him to telling him.",
+    "I did not saw him to tell him."
+   ],
+   "answer": 0,
+   "explanation": "M4U4: The infinitive never takes past forms."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which sentence is correct?",
+   "options": [
+    "I can go.",
+    "I can be able to go.",
+    "I can able to go.",
+    "I can to go."
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'Can' already means 'be able'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'You have to clean your own boots when you join the army' differs from 'You must clean your own boots' because 'have to' expresses:",
+   "options": [
+    "An obligation imposed by external circumstances or rules",
+    "An obligation imposed by the speaker",
+    "A possibility",
+    "Permission"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'Must' is the speaker's own imposition."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The past form used in place of 'must' is:",
+   "options": [
+    "had to",
+    "musted",
+    "must have",
+    "will have to"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'Must' has no past form; 'will have to' is for the future."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'You ought to have applied for the job last month' expresses:",
+   "options": [
+    "A duty or course of action that was neglected",
+    "A future plan",
+    "Permission",
+    "A present ability"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'Ought to' + perfect infinitive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is the most polite?",
+   "options": [
+    "I would like to see the manager, please.",
+    "I want to see the manager.",
+    "I must see the manager.",
+    "Show me the manager."
+   ],
+   "answer": 0,
+   "explanation": "M4U5: 'Would like' is more polite than 'want'."
+  }
+ ]
+}

@@ -1,0 +1,2886 @@
+{
+ "code": "GST104",
+ "title": "Use of Library",
+ "questions": [
+  {
+   "difficulty": "easy",
+   "question": "The Latin word 'liber', from which 'library' comes, means:",
+   "options": [
+    "Book",
+    "Room",
+    "Reader",
+    "Shelf"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: In French it is 'librairie'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In Latin and Greek, the idea of a bookcase is represented by:",
+   "options": [
+    "Bibliotheca",
+    "Archivum",
+    "Codex",
+    "Scriptorium"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It means library in many modern languages (French: bibliothèque)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The earliest libraries contained clay tablets in which script?",
+   "options": [
+    "Cuneiform",
+    "Hieroglyphics",
+    "Latin",
+    "Arabic"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Discovered in Sumer, some dating back to 2600 BC."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Libraries of universities, polytechnics and colleges of education are:",
+   "options": [
+    "Academic libraries",
+    "Public libraries",
+    "National libraries",
+    "School libraries"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They meet the information needs of staff and students."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The IITA library in Ibadan is an example of a:",
+   "options": [
+    "Special/research library",
+    "Public library",
+    "School library",
+    "National library"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Others: NISER, CRIN and CBAAC."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A library funded by public taxes and open to everybody is a:",
+   "options": [
+    "Public library",
+    "Special library",
+    "Academic library",
+    "Private library"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Its basic services are free."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which library serves as 'the memory of the nation'?",
+   "options": [
+    "The national library",
+    "The public library",
+    "The academic library",
+    "The school library"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It is the nation's legal depository."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Where is the headquarters of the National Library of Nigeria?",
+   "options": [
+    "Abuja",
+    "Lagos",
+    "Ibadan",
+    "Kano"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It plays a parental role to other libraries."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which body issues the International Standard Book Number (ISBN) in Nigeria?",
+   "options": [
+    "The National Library of Nigeria",
+    "NUC",
+    "NOUN",
+    "The Nigerian Copyright Commission"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It issues ISBNs to publishers and authors."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Personal assistance given by librarians to users searching for information is:",
+   "options": [
+    "Reference service",
+    "Lending service",
+    "Translation service",
+    "Reservation service"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Defined by Kadir (2012)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The section of the library responsible for charging and discharging books is the:",
+   "options": [
+    "Circulation section",
+    "Reference section",
+    "Serials section",
+    "Cataloguing section"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Only registered users can borrow."
+  },
+  {
+   "difficulty": "easy",
+   "question": "SDI stands for:",
+   "options": [
+    "Selective Dissemination of Information",
+    "Special Data Index",
+    "Standard Document Indexing",
+    "Selective Document Inventory"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: It is a personalised service."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Directing a user to another library or source for information not available locally is:",
+   "options": [
+    "Referral service",
+    "Translation service",
+    "Inter-library loan",
+    "Literature search"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Done with a referral letter."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The earliest discovered private archives were kept at:",
+   "options": [
+    "Ugarit",
+    "Nineveh",
+    "Nippur",
+    "Alexandria"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: According to Zhang (2011)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Evidence of a library classification system was found at Nineveh around:",
+   "options": [
+    "700 BC",
+    "1900 BC",
+    "2600 BC",
+    "5th century BC"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: There was also a library at Nippur around 1900 BC."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the 6th century, the great libraries of the Mediterranean world were those of:",
+   "options": [
+    "Constantinople and Alexandria",
+    "Rome and Athens",
+    "Nineveh and Ugarit",
+    "Florence and Venice"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: This was at the close of the classical period."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The oldest existing library in China is the:",
+   "options": [
+    "Tianyi Chamber library (1561)",
+    "Imperial Library of Beijing",
+    "Ming Royal Archive",
+    "Shanghai Library"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Founded by Fan Qin; 70,000 volumes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The oldest non-personal library in North America was founded in 1635 at:",
+   "options": [
+    "The Jesuit College in Quebec City",
+    "Harvard College",
+    "Yale College",
+    "Montreal Seminary"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: French settlers brought personal collections in the 16th century."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Special libraries mainly emphasise which kind of sources?",
+   "options": [
+    "Primary sources like journal articles, research reports and conference proceedings",
+    "Fiction and storybooks",
+    "Rare national works",
+    "Textbooks for pupils"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Their information is comprehensive and up to date."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which type of library particularly holds fiction, visual materials, study kits and realia?",
+   "options": [
+    "School libraries",
+    "Special libraries",
+    "National libraries",
+    "Research libraries"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They serve pupils and teachers."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Unlike public libraries, national libraries:",
+   "options": [
+    "Rarely allow citizens to borrow books",
+    "Charge for all services",
+    "Serve only children",
+    "Hold only fiction"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Their collections are rare, valuable or significant works."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which question type would be answered from an almanac or yearbook, e.g. 'What is the population of Ghana?'",
+   "options": [
+    "Ready/quick reference question",
+    "Research question",
+    "Directional question",
+    "Search question"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Many libraries have an information desk for these."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Sources kept by reference librarians for local enquiries, like timetables and maps, are called:",
+   "options": [
+    "Vertical files",
+    "Reserve collection",
+    "Accession lists",
+    "Abstracts"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: They are sources of miscellaneous information."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which of these is a slip pasted at the back of every circulating book showing when it is due?",
+   "options": [
+    "Date-due slip",
+    "Borrower's ticket",
+    "Accession slip",
+    "Call slip"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: It contains the author, title, date due, accession number and call mark."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Heavily used materials kept in a restricted area and not lent out normally are part of the:",
+   "options": [
+    "Reservation service",
+    "Lending service",
+    "Referral service",
+    "SDI"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Lecturers' personal books can also be kept there."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which library service teaches users how to use the library through orientation or classroom instruction?",
+   "options": [
+    "User education",
+    "Reference service",
+    "CAS",
+    "Literature search"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: In classroom form it can be credit-earning."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT a function of academic libraries?",
+   "options": [
+    "Acting as the legal depository and bibliographic centre of the nation",
+    "Providing research resources for staff and students",
+    "Providing recreational resources for self-development",
+    "Cooperating with other libraries"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The legal depository role belongs to national libraries."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which of these is a characteristic shared by public libraries, according to Rubin (2010)?",
+   "options": [
+    "They are open to all and provide basic services without charge",
+    "They serve only researchers",
+    "They are privately funded",
+    "They rarely lend books"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They are tax-supported and run under a board."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say the presence of a public library indicates something about a community?",
+   "options": [
+    "It shows the community is literate",
+    "It shows the community is wealthy",
+    "It shows a university nearby",
+    "It shows government control"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Public libraries also repackage information for the illiterate."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How do public libraries serve the illiterate class?",
+   "options": [
+    "By repackaging information with audiovisual materials and indigenous languages",
+    "By refusing them entry",
+    "Through SDI",
+    "Through inter-library loans"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: This is one of their functions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about special libraries is correct?",
+   "options": [
+    "Their subject area is defined from the onset and they are funded by the parent organisation",
+    "They are funded by public taxes",
+    "They serve the general public",
+    "They mainly hold fiction"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Their functions must match the parent body's objectives."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which question type requires comprehensive sources and possibly referral to experts, e.g. the role of the library in national development?",
+   "options": [
+    "Research question",
+    "Search question",
+    "Quick reference question",
+    "Directional question"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: It is used to compile a literature review."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does Current Awareness Service (CAS) differ from SDI?",
+   "options": [
+    "CAS is a group service in broad subject categories; SDI is personalised to a user's profile",
+    "CAS is personalised; SDI is a group service",
+    "They are identical",
+    "CAS is only for children"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Ashikuzzaman (2013) defined CAS."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In SDI, relevant documents are identified by:",
+   "options": [
+    "Matching keywords in document profiles with keywords in the user's research profile",
+    "Random selection",
+    "Asking other libraries",
+    "Date of publication only"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Profiles are gathered by a form and an interview."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is literature search service easier to provide in special libraries?",
+   "options": [
+    "Their users are few with homogeneous needs",
+    "They have more staff",
+    "They have no catalogue",
+    "They charge fees"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: In most other libraries users search for themselves."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The main purpose of library fines for overdue books is to:",
+   "options": [
+    "Discourage users from keeping materials too long, out of consideration for others",
+    "Raise library revenue",
+    "Punish poor readers",
+    "Reduce borrowing"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: The fine in the example is N100 per day."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which organisation is cited as performing translation services?",
+   "options": [
+    "The European Translation Centre in Delft, the Netherlands",
+    "UNESCO in Paris",
+    "The British Council in London",
+    "IFLA in The Hague"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Translation can also be done in-house."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The first daily task of the circulation department is:",
+   "options": [
+    "Shelving all books consulted by users the previous day",
+    "Registering new users",
+    "Cataloguing new books",
+    "Collecting fines"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Statistics are taken of consulted books before reshelving."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Inter-library loan reflects which modern trend in librarianship?",
+   "options": [
+    "Resource sharing and collaboration",
+    "Automation",
+    "Privatisation",
+    "Censorship"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: No library can meet all users' needs alone."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Original materials on which other sources are based are called:",
+   "options": [
+    "Primary sources",
+    "Secondary sources",
+    "Tertiary sources",
+    "Reference sources"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: They give first-hand accounts and new information."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a primary source?",
+   "options": [
+    "A diary",
+    "A textbook",
+    "An encyclopaedia",
+    "A bibliography"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Also letters, patents, theses, interviews and artefacts."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Textbooks, commentaries and criticisms are examples of:",
+   "options": [
+    "Secondary sources",
+    "Primary sources",
+    "Tertiary sources",
+    "Grey literature"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: They interpret primary sources."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Bibliographies, indexes, encyclopaedias and directories are:",
+   "options": [
+    "Tertiary sources",
+    "Primary sources",
+    "Secondary sources",
+    "Original sources"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: They point to primary and secondary sources."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A literature review is:",
+   "options": [
+    "A critical analysis and summary of literature related to a research topic",
+    "A list of library books",
+    "A book review for a newspaper",
+    "A test of reading speed"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: It helps you choose a topic and plan research."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which is an example of a citation manager?",
+   "options": [
+    "Mendeley",
+    "Google Scholar",
+    "JSTOR",
+    "ERIC"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Others: EndNote, Zotero, BibTeX and RefWorks."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A searchable electronic collection of published works is a:",
+   "options": [
+    "Database",
+    "Repository",
+    "Catalogue card",
+    "Vertical file"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It may cover one subject or many."
+  },
+  {
+   "difficulty": "easy",
+   "question": "JSTOR was founded in:",
+   "options": [
+    "1995",
+    "2004",
+    "1996",
+    "2003"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It began with digitised back issues of journals."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which database is described as the world's most widely used database in education?",
+   "options": [
+    "ERIC",
+    "HINARI",
+    "AGORA",
+    "Scopus"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It holds over 1.5 million items."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which database gives developing countries free access to biomedical and health sciences?",
+   "options": [
+    "HINARI",
+    "AGORA",
+    "LexisNexis",
+    "JSTOR"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Set up by WHO and major publishers."
+  },
+  {
+   "difficulty": "easy",
+   "question": "OER stands for:",
+   "options": [
+    "Open Educational Resources",
+    "Online Electronic Records",
+    "Official Education Repository",
+    "Open Electronic Reading"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Free digital materials for teaching, learning and research."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which directory, started in 2003, lists over 10,000 open access journals?",
+   "options": [
+    "DOAJ",
+    "OAPEN",
+    "ArXiv",
+    "SSRN"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Directory of Open Access Journals."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The two main categories of open access repositories are:",
+   "options": [
+    "Subject-specific and institutional repositories",
+    "National and university repositories",
+    "Public and private repositories",
+    "Print and electronic repositories"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Institutional repositories hold an institution's research output."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which open access source offers about 850,000 e-prints in physics, mathematics and computer science?",
+   "options": [
+    "ArXiv",
+    "PLoS",
+    "BioMed Central",
+    "SSRN"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: It also covers quantitative biology, finance and statistics."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The Oxford dictionary also defines information as:",
+   "options": [
+    "Data processed, stored or transmitted by a computer",
+    "A book in the library",
+    "A primary source",
+    "A database"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It also means facts provided or learned about something."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which of these is NOT a primary source?",
+   "options": [
+    "A biography",
+    "A patent",
+    "A survey research report",
+    "An interview recording"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Biographical works are secondary sources."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why are secondary sources described as 'not evidence'?",
+   "options": [
+    "They are commentary on and discussion of evidence from primary sources",
+    "They are always false",
+    "They have no authors",
+    "They are tertiary"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Their authors lacked first-hand experience."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When using secondary sources, the course advises paying attention to:",
+   "options": [
+    "How recent they are",
+    "Their colour",
+    "Their length",
+    "Their publisher's location"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Currency matters."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is a correct order of the basic steps in a literature review?",
+   "options": [
+    "Literature identification, analysing, synthesising, writing the review",
+    "Writing, identification, analysing, synthesising",
+    "Sampling, design, identification, writing",
+    "Questionnaire, analysis, synthesis, writing"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: It begins with stating the topic."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When analysing literature, all quotes must be accompanied by:",
+   "options": [
+    "Page references",
+    "Photographs",
+    "The author's address",
+    "A summary"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also select useful statistics."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A typical literature review should cover research from about the last:",
+   "options": [
+    "Five years",
+    "Fifty years",
+    "One year",
+    "Hundred years"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Landmark studies can still be used."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which database is the largest abstract and citation database of peer-reviewed literature?",
+   "options": [
+    "Scopus",
+    "EBSCO",
+    "ERIC",
+    "PubMed"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Launched in 2004."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is described as the largest multidisciplinary full-text database, hosting about 375 full-text databases?",
+   "options": [
+    "EBSCO",
+    "Scopus",
+    "JSTOR",
+    "SAGE"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It serves academic, medical, corporate, government and law libraries."
+  },
+  {
+   "difficulty": "medium",
+   "question": "PubMed was developed by:",
+   "options": [
+    "The National Library of Medicine (NLM)",
+    "WHO",
+    "Elsevier",
+    "Harvard"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It gives free access to Medline and has been available since 1996."
+  },
+  {
+   "difficulty": "medium",
+   "question": "AGORA provides access to collections in:",
+   "options": [
+    "Food, agriculture, environmental science and related social sciences",
+    "Law and business",
+    "Medicine only",
+    "Engineering only"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: About 918 journals for developing-world researchers."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which database provides full text of legal, news, reference and business sources, including US Supreme Court decisions since 1790?",
+   "options": [
+    "LexisNexis Academic",
+    "ScienceDirect",
+    "Academic Search Premier",
+    "SAGE"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: About 5,000 sources."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Johnstone (2005) defined OER as the open provision of educational resources for use by a community of users for:",
+   "options": [
+    "Non-commercial purposes",
+    "Commercial profit",
+    "Government use only",
+    "Examination only"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Enabled by ICT."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A subscription journal that provides free access after an embargo period is a:",
+   "options": [
+    "Delayed open access journal",
+    "Hybrid open access journal",
+    "Gold open access journal",
+    "Fully open journal"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: A hybrid journal makes only some articles open."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is information described as difficult to define?",
+   "options": [
+    "It has several dimensions and means different things to different people",
+    "It is secret",
+    "It has no source",
+    "It is only digital"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: The choice of source depends on the information sought."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which list contains only primary sources?",
+   "options": [
+    "Birth certificates, wills, trial transcripts and photographs",
+    "Encyclopaedias, directories and indexes",
+    "Textbooks, biographies and histories",
+    "Commentaries, criticisms and dictionaries"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Primary sources are original documents."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Tertiary sources are best described as works that:",
+   "options": [
+    "List, index and compile citations to primary and secondary sources",
+    "Report original research",
+    "Interpret primary evidence",
+    "Are written by eyewitnesses"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: They act as pointers."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT something citation managers allow you to do?",
+   "options": [
+    "Write your research findings for you",
+    "Import and organise citation information",
+    "Format citations in APA and other styles",
+    "Save links to PDFs and include notes"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: They help with referencing as you work."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When analysing articles, the course advises distinguishing between:",
+   "options": [
+    "Assertions and actual research findings",
+    "Long and short articles",
+    "Old and new authors",
+    "Print and electronic formats"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Critique the methodologies used too."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In synthesising the literature, under each topic outline you should first state:",
+   "options": [
+    "Your own line of argument, then narratives that justify it",
+    "Only quotations",
+    "The authors' biographies",
+    "The publication dates"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Note differences among studies and suggest future research."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Where a review topic cuts across disciplines, the course advises:",
+   "options": [
+    "Reviewing studies from each discipline separately",
+    "Ignoring other disciplines",
+    "Mixing all studies together",
+    "Choosing one discipline only"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also state early what the review will and won't cover."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Inconsistent results of previous studies should be:",
+   "options": [
+    "Cited separately",
+    "Ignored",
+    "Combined",
+    "Removed from the review"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: This is part of writing the review."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In SAGE's open access model, 'gold' open access journals are mostly supported by:",
+   "options": [
+    "An article processing charge (APC) paid by the author, institution or funder",
+    "Reader subscriptions",
+    "Advertising",
+    "Government taxes"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Green access archives may have a temporary embargo."
+  },
+  {
+   "difficulty": "hard",
+   "question": "For a social sciences student, which database does the course's self-assessment identify as most suitable?",
+   "options": [
+    "EBSCO",
+    "AGORA",
+    "ScienceDirect",
+    "LexisNexis"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: AGORA is agricultural; LexisNexis is legal and business."
+  },
+  {
+   "difficulty": "hard",
+   "question": "ScienceDirect groups its journals into four categories. Which is one of them?",
+   "options": [
+    "Health sciences",
+    "Agriculture only",
+    "Theology",
+    "Fine arts only"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The others are physical sciences and engineering, life sciences, and social sciences and humanities."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the three categories of OER content?",
+   "options": [
+    "Paid textbooks",
+    "Learning content",
+    "Tools (software for content)",
+    "Implementation resources (licences, design principles)"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: OER are free to use."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The New England Journal of Medicine is an example of open access that:",
+   "options": [
+    "Makes each issue free six months after publication",
+    "Is fully open from day one",
+    "Is never free",
+    "Is free only to doctors"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: This is delayed open access."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's conclusion on OER is that 'free' resources:",
+   "options": [
+    "Were still paid for by someone, so government and institutions should fund more research",
+    "Cost nobody anything",
+    "Are low quality",
+    "Should be avoided"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Institutions, research bodies and authors pay for them."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A library catalogue is best described as:",
+   "options": [
+    "A list of all bibliographic items found in a library",
+    "A list of library users",
+    "An alphabetical list of subjects in a book",
+    "A record of fines"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It is a complete, organised record of the library's contents."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The three main access points in a catalogue are:",
+   "options": [
+    "Title, author and subject",
+    "Title, ISBN and price",
+    "Author, publisher and year",
+    "Subject, colour and size"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Every document must also have a main entry."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The oldest type of library catalogue is the:",
+   "options": [
+    "Book catalogue",
+    "Card catalogue",
+    "Microform catalogue",
+    "OPAC"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It was gradually replaced by card catalogues."
+  },
+  {
+   "difficulty": "easy",
+   "question": "OPAC stands for:",
+   "options": [
+    "Online Public Access Catalogue",
+    "Open Public Archive Collection",
+    "Official Printed Access Card",
+    "Online Printed Author Catalogue"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The most modern and efficient form."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Grouping like documents together according to subject content is called:",
+   "options": [
+    "Classification",
+    "Cataloguing",
+    "Circulation",
+    "Acquisition"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It creates order out of disorder."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who formulated the five laws of library science?",
+   "options": [
+    "S.R. Ranganathan",
+    "Melvil Dewey",
+    "Henry Bliss",
+    "Charles Cutter"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The first law is 'Books are for use'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Ranganathan's first law of library science is:",
+   "options": [
+    "Books are for use",
+    "Every reader his book",
+    "Save the time of the reader",
+    "Library is a growing organism"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: There are five laws plus a corollary."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which classification scheme does the NOUN library use?",
+   "options": [
+    "Library of Congress (LC)",
+    "Dewey Decimal",
+    "Bliss",
+    "Colon"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Most academic libraries use LC."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many main classes does the Library of Congress scheme have?",
+   "options": [
+    "21 (A-Z)",
+    "10",
+    "35",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Based on the US Library of Congress collection."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which classification scheme uses only numbers and decimals?",
+   "options": [
+    "Dewey Decimal Classification",
+    "Library of Congress",
+    "Bliss",
+    "Moys"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Its notation is 'pure', not mixed."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In Dewey Decimal Classification, 300 stands for:",
+   "options": [
+    "Social Sciences",
+    "Religion",
+    "Language",
+    "Technology"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: 200 is Religion, 400 is Language and 600 is Technology."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which classification scheme is used specifically for law materials?",
+   "options": [
+    "Moys Classification",
+    "Colon Classification",
+    "Bliss Classification",
+    "UDC"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It fixes shortcomings in LC's class K."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the LC scheme, class Z covers:",
+   "options": [
+    "Bibliography and library science",
+    "Zoology",
+    "Science",
+    "Agriculture"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Q is Science, S is Agriculture."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the LC scheme, class R covers:",
+   "options": [
+    "Medicine",
+    "Religion",
+    "Russian literature",
+    "Recreation"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Religion is BL-BX."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A library catalogue is likened to a book's:",
+   "options": [
+    "Index",
+    "Preface",
+    "Glossary",
+    "Cover"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Both point the reader to information without reading everything."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Headings users employ to locate needed materials are called:",
+   "options": [
+    "Access points",
+    "Call marks",
+    "Cutter numbers",
+    "Class marks"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Ideally a library has title, author and subject catalogues."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A major disadvantage of the book catalogue is that:",
+   "options": [
+    "New records cannot easily be inserted, so it quickly gets out of date",
+    "It is too big to carry",
+    "Many people can use it at once",
+    "It needs electricity"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It is inflexible and costly to reprint."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A key advantage of the card catalogue is:",
+   "options": [
+    "Cards for new materials can be added and old ones removed easily",
+    "It needs no space",
+    "It is never misfiled",
+    "It can be used remotely"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It is flexible and current."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Photographed card catalogues or screen images transferred onto film are:",
+   "options": [
+    "Microform catalogues",
+    "OPACs",
+    "Book catalogues",
+    "Vertical files"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Now used mainly as backup."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A unique advantage of the online catalogue is that:",
+   "options": [
+    "It can be used from far away to access local, national and international databases",
+    "It never needs power",
+    "It is a printed book",
+    "It has only one access point"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It also links to other catalogues and circulation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is a disadvantage of OPAC?",
+   "options": [
+    "It is sensitive to spelling errors",
+    "It cannot be updated",
+    "Only one person can use it",
+    "It must be filed by hand"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Too much retrieved information and power failures are others."
+  },
+  {
+   "difficulty": "medium",
+   "question": "LC notation is described as 'mixed' because it uses:",
+   "options": [
+    "Both letters and numbers",
+    "Only numbers",
+    "Only letters",
+    "Colons and commas"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It also uses Cutter numbers."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In LC, special numbers given to individual authors are called:",
+   "options": [
+    "Cutter numbers",
+    "ISBNs",
+    "Access points",
+    "Accession numbers"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The notation plus the Cutter number form the class mark or call number."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The class mark (call number) of a book is found:",
+   "options": [
+    "On the spine or at the upper left of the book",
+    "On the back cover only",
+    "In the index",
+    "On the title page only"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It shows the book's shelf location."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Dewey Decimal Classification is widely used especially in:",
+   "options": [
+    "School libraries",
+    "Law libraries",
+    "Most academic libraries",
+    "British libraries"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It is the oldest modern scheme."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Universal Decimal Classification (UDC) is based on which edition of Dewey?",
+   "options": [
+    "The 5th edition",
+    "The 1st edition",
+    "The 10th edition",
+    "The 23rd edition"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It is used widely in French-speaking North Africa, Spain, Latin America and Eastern Europe."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Bliss (Bibliographic) Classification was devised in 1935 and is used most extensively in:",
+   "options": [
+    "British libraries",
+    "American libraries",
+    "French libraries",
+    "Nigerian law libraries"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Devised by Henry Evelyn Bliss."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the LC scheme, class J covers:",
+   "options": [
+    "Political Science",
+    "Law",
+    "Journalism",
+    "Geography"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: H is Social Sciences; KF is US law."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is an advantage of the book catalogue?",
+   "options": [
+    "It is portable, and once the first copy exists, duplication becomes cheaper",
+    "Many users can use one copy simultaneously",
+    "New entries are easily inserted",
+    "It never goes out of date"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Its main problems are flexibility and single-user access."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is misfiling a serious problem in card catalogues?",
+   "options": [
+    "The misfiled document on the shelf may never be used",
+    "It damages the cards",
+    "It costs money to fix",
+    "It slows OPAC"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Mis-filing and mis-shelving cause serious problems."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is a disadvantage of the microform catalogue?",
+   "options": [
+    "Expensive equipment is needed and new records cannot be inserted",
+    "It takes up a lot of space",
+    "Only one record can be viewed at a time",
+    "It is too cheap"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The first copy is also expensive to produce."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about the card catalogue is correct?",
+   "options": [
+    "A user can see only one card at a time",
+    "It is the most modern catalogue",
+    "It cannot be used by several people",
+    "It is the oldest catalogue"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: So users must remember the title or subject heading."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is the corollary to Ranganathan's fourth law?",
+   "options": [
+    "Save the time of the staff",
+    "Every book its reader",
+    "Library is a growing organism",
+    "Books are for use"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The fourth law is 'Save the time of the reader'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Ranganathan's fifth law states that:",
+   "options": [
+    "The library is a growing organism",
+    "Every reader his book",
+    "Books are for use",
+    "Save the time of the reader"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The second law is 'Every reader his book'; the third is 'Every book its reader'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does classification support reference service?",
+   "options": [
+    "Systematic arrangement with shelf guides lets users help themselves and saves staff and reader time",
+    "It replaces the catalogue",
+    "It removes the need for librarians",
+    "It reduces the number of books"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Unclassified collections make library guides useless."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In Dewey, each main class is divided into:",
+   "options": [
+    "10 divisions, each with 10 sections",
+    "21 divisions",
+    "5 facets",
+    "26 letters"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: A decimal point follows the first three digits for more specific subjects."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In Dewey, 612 (Human Physiology) belongs to which range?",
+   "options": [
+    "610-619 Medical Sciences, Medicine",
+    "620-629 Engineering",
+    "630-639 Agriculture",
+    "600-609 Technology"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: 612.1 is Blood and Circulation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does UDC differ from Dewey in its main classes?",
+   "options": [
+    "Class 4 (Language) was merged with class 8 (Literature)",
+    "It has 21 letter classes",
+    "It uses no numbers",
+    "It has 35 classes"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The other main classes are retained."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Bliss Classification has how many main classes?",
+   "options": [
+    "35 (9 numerical and 26 alphabetical)",
+    "21",
+    "10",
+    "5"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Each class is fully faceted."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Colon Classification divides main classes into facets based on fundamental categories. Which is one of them?",
+   "options": [
+    "Personality",
+    "Price",
+    "Popularity",
+    "Publisher"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The course lists Space, Energy, Matter and Personality."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Moys Classification was designed mainly to remove shortcomings in which LC class?",
+   "options": [
+    "Class K (Law)",
+    "Class Z",
+    "Class J",
+    "Class H"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: In Moys, KP is the Nigerian Legal System."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the course's LC example (Magstadt, Understanding Politics), the class mark JA M33 2011 contains:",
+   "options": [
+    "LC class, Cutter number and date of publication",
+    "ISBN, price and edition",
+    "Author's initials only",
+    "Shelf number and floor"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Together these form the call number."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In a digital library, all information resources are available in:",
+   "options": [
+    "Electronic/computer form",
+    "Print form only",
+    "Microfilm only",
+    "Card form"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Acquisition, storage, preservation and retrieval are also done digitally."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which is a benefit of digital libraries?",
+   "options": [
+    "Access to information anytime, from anywhere",
+    "More shelf space needed",
+    "Only one user per copy",
+    "Higher risk of theft"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: They have global reach through networks such as the internet."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Digital libraries eliminate which problem of traditional libraries?",
+   "options": [
+    "Loss through theft",
+    "Need for librarians",
+    "Need for books",
+    "Need for users"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Electronic copies cannot be stolen off the shelf."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A structured organisation of terms used to search a database is a:",
+   "options": [
+    "Search strategy",
+    "Catalogue",
+    "Bibliography",
+    "Classification scheme"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: It shows how terms are combined for the best results."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The first step in constructing a search strategy is to:",
+   "options": [
+    "Define your topic",
+    "Choose your databases",
+    "Combine keywords",
+    "Limit results"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: For example, the impact of policies to tackle water pollution in the UK."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'AND' and 'OR' used to combine search terms are called:",
+   "options": [
+    "Boolean operators",
+    "Wild cards",
+    "Truncation symbols",
+    "Descriptors"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: They are search techniques."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Alternative keywords for a search term, such as 'legislation' for 'policies', are also known as:",
+   "options": [
+    "Synonyms",
+    "Antonyms",
+    "Acronyms",
+    "Homonyms"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: They broaden the search."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which symbol is used for truncation?",
+   "options": [
+    "*",
+    "?",
+    "#",
+    "&"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Wild cards use ? and #."
+  },
+  {
+   "difficulty": "easy",
+   "question": "To capture both 'colour' and 'color', the course suggests searching:",
+   "options": [
+    "colo?",
+    "colour AND color",
+    "colo#r",
+    "colo*r"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: The question mark handles alternative spellings."
+  },
+  {
+   "difficulty": "easy",
+   "question": "To capture 'organisation' or 'organization', the course suggests:",
+   "options": [
+    "organi#ation",
+    "organi?ation*",
+    "organi AND ation",
+    "organisation OR"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: # replaces a definite but variable character."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Combining 'UK OR United Kingdom OR Great Britain' does what to a search?",
+   "options": [
+    "Broadens it to include any of the terms",
+    "Narrows it to all terms",
+    "Excludes the terms",
+    "Sorts the results"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: OR combines synonyms."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a challenge of digital libraries?",
+   "options": [
+    "Technological obsolescence of hardware and software",
+    "Lack of global reach",
+    "Theft of books",
+    "Limited opening hours"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: New hardware and software must be bought."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The course says that without using digital libraries, your searches will be:",
+   "options": [
+    "Manual, tedious and less productive",
+    "Faster",
+    "More accurate",
+    "Free"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: You can't use databases, OER or OPAC."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is NOT a reason for the shift from traditional to electronic libraries?",
+   "options": [
+    "Easy access to information anytime and anywhere in traditional libraries",
+    "Growing holdings and lack of storage space",
+    "Information explosion making manual operations slow",
+    "Loss of accuracy in manual work"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Anytime, anywhere access is a benefit of digital libraries."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 'information explosion' creates which two challenges for traditional libraries?",
+   "options": [
+    "Storage space and organising the volume of information",
+    "Theft and fines",
+    "Staff salaries and power supply",
+    "Censorship and copyright"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Manual operations also take many hours."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why do journals in particular strain library space?",
+   "options": [
+    "They come in volumes and issues that accumulate quickly",
+    "They are very large books",
+    "They are kept on microfilm",
+    "They are never discarded by law"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Holdings grow fast while space is limited."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A digital library user can search the OPACs of many world libraries because digital libraries have:",
+   "options": [
+    "Global reach through international networks like the internet",
+    "Bigger buildings",
+    "More printed books",
+    "Card catalogues"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Users can also use online resources through the web."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which digital library advantage removes the challenge of geographical distance?",
+   "options": [
+    "Speedy delivery of copies to users on demand",
+    "Card filing",
+    "Printed catalogues",
+    "Reserved collections"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: This saves users' time."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Several users can simultaneously access a single electronic copy. This is a benefit of:",
+   "options": [
+    "Digital libraries",
+    "Book catalogues",
+    "Reserve collections",
+    "Traditional libraries"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Unlike a physical book."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the course's example topic, the keywords include:",
+   "options": [
+    "Policies, pollution and United Kingdom",
+    "Water, impact and tackle",
+    "What, are and the",
+    "Law, colour and organization"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Choosing keywords is step two."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What is the purpose of identifying alternative terminology?",
+   "options": [
+    "To make the search as broad as possible and capture more relevant articles",
+    "To narrow the search",
+    "To avoid using databases",
+    "To spell-check the topic"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: For example water contamination or water impurity."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the course, which of these is listed as a step after combining keywords?",
+   "options": [
+    "Limiting",
+    "Defining the topic",
+    "Choosing keywords",
+    "Identifying synonyms"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: The final step is choosing databases."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which Boolean operator combines different concepts so all must be present?",
+   "options": [
+    "AND",
+    "OR",
+    "NOT",
+    "NEAR"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Example: (water pollution OR ...) AND (policies OR ...)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Digital libraries can reformat electronic information:",
+   "options": [
+    "To the specification of users",
+    "Only into print",
+    "Only into microfilm",
+    "Not at all"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: This improves user satisfaction."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The course concludes that retrieved digital materials should be:",
+   "options": [
+    "Screened to eliminate junk before use",
+    "Used without checking",
+    "Printed immediately",
+    "Deleted"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Not all retrieved materials are useful."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Digital libraries need what additional skill from staff and users?",
+   "options": [
+    "Using search tools such as advanced search features",
+    "Filing cards",
+    "Binding books",
+    "Translating manuscripts"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Content must be collated, organised and retrieved properly."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which pair correctly names challenges of establishing digital libraries?",
+   "options": [
+    "Funding for costly equipment, and copyright issues",
+    "Theft and shelf space",
+    "Card misfiling and dust",
+    "Slow manual operations and lost accuracy"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Electronic resources can be copied with impunity."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the qualities a digital library interface should have?",
+   "options": [
+    "Requires expert training before any use",
+    "User-friendly and easy to learn",
+    "Tolerates search input errors",
+    "Secure, reliable and information-centred"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It should be human-centred to enhance universal access."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How do digital libraries offer 'great user satisfaction'?",
+   "options": [
+    "By reducing cost and giving instantaneous, anytime-anywhere access",
+    "By lending more printed books",
+    "By charging higher fines",
+    "By keeping longer hours"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Through improved services."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the course's search strategy, '(water pollution OR water contamination OR water impurity) AND (policies OR law OR legislation)' illustrates:",
+   "options": [
+    "Combining synonyms with OR and concepts with AND",
+    "Truncation",
+    "Limiting by date",
+    "Choosing databases"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: This is step four."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which correctly matches the symbols in the course?",
+   "options": [
+    "* truncation; ? alternative spellings; # a variable character",
+    "* wild card; ? truncation; # Boolean",
+    "? truncation; * spelling; # AND",
+    "# truncation; * OR; ? AND"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: These are search techniques."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does a search strategy need to be systematic?",
+   "options": [
+    "So the search includes all relevant information on the topic",
+    "To reduce the number of databases",
+    "Because librarians require it",
+    "To avoid using keywords"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: You cannot start a search blindly."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is the correct order of the first four steps of a search strategy?",
+   "options": [
+    "Define topic, choose keywords, identify alternative terms, combine keywords",
+    "Choose databases, limit, define topic, combine",
+    "Combine keywords, define topic, limit, choose keywords",
+    "Identify synonyms, choose databases, define topic, limit"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Then limit and choose databases."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say manual library operations lose accuracy?",
+   "options": [
+    "The information explosion makes manual handling error-prone",
+    "Librarians are untrained",
+    "Computers are inaccurate",
+    "Books are poorly printed"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Operations also take many hours."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Technological obsolescence affects digital libraries because:",
+   "options": [
+    "New versions of hardware and software must be bought to keep access",
+    "Books become outdated",
+    "Users lose interest",
+    "The internet shuts down"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: This adds to the funding problem."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is copyright a bigger concern for digital libraries?",
+   "options": [
+    "Electronic resources can easily be copied with impunity",
+    "Digital works have no authors",
+    "Copyright does not apply online",
+    "Printed books are not protected"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It is discussed further in Module 6."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about using 'OR' is TRUE?",
+   "options": [
+    "It retrieves records containing any of the terms, widening results",
+    "It retrieves only records with all terms",
+    "It removes terms",
+    "It sorts by date"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: AND narrows; OR broadens."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's example research topic for a search strategy concerned:",
+   "options": [
+    "The impacts of policies to tackle water pollution in the United Kingdom",
+    "Library services in Nigeria",
+    "Climate change in Africa",
+    "Copyright in digital libraries"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Used to illustrate each step."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement best summarises the module's view of the traditional library system?",
+   "options": [
+    "It is obsolete and inefficient, giving way to more efficient electronic methods",
+    "It is better than digital libraries",
+    "It has no disadvantages",
+    "It will never change"
+   ],
+   "answer": 0,
+   "explanation": "M4U intro: Digital libraries save time and retrieve more relevant resources."
+  },
+  {
+   "difficulty": "easy",
+   "question": "SQ3R stands for:",
+   "options": [
+    "Survey, Question, Read, Recite, Review",
+    "Study, Question, Read, Repeat, Rest",
+    "Scan, Quiz, Read, Rewrite, Revise",
+    "Summarise, Question, Recall, Read, Repeat"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It is a reading/study formula for retaining information."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many hours of study per day does the course recommend on average?",
+   "options": [
+    "Four",
+    "One",
+    "Eight",
+    "Ten"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: The amount varies by individual."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Same time, same place, every day' describes:",
+   "options": [
+    "Studying in an appropriate setting",
+    "Over-learning",
+    "Taking notes",
+    "Reviewing"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Have a specific, conducive study place."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The first step of SQ3R, scanning a text to get its purpose and main ideas, is:",
+   "options": [
+    "Survey",
+    "Question",
+    "Read",
+    "Recite"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Also called skimming."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which SQ3R step helps put information into long-term memory by saying it in your own words?",
+   "options": [
+    "Recite",
+    "Survey",
+    "Question",
+    "Review"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Ask yourself questions or summarise orally."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Reviewing each time you study eliminates the need to:",
+   "options": [
+    "Cram for a test",
+    "Take notes",
+    "Read",
+    "Attend class"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: This is the last R of SQ3R."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When reading for content, you should look for:",
+   "options": [
+    "The main idea of each paragraph",
+    "Only pictures",
+    "The page numbers",
+    "The publisher"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Underline key ideas with a pencil."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which website does the course suggest for finding books to read?",
+   "options": [
+    "Goodreads.com",
+    "Wikipedia.org",
+    "Amazon.com",
+    "Google.com"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Local bookstores and libraries also help."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Meeting regularly with other committed readers to share reading experiences is:",
+   "options": [
+    "Joining a book club",
+    "Cramming",
+    "Skimming",
+    "Truncation"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It motivates you."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How long does the course suggest reading every day to build a good habit?",
+   "options": [
+    "15 to 20 minutes",
+    "5 hours",
+    "2 minutes",
+    "1 hour weekly"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Daily practice leads to success."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Before an exam, you should ensure you get:",
+   "options": [
+    "A full night's sleep",
+    "An all-night study session",
+    "Someone to write for you",
+    "No breakfast"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Your brain needs time to digest what you've read."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When the question paper is served, you should first:",
+   "options": [
+    "Read all the instructions carefully",
+    "Start writing immediately",
+    "Answer the hardest question",
+    "Leave early"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Then scan the whole paper."
+  },
+  {
+   "difficulty": "easy",
+   "question": "To get familiar with an exam's structure and format, you should:",
+   "options": [
+    "Review past exam papers",
+    "Avoid lecturers",
+    "Cram the night before",
+    "Skip revision classes"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Practise answering within the time limit."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why should you not rely on inspiration for motivation to study?",
+   "options": [
+    "Like an athlete in training, you must stick to your schedule whether motivated or not",
+    "Inspiration always comes",
+    "Motivation is not needed",
+    "Only exams need motivation"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Motivate yourself, e.g. by moving from the known to the unknown."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to researchers, a well-kept notebook is correlated with:",
+   "options": [
+    "High grades",
+    "Low grades",
+    "Late submissions",
+    "More reading time"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Orderliness and good time management."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Psychologists say that after you can say 'I know this material', you should continue studying it for an additional:",
+   "options": [
+    "One-fourth of the original study time",
+    "Twice the original time",
+    "Ten minutes",
+    "One week"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: This is over-learning."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In an experiment, students who over-learned material retained how much more after a month?",
+   "options": [
+    "Four times as much",
+    "Twice as much",
+    "The same",
+    "Half as much"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Over-learning enhances memory."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Turning titles, headings and subheadings into questions is part of which SQ3R step?",
+   "options": [
+    "Question",
+    "Survey",
+    "Read",
+    "Review"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It gives purpose and improves concentration."
+  },
+  {
+   "difficulty": "medium",
+   "question": "During the 'Read' step you should:",
+   "options": [
+    "Reduce speed for difficult passages and read one section at a time",
+    "Read as fast as possible",
+    "Skip graphs and captions",
+    "Avoid rereading"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Look for answers to your questions."
+  },
+  {
+   "difficulty": "medium",
+   "question": "'Triple strength learning' involves:",
+   "options": [
+    "Seeing, saying and hearing",
+    "Reading, writing and sleeping",
+    "Skimming, scanning and cramming",
+    "Listening, copying and memorising"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Quadruple strength adds writing."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When you meet unfamiliar words while reading, the course advises you to:",
+   "options": [
+    "List them, look them up at a stopping point, then reread the sentences",
+    "Skip them",
+    "Stop reading entirely",
+    "Guess and move on"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: This puts the words in context."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Metaphor, hyperbole, personification and alliteration are examples of:",
+   "options": [
+    "Literary devices",
+    "Boolean operators",
+    "Study schedules",
+    "Reference sources"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Knowing them enriches your reading."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A tool that lets you follow online blogs, newspapers and magazines in organised folders is a:",
+   "options": [
+    "News aggregator",
+    "Citation manager",
+    "Search strategy",
+    "Catalogue"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It connects reading to everyday life."
+  },
+  {
+   "difficulty": "medium",
+   "question": "During an exam, the course advises spending more time on questions that:",
+   "options": [
+    "Carry weightier marks",
+    "Are at the end",
+    "Are shortest",
+    "You find hardest"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Check how much each question is worth."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which question should you answer first in an exam?",
+   "options": [
+    "The one you can best answer, to boost confidence",
+    "The hardest one",
+    "The last one",
+    "The one with the fewest marks"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Then plan time per question."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When reviewing answers at the end, where should you start?",
+   "options": [
+    "With the questions you are least confident about",
+    "With the first question",
+    "With the easiest question",
+    "With the longest answer"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Try to finish early to allow review."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the course's steps to developing good study skills?",
+   "options": [
+    "Relying on inspiration for motivation",
+    "Making and keeping a study schedule",
+    "Taking good notes as insurance against forgetting",
+    "Over-learning material"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: The course says do NOT rely on inspiration."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is time spent taking notes described as 'not lost' but a time-saver?",
+   "options": [
+    "Notes let you recall main points quickly before exams without rereading everything",
+    "Notes replace textbooks completely",
+    "Lecturers mark notes",
+    "Notes are needed to enter exams"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Good notes are a must for last-minute review."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which activity belongs to the 'Survey' step of SQ3R?",
+   "options": [
+    "Looking at titles, headings, captions and introductory and concluding paragraphs",
+    "Summarising in your own words",
+    "Answering chapter questions",
+    "Re-reading everything at the end"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It gives the main ideas before detailed reading."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should you manipulate material by writing, reading, touching, hearing and saying it?",
+   "options": [
+    "The more senses used, the more likely you are to remember",
+    "To finish faster",
+    "To avoid note-taking",
+    "To impress lecturers"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: This supports over-learning."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course compares a student's preparation for exams to:",
+   "options": [
+    "An athlete-in-training who practises daily",
+    "A soldier at war",
+    "A farmer waiting for rain",
+    "A tourist sightseeing"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Don't wait for inspiration."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is the purpose of 'appreciating contextual meanings' while reading?",
+   "options": [
+    "Using literary, historical or social context to understand unfamiliar words or ideas",
+    "Memorising definitions only",
+    "Reading faster",
+    "Skipping difficult passages"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It is one of the reading skills."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why read reviewers' comments before choosing a book?",
+   "options": [
+    "It helps you learn literary criticism and articulate your own taste",
+    "Reviews replace reading",
+    "They give exam answers",
+    "They are always correct"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It can also start informed conversations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "What does the course say about setting reading goals?",
+   "options": [
+    "They must be realistic and achievable, e.g. a chapter a day or a novel a week",
+    "Set as many as possible",
+    "Avoid goals entirely",
+    "Only teachers should set them"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Reasonable goals motivate you."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, why might a student's own textbook reading miss concepts that lecture notes capture?",
+   "options": [
+    "Lecturers explain and highlight important information during lectures",
+    "Textbooks are wrong",
+    "Notes are longer",
+    "Textbooks have no index"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Borrow someone's notes to fill gaps."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the course's ways to ensure readiness for an exam?",
+   "options": [
+    "Staying up all night cramming",
+    "Starting to study early",
+    "Knowing the exam venue and time",
+    "Reviewing past papers"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: The course says avoid cramming."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should you avoid talking too much to other students just before an exam?",
+   "options": [
+    "To keep calm and avoid panic",
+    "It is forbidden",
+    "They will copy you",
+    "It wastes paper"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Early preparation builds self-confidence."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How should the volume and difficulty of a course affect your preparation?",
+   "options": [
+    "They determine how early you should start serious studying",
+    "They don't matter",
+    "Harder courses need less time",
+    "You should start the night before"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Also understand your own rate of assimilation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Paying close attention during lecturers' exam revision is useful because:",
+   "options": [
+    "Clues about areas of concentration may be released consciously or unconsciously",
+    "Lecturers give out the exam",
+    "Attendance is graded",
+    "It replaces studying"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Find out about the exam format too."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Intellectual property rights are:",
+   "options": [
+    "Legal rights over creations of the mind",
+    "Rights to own land",
+    "Rights to borrow books",
+    "Rights to vote"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: They give creators exclusive rights to benefit from their work."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The world's first copyright law, enacted in England in 1710, was the:",
+   "options": [
+    "Statute of Anne",
+    "Berne Convention",
+    "Copyright Act of 1790",
+    "Copyright Act of 1976"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: It gave copyright to the original owner for fixed terms."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which international agreement of 1886 provided mutual recognition of copyright between nations?",
+   "options": [
+    "Berne Convention",
+    "Statute of Anne",
+    "Geneva Convention",
+    "Vienna Convention"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: It remains the basis of international copyright law."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which type of intellectual property covers signs or symbols identifying goods and services?",
+   "options": [
+    "Trademarks",
+    "Patents",
+    "Copyright",
+    "Trade secrets"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Patents cover inventions."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which type of intellectual property covers new, non-obvious, industrially applicable inventions?",
+   "options": [
+    "Patents",
+    "Trademarks",
+    "Industrial designs",
+    "Neighbouring rights"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: These are the patent criteria."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Plagiarism is defined as:",
+   "options": [
+    "Taking the original work of another and presenting it as your own",
+    "Copying with permission",
+    "Quoting with a citation",
+    "Reading another's book"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: 'Work' includes ideas, words and images."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Copyright infringement is a construct of law, while plagiarism is a construct of:",
+   "options": [
+    "Ethics",
+    "Science",
+    "Economics",
+    "Religion"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Plagiarism is an ethical violation."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The two most common referencing styles are:",
+   "options": [
+    "Harvard and APA",
+    "MLA and Chicago",
+    "Vancouver and OSCOLA",
+    "AMS and MHRA"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: There is no single standard style."
+  },
+  {
+   "difficulty": "easy",
+   "question": "APA stands for:",
+   "options": [
+    "American Psychological Association",
+    "Academic Publishing Authority",
+    "American Publishing Agency",
+    "Association of Printed Articles"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: APA is used mostly in the social sciences."
+  },
+  {
+   "difficulty": "easy",
+   "question": "OSCOLA is a referencing style for:",
+   "options": [
+    "Legal authorities",
+    "Medicine",
+    "Engineering",
+    "Music"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: Oxford Standard for the Citation of Legal Authorities."
+  },
+  {
+   "difficulty": "easy",
+   "question": "DOI stands for:",
+   "options": [
+    "Digital Object Identifier",
+    "Document Online Index",
+    "Digital Online Information",
+    "Data Object Indicator"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: A permanent link to an online resource."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In Harvard style, a reference list is arranged:",
+   "options": [
+    "Alphabetically by author's last name",
+    "By date only",
+    "By page count",
+    "Randomly"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: Multiple works by one author are listed by date."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In APA in-text citations, which symbol joins the names of two authors?",
+   "options": [
+    "&",
+    "and",
+    "+",
+    "/"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: e.g. (Okpala & Igbeka, 2009)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which right belongs ONLY to the copyright holder?",
+   "options": [
+    "The right to reproduce (copy) the work",
+    "The right to read the work",
+    "The right to cite the work",
+    "The right to review the work"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Also derivatives, distribution and public performance."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Neighbouring rights cover original works of authorship in:",
+   "options": [
+    "Performing and broadcasting organisations",
+    "Micro-electronics layouts",
+    "Secret business information",
+    "Ornamental designs"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Topography of semiconductor products covers micro-electronics layouts."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which type of intellectual property protection covers secret business information?",
+   "options": [
+    "Trade secrets",
+    "Copyright",
+    "Patents",
+    "Industrial designs"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Protection against unfair competition covers all types."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The United States enacted its copyright act, based on the Statute of Anne, in:",
+   "options": [
+    "1790",
+    "1710",
+    "1886",
+    "1976"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Other countries followed England."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Under the Statute of Anne, authors had to register copyrighted works at:",
+   "options": [
+    "Stationers' Hall",
+    "The British Museum",
+    "Parliament",
+    "The Library of Congress"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: They also deposited copies at copyright libraries."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which Act permits some copying without permission under 'fair use'?",
+   "options": [
+    "The Copyright Act of 1976",
+    "The Statute of Anne",
+    "The Berne Convention",
+    "The Copyright Act of 1790"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: It gave factors for fair-use analysis."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The two purposes of copyright law are:",
+   "options": [
+    "Economic and moral",
+    "Political and religious",
+    "Social and military",
+    "Legal and medical"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Rewarding creators and protecting the work's integrity."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is NOT a factor in fair-use analysis?",
+   "options": [
+    "The author's nationality",
+    "The purpose and character of the use",
+    "The nature of the copyrighted work",
+    "The effect on the work's potential market"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: The amount used is also a factor."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The general Harvard format for a book reference is:",
+   "options": [
+    "Last name, First initial. (Year). Title. City: Publisher, Page(s)",
+    "Title. Author. Year. Publisher",
+    "(Year) Author, Title, City",
+    "Publisher: City. Title. Year. Author"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: The first edition is not stated."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In Harvard in-text citations, when there are more than three authors, you use:",
+   "options": [
+    "The first author's last name followed by 'et al' and the year",
+    "All authors' names",
+    "Only the year",
+    "The title instead"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: e.g. Potter et al. (2013)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In APA, for titles of articles or book chapters you capitalise:",
+   "options": [
+    "Only the first word (and proper nouns)",
+    "Every word",
+    "No words",
+    "Only nouns"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: Journal and book titles are italicised."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In APA journal references, the volume number is:",
+   "options": [
+    "Italicised, with no 'vol' before it",
+    "Underlined with 'vol.'",
+    "In bold with 'Volume'",
+    "Omitted"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: The issue number follows in brackets with no space."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why is DOI preferred over URL in references?",
+   "options": [
+    "DOI is permanent while URLs can change",
+    "URLs are longer",
+    "DOI is shorter",
+    "URLs are illegal"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: Use the URL only when there is no DOI."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about plagiarism and copyright infringement is TRUE?",
+   "options": [
+    "Not all plagiarisms are infringements and not all infringements are plagiarisms",
+    "They are identical",
+    "All plagiarism is legal",
+    "Attribution makes any copying legal"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: They overlap but differ."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why can works in the public domain be plagiarised but not infringed?",
+   "options": [
+    "They are not protected by copyright, but presenting them as yours is still unethical",
+    "They are secret",
+    "They are patented",
+    "They are always attributed"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Plagiarism is about ethics, not legal protection."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which of these can be plagiarised but generally does NOT qualify for copyright protection?",
+   "options": [
+    "Ideas, facts and general plot elements",
+    "A published novel",
+    "A photograph",
+    "A blog post"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Copyright protects expression, not ideas."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Submitting a purchased essay with the seller's permission is:",
+   "options": [
+    "Not an infringement, but still plagiarism",
+    "Both legal and ethical",
+    "An infringement but not plagiarism",
+    "Neither"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: The work is not originally yours."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Passing out copies of a play without permission, even while crediting the author, is:",
+   "options": [
+    "Most likely still a copyright infringement",
+    "Fair use",
+    "Plagiarism only",
+    "Legal because it is attributed"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Attribution generally doesn't make infringement legal."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How did the Berne Convention change copyright registration?",
+   "options": [
+    "It removed the need for registration; copyright exists once a work is recorded",
+    "It required registration in every country",
+    "It abolished copyright",
+    "It applied only to books"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: It also extended protection to unpublished works."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The moral purpose of copyright gives the author the right to:",
+   "options": [
+    "Object to distortion or modification that would harm their honour or reputation",
+    "Earn royalties only",
+    "Ban all quotations",
+    "Censor reviews"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: The economic purpose encourages creativity through reward."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Copyright tries to balance the interest of the author with that of the:",
+   "options": [
+    "User/public",
+    "Government",
+    "Publisher only",
+    "Printer"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: The essence of writing is for the public to use the ideas."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In Harvard style, which detail is always included for eBooks, even for a first edition?",
+   "options": [
+    "The edition statement",
+    "The ISBN",
+    "The price",
+    "The translator"
+   ],
+   "answer": 0,
+   "explanation": "M6U3: Also the format, URL and access date."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In APA, how do you cite a source you found cited within another work?",
+   "options": [
+    "(Smith, 2008, as cited in Jones, 2010), listing only Jones in the reference list",
+    "List both in the reference list",
+    "Cite only Smith",
+    "Don't cite it"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: Only the secondary source appears in the list."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is an APA general referencing rule?",
+   "options": [
+    "Every reference in the list must be cited in the text, and vice versa",
+    "Reference lists are ordered by date",
+    "Journal titles are never italicised",
+    "Organisation names are always abbreviated"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: Arrange alphabetically by surname too."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In APA journal references, issue numbers should NOT be included when:",
+   "options": [
+    "The journal has continuous pagination",
+    "The journal is online",
+    "There are two authors",
+    "The article is short"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: Don't write 'P' before page numbers either."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In APA, where does the full stop go when a citation ends a sentence?",
+   "options": [
+    "After the reference",
+    "Before the reference",
+    "There is no full stop",
+    "Inside the brackets"
+   ],
+   "answer": 0,
+   "explanation": "M6U4: e.g. ... at its lowest ebb (Okpala, 2008)."
+  }
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "code": "INR122",
+ "modules": [
+  {
+   "title": "Module 1: The Study of International Relations",
+   "intro": "This module introduces International Relations (IR) as a field: how scholars define it, how world wars shaped its growth, how it relates to Political Science, what 'the international system' means to liberals and realists, the nature and importance of IR, and why concepts matter for studying it.",
+   "units": [
+    {
+     "title": "Unit 1: Meaning and Study of International Relations",
+     "overview": "IR began as a branch of Political Science and became independent, especially after the Second World War. Because states' actions affect each other, rules and understanding of global interaction are needed. Scholars disagree on one definition, so the course adopts an operational one.",
+     "points": [
+      "There is no single accepted definition, partly because of the field's complexity and origins. Sir Alfred Zimmern (Oxford, 1935) called IR 'a bundle of subjects' stretching from the natural sciences to moral philosophy.",
+      "Frederick Dunn: IR is the actual relations across national boundaries, or our body of knowledge of them. The course says this is both too broad and too restrictive. Trevor Taylor (1978): IR explains political activities across state boundaries, chiefly between governments.",
+      "Nicholas Spykman: relations between individuals of different states. Quincy Wright: relations between many entities of uncertain sovereignty, not limited by legal formalism. Karen Mingst: interactions among states, IGOs, NGOs, sub-national bodies and individuals.",
+      "The course adopts Stanley Hoffman's operational definition: IR concerns 'the factors and activities which affect the external policies and power of the basic units into which the world is divided', including social, economic, cultural and religious activity that has political implications.",
+      "Early IR was diplomatic history and international law: static, legalistic, blow-by-blow description with no theory.",
+      "WWI (about 9 million battle deaths) stimulated the field. The Royal Institute of International Affairs (London) and the Council on Foreign Relations (New York) were set up, the first chair was created at the University College of Wales (1922), and the Bolshevik Revolution (1917) challenged the old paradigm.",
+      "Idealists/utopians (post-WWI): human nature is good, and evil institutions cause war, so war can be removed with global solutions. WWII discredited them, and Political Realism (E.H. Carr, Morgenthau, Kennan, Kissinger) argued that states must seek power and that balance of power brings stability.",
+      "IR versus Political Science: IR works in an environment with no supreme authority. Manning: IR starts with context, then content. Political Science studies how governments decide; IR studies what they decide. Some IR scholars use a 'state as actors' approach that ignores domestic decision-making. The two fields need separate theories but should cooperate."
+     ],
+     "terms": [
+      [
+       "Idealism/Utopianism",
+       "View that people are good and institutions cause war"
+      ],
+      [
+       "Political Realism",
+       "View that states must pursue power; balance of power keeps peace"
+      ],
+      [
+       "Operational definition",
+       "A working definition adopted for study"
+      ]
+     ],
+     "tip": "Match each scholar to his definition: Zimmern (bundle of subjects), Dunn, Taylor, Spykman, Wright, Mingst, Hoffman (adopted)."
+    },
+    {
+     "title": "Unit 2: The International System",
+     "overview": "A system is a whole made of interacting parts. Applied to the world, states and other entities are the parts of an international system. Liberals and realists understand this system very differently.",
+     "points": [
+      "The Oxford Dictionary defines a system as a set of connected or interdependent things forming a complex unit. Beer and Ulam: a system implies a high degree of interdependence. Frankel: a number of interacting units. The international system differs from biological systems, but it has units, rules, norms and boundaries.",
+      "Spiro: the idea of an international system is abstract and theoretical but useful for thinking. Easton and Almond applied systems analysis to political systems; Waltz and Kaplan applied it to the international system.",
+      "Kenneth Waltz (1979): a system has a structure and units. The units (sovereign states) are interdependent. The structure is the ordering principle that ranks them and arranges alliances.",
+      "Hoffman (1965): the international system is a pattern of relations among the basic units, defined by their objectives, tasks and means. Dougherty and Pfaltzgraff (1997): a set of polities linked by interactions, but only if the polities are sovereign.",
+      "Liberal view 1: the system is a process, not a structure, with many actors (states, UN, Human Rights Watch, multinational corporations, parliaments) and many interests. Keohane and Nye's Power and Interdependence: actors are sensitive and vulnerable to each other, there are multiple channels, and issues have no hierarchy.",
+      "Liberal view 2: the English school (Hedley Bull and Adam Watson). An international society is more than a system: its members communicate, accept common rules and institutions, and share a 'we-ness'.",
+      "Liberal view 3: neo-liberal institutionalism. It accepts anarchy and self-interest, but institutions built out of self-interest moderate behaviour because states expect to meet again.",
+      "Realist view: the system is anarchic, with no authority above the sovereign state, so each state must look out for itself. Traditional realists say states shape the system; neo-realists say structure constrains states. Systems are classified by polarity (unipolar, bipolar, multipolar) and stratification."
+     ],
+     "terms": [
+      [
+       "Anarchy",
+       "Absence of authority above sovereign states"
+      ],
+      [
+       "Polarity",
+       "Number of dominant powers: uni-, bi-, multipolar"
+      ],
+      [
+       "Interdependence",
+       "Mutual sensitivity/vulnerability among actors"
+      ],
+      [
+       "International society",
+       "Actors sharing rules, institutions and identity"
+      ]
+     ],
+     "tip": "Know the three liberal conceptions plus the realist view, with their scholars: Keohane and Nye; Bull and Watson; neo-liberal institutionalism; Waltz."
+    },
+    {
+     "title": "Unit 3: The Nature and Importance of International Relations",
+     "overview": "IR is dynamic, driven by interests and conducted in anarchy among many actors. Studying it helps scholars and policy makers understand, predict and manage global events.",
+     "points": [
+      "IR is dynamic because the world keeps changing and has many state and non-state actors. States remain the primary unit, but non-state actors can shape global politics and the economy.",
+      "The environment is 'porous': new actors such as terrorist groups can emerge and push the limits of existing theories, so frameworks keep expanding.",
+      "Is IR a discipline or a science? Palmer and Perkins say it lacks a clear framework and depends on other disciplines. Measured by Dale Fuller's definition of science (data, method and exact prediction), it is not a science, because human behaviour is unpredictable. But by Morton Kaplan's criteria (skills and techniques, theory, subject matter) it is a discipline.",
+      "Interests drive IR: states protect core values and will even go to war for them, so 'there is no permanent friend and no permanent enemy, but permanent interest'. Superpowers intervene only when it serves their interest, and there is no global sovereign.",
+      "Importance: shows how people and nations act, so we can encourage cohesion; helps the world escape past miseries; explains the key actors and the anarchic environment; and supports policy, for example understanding groups like Boko Haram so states can tackle them together.",
+      "It also allows reasonable prediction from regular past patterns, pushes nations toward collaboration since no nation can live in autarchy (climate change, terrorism, insecurity, economic meltdown), and helps manage patterns that could cause conflict.",
+      "Limitation: many international problems are simply unsolvable in a world divided by politics and ideology, and a state's survival may depend on how well its leaders manage relations."
+     ],
+     "terms": [
+      [
+       "Autarchy (autarky)",
+       "Complete self-sufficiency/isolation"
+      ],
+      [
+       "Non-state actor",
+       "Entity other than a state that influences world affairs (NGOs, MNCs, terrorist groups)"
+      ],
+      [
+       "Porous environment",
+       "Open system where new influential actors can emerge"
+      ]
+     ],
+     "tip": "Three features of IR's nature: dynamic, interest-driven, anarchic. Science (Fuller) versus discipline (Kaplan) is a likely MCQ."
+    },
+    {
+     "title": "Unit 4: The Importance of Concepts to IR Study",
+     "overview": "Concepts are abstract or general ideas drawn from specific instances. They are the building blocks of thought and communication, so every discipline, IR included, relies on its own set of concepts.",
+     "points": [
+      "Ockham: concepts have a dual role. Psychologically, they are units of thinking acquired through experience. Linguistically, a concept is a 'mental word' in a mental language with its own syntax. The two roles mirror each other.",
+      "Concepts can be about individuals (Socrates), classes (elite, masses) or principles (sovereignty).",
+      "Sortal concepts (count nouns such as dog, cup, person) give criteria for individuation (where one object ends and another begins) and identity (whether it is the same object again). They are a subset of 'kind concepts', which also include gold and water.",
+      "Concepts are mental representations of categories and make communication possible. Jonassen's robin example shows that without concepts you would have to describe every feature each time.",
+      "In IR, concepts give beginners a first grasp of ideas, and scholars 'would be at sea' without them. But Aron (1966) warns that the ambiguity of IR is part of reality itself, not a failure of concepts.",
+      "Example: 'sovereignty' captures a state's freedom from external control and its internal ability to administer its territory."
+     ],
+     "terms": [
+      [
+       "Concept",
+       "Abstract/general idea derived from specific instances"
+      ],
+      [
+       "Sortal concept",
+       "Concept giving criteria for counting and identity"
+      ],
+      [
+       "Sovereignty",
+       "Freedom from external control plus internal self-rule"
+      ]
+     ],
+     "tip": "Remember Ockham's dual role (psychological and linguistic) and Aron's point about ambiguity."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: Concepts in International Politics",
+   "intro": "This module covers four core concepts of international politics: war (its meaning, causes and types), the actors that make up the international system, national interest, and balance of power as a way of managing peace and war.",
+   "units": [
+    {
+     "title": "Unit 1: The Concept of War",
+     "overview": "Security is the most pressing issue in IR. Because states exist in anarchy, with no central authority and only weak recourse through international law and organizations, the course says war is inevitable. The unit defines war, examines theories of its causes, and classifies its types.",
+     "points": [
+      "War is widespread conflict between states, organizations or large groups, marked by lethal violence against combatants or civilians. It is armed conflict meant to produce a winner and a vanquished. Peace is usually defined as the absence of war.",
+      "Classic definitions: Clausewitz, 'an act of violence to compel our opponent to fulfil our will', a continuation of politics by other means. Sun Tzu: 'a matter of life and death, a road to either safety or to ruin'. Black's Law Dictionary: hostile contention by armed forces between nations or citizens of one state. Webster: open and declared armed conflict between states, which is a rationalist view that war must be declared and between states.",
+      "John Keegan's political-rationalist model: war is orderly, between states, with declared beginnings and expected ends, identifiable combatants and obedient subordinates.",
+      "Theories of causes disagree, because wars are complex (Ojo and Sesay, 1988). Marxian theory: monopolistic capitalism creates class struggle at home and war abroad as capitalists seek markets, raw materials and investment, first in colonial conquest and then among themselves (Lenin).",
+      "Military-industrial complex theory: bankers, munitions makers, ex-soldiers in arms firms, career soldiers, arms-industry owners, officials and legislators whose constituencies gain from defence spending all profit from tension and promote conflict (Rosen, 1973). The weakness of the theory is that it assumes private interest drives policy, whereas survival issues bring out principled conviction.",
+      "Evil nature of man: St Augustine, Malthus, Swift and Niebuhr ('dark, unconscious sources in the human psyche'). Morgenthau: man's ineradicable lust for power turns churches into political organizations, revolutions into dictatorships, and patriotism into imperialism.",
+      "Limited war has limited goals (territory, a change in behaviour), conventional weapons and limited targets, and does not annihilate the opponent. From the US perspective: Korea, Vietnam, the Gulf (1991), Afghanistan (2001) and Iraq (2003, the only case where the capital, Baghdad, was occupied). For the countries attacked these were not limited.",
+      "Total war mobilises all resources and the population, with little or no distinction between civilians and combatants. It ran from the French Revolutionary Wars to WWII and was later replaced by guerrilla warfare and WMDs.",
+      "Civil war is fought between factions over territory or government: the American, Russian and Nigeria-Biafra wars. There were about 50 between 1816 and WWI and about 195 in the 1990s alone. Causes include failed states, secession, and ethnic, clan or religious struggles. Refugees, funding and arms sales make civil wars international.",
+      "Asymmetric warfare (Mack, 1975) is between unequal parties, with the weak exploiting the strong side's weaknesses: guerrillas (Algerians against the French, the Vietcong against the US) or terrorism (al-Qaeda against US embassies in Africa in 1998 and US cities in 2001), often using the enemy's own system against it."
+     ],
+     "terms": [
+      [
+       "Limited war",
+       "War with limited aims, weapons and targets"
+      ],
+      [
+       "Total war",
+       "War mobilising all resources and the whole population"
+      ],
+      [
+       "Asymmetric warfare",
+       "War between unequal parties using unconventional tactics"
+      ],
+      [
+       "Military-industrial complex",
+       "Interest groups that profit from defence spending"
+      ]
+     ],
+     "tip": "Pair each theorist with his idea (Clausewitz, Sun Tzu, Keegan, Lenin, Rosen, Niebuhr, Morgenthau), and know examples of each type of war."
+    },
+    {
+     "title": "Unit 2: Actors in the International System",
+     "overview": "An actor is anyone who can play a role in the system. The state has been the key actor since Westphalia, but the state-centric view is now criticised: governmental and non-governmental non-state actors also shape world events.",
+     "points": [
+      "An international actor is any social structure able to act and influence the international system. The state, or nation-state, is the main one.",
+      "The state-centric view grew with the European state system after the Peace of Westphalia (1648), which ended the hierarchical Christian commonwealth under the Pope and Holy Roman Emperor and created legally equal sovereign states (Rosenau, 1972).",
+      "Criticism (Nye and Keohane, 1973): absolute sovereignty has no empirical basis now, and all states, even superpowers, face external constraints on both foreign and domestic politics.",
+      "After 1945 the world became more hierarchical. US dominance in the West and Soviet dominance in the socialist bloc made the equality of states 'suspect'. Many African, Asian and Latin American states depend on others: Francophone Africa on France for security and economy, African governments on food and loans from the US and EU, and Latin American regimes on US military and economic support.",
+      "Non-state actors are defined by behaviour, not legal sovereignty. Hopkins and Mansbach: an actor has 'behavioural attributes of autonomy', meaning it can act with consequences not fully predictable from others. Because of interdependence, actors are only 'relatively autonomous'.",
+      "Governmental non-state actors are international institutions created by states for goals they cannot meet alone. Supranational institutions (mostly European, since 1950) can bind members even without their consent. 19th-century bodies were technical; 20th-century ones are political: the League of Nations, UN, OAU/AU, NATO, EEC and OPEC.",
+      "These institutions have large bureaucracies, funds and loyal staff. The UN has deployed peacekeepers (Congo, Lebanon, Cyprus), and NATO statements outweigh those of individual members. Their decisions affect non-members too: for example, a NATO rise in defence spending may cut Western aid to the Third World.",
+      "Non-governmental actors are transnational groups of individuals with shared interests. Religious: the World Council of Churches, International Council of Jewish Women, World Muslim Congress. Humanitarian and welfare: the Red Cross, OXFAM, Caritas, Amnesty International, and the Ford and Rockefeller Foundations. They are non-political but influential."
+     ],
+     "terms": [
+      [
+       "Actor",
+       "Any entity able to act and influence the international system"
+      ],
+      [
+       "Supranational institution",
+       "Body whose decisions bind members even without their consent"
+      ],
+      [
+       "State-centric view",
+       "View that states alone explain international behaviour"
+      ]
+     ],
+     "tip": "Classify examples correctly: governmental non-state actors (UN, AU, NATO, OPEC) versus non-governmental actors (Red Cross, OXFAM, Amnesty)."
+    },
+    {
+     "title": "Unit 3: National Interest",
+     "overview": "Every state designs foreign policy to protect its interests, whether political, economic or social, and may go to war for them. National interest is a vague, contested concept, so the unit compares definitions and classifies types of interest.",
+     "points": [
+      "Why controversial: many interpretations, abuse by politicians, difficulty of analysis, and no universally accepted definition.",
+      "Definitions: the Brookings Institution, 'the general and continuing ends for which a nation acts'. Lerche and Said: the long-term, continuing purpose that state, nation and government all serve. Both treat it as a permanent guide. Dyke treats it as an action, an interest the state seeks to protect or achieve against others.",
+      "Joseph Frankel's three levels. Aspirational: a vision of the good life, ideal goals not immediately attainable, such as rapid technological development for Third World states. Operational: the sum of interests and policies actually pursued. Polemic: used in argument to explain, justify or criticise, mainly to prove oneself right.",
+      "Arnold Wolfers: calls for policy to reflect the national interest ask leaders to rise above narrow sectional economic interests to the interests of the whole nation.",
+      "Deductions: every state has goals to promote against others, its foreign policy should reflect them, and success or failure is judged by whether they are achieved. In sum, national interest is the cherished values a nation sees as vital and will go to war for.",
+      "Vital/core/primary interests (Hartmann: essentially conservative): national survival, territorial integrity, citizens' lives, and political, economic, religious and social institutions. States will go to war for these.",
+      "Secondary/variable interests are less stable and change more often, but can support vital ones. The main example is protecting nationals and their investments abroad through embassies: repatriating bodies of the dead, interceding with host governments, and helping in court cases.",
+      "General/complementary interests (Thomas Robinson) apply to large areas, many nations or fields such as trade, disarmament and navigation. They are long-term and need other states' cooperation, for example African liberation from minority white regimes, or global peace and security."
+     ],
+     "terms": [
+      [
+       "National interest",
+       "Values a state treats as vital and will defend, even by war"
+      ],
+      [
+       "Vital interest",
+       "Core survival interests, worth going to war for"
+      ],
+      [
+       "Aspirational level",
+       "Frankel: ideal long-term goals of the state"
+      ]
+     ],
+     "tip": "Know Frankel's three levels and the three types of interest (vital, secondary, general), each with an example."
+    },
+    {
+     "title": "Unit 4: Balance of Power",
+     "overview": "Balance of power is an ancient idea for managing war and peace: distributing power so that no single state can dominate or attack others with impunity. The unit explains it as a situation, a policy and a system, and lists its techniques.",
+     "points": [
+      "Definitions: Morgenthau, power distributed among several nations with approximate equality. Quincy Wright: a system that convinces any state that aggression will meet an invincible combination of others. In essence, it is an equilibrium among great powers that discourages unilateral aggression.",
+      "Ernest Haas lists eight meanings: distribution of power, equilibrium, hegemony or imbalance, stability or peace, instability and war, power politics generally, a universal law of history, and a guide to policy-making.",
+      "Dougherty and Pfaltzgraff group these as a situation or condition (widespread satisfaction with the power distribution), a universal tendency or law (allows prediction), a guide for diplomacy (tells statesmen when to act against a disruptor), and a mode of system maintenance.",
+      "As a situation: equilibrium is rough equality. Castlereagh (British foreign secretary, 1820s) spoke of a 'just equilibrium' preventing any state from imposing its will. Disequilibrium is imbalance, which statesmen actually seek in their own favour. Morgenthau: nations aim at superiority, not equality, and seek the maximum power obtainable because they cannot foresee their own miscalculations.",
+      "As a policy: a deliberate effort to create or keep equilibrium. Churchill called it 'the wonderful, unconscious tradition of British foreign policy'. Morgenthau, likening the system to Hobbes's state of nature, treats it as a synonym for the struggle for power: counteracting another nation's power by matching or exceeding it.",
+      "As a system: a pattern of inter-state relations. A.J.P. Taylor found it worked in Europe from 1848 to 1918 almost as purely as before the French Revolution.",
+      "Techniques: undermining enemy strength (inciting treason or revolution, keeping rivals divided); acquiring territory (common in the 18th century, with treaties for territorial compensation); armaments (the Anglo-German naval race, the German-French armies before WWI, the US-Soviet arms race); disarmament (proportionate cuts, because arms races are unstable and costly); and acquiring allies, based on interest and capabilities, not friendship."
+     ],
+     "terms": [
+      [
+       "Balance of power",
+       "Distribution of power preventing any one state from dominating"
+      ],
+      [
+       "Equilibrium",
+       "Rough equality of power between states or blocs"
+      ],
+      [
+       "Disequilibrium",
+       "Imbalance; often sought in one's own favour"
+      ]
+     ],
+     "tip": "Know the three usages (situation, policy, system), the five techniques, and who said what: Morgenthau, Wright, Haas (8 meanings), Castlereagh, Churchill, Taylor."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Concepts in International Law",
+   "intro": "This module explains what international law is and where it comes from, then turns to four legal concepts with real-world bite: extradition (bringing fugitives to justice), war crimes (limits even in war), terrorism (violence for political ends) and genocide (destroying a group).",
+   "units": [
+    {
+     "title": "Unit 1: The Concept of International Law",
+     "overview": "Without law, society becomes a jungle where the strong trample the weak, and this is as true between nations as between people. International law brings order to interactions among global actors, aiming at peace, security and prosperity.",
+     "points": [
+      "Palmer and Perkins: international law is a law among states, not over them. It presumes and protects sovereignty, so it has been 'a friend rather than an enemy to sovereignty'.",
+      "Oppenheim: the body of customary and conventional rules considered legally binding by civilized states in their dealings with one another. Jessup and McDougal: rules accepted by the community of nations defining their rights and how to protect them or redress violations. Both are state-centric and leave out non-state actors.",
+      "Schwarzenberger (1967) is more inclusive: legal rules applying between sovereign states and other entities granted international personality. This fits today's world, where non-state actors matter.",
+      "The course's summary: international law is the body of rules among global actors that regulates their interactions for peace, security and prosperity. It is not a law for individuals, and it operates between, not above, states.",
+      "Public international law (the law of nations) governs states and international entities through customary state practice, accepted standards and written treaties. Examples: treaty law, law of the sea, human rights law, international criminal law, refugee law and the laws of war (humanitarian law).",
+      "Private international law ('conflict of laws') governs private relationships across borders between people under different legal systems. It asks which jurisdiction may hear a case and whose law applies. Examples: cross-border divorce and transnational commercial disputes.",
+      "Sources: treaties (binding agreements such as extradition treaties, defence pacts and conventions, which bind only signatories); customs (consistent state practice accepted over time without formal agreement); and general principles of law (common to the world's great legal systems, reflecting justice and right reason). Other sources include the opinions of eminent jurists and judicial precedents."
+     ],
+     "terms": [
+      [
+       "Public international law",
+       "Law of nations: rules between states and international entities"
+      ],
+      [
+       "Private international law",
+       "Conflict of laws: private cross-border disputes"
+      ],
+      [
+       "International personality",
+       "Status allowing an entity to have rights/duties in international law"
+      ]
+     ],
+     "tip": "Learn who defined what (Palmer and Perkins, Oppenheim, Jessup and McDougal, Schwarzenberger), the public versus private split with examples, and the three main sources."
+    },
+    {
+     "title": "Unit 2: Extradition",
+     "overview": "Sovereignty makes it hard to enforce laws across borders. Extradition is the cooperative arrangement that lets states hand over fugitives, so that crossing a border does not mean escaping justice.",
+     "points": [
+      "Definition (Sadoff, 2016): a cooperative law-enforcement arrangement between states with an agreement to hand over accused or convicted persons, involving the physical handover to the requesting jurisdiction.",
+      "Process: the requesting jurisdiction formally asks the requested jurisdiction to arrest and hand over the person for prosecution or punishment. Example: the US request to Nigeria for Deputy Commissioner of Police Abba Kyari, linked to the fraud of Ramon Abbas ('Hushpuppi').",
+      "Importance: it removes the barrier sovereignty creates, so law-breakers can be tried even after fleeing, which deters crime.",
+      "Political-crime exception: a request may be refused if the person is wanted for a political crime. States define these as threats, real or imagined, to the state, government or system. This is subjective and can be abused by despotic regimes to target activists and critics.",
+      "An extradition treaty is a formal, legally binding agreement between states (sometimes international organizations) to deliver persons accused or convicted of certain crimes to where the crime was committed.",
+      "Conditions: (1) the act must be a crime in both countries (double criminality); (2) there must be reasonable grounds to expect a fair trial; (3) the likely penalty must be proportionate; (4) the offence must be serious; (5) there must be a prima facie case, meaning on first impression it appears to be a crime until proven otherwise."
+     ],
+     "terms": [
+      [
+       "Extradition",
+       "Handing over a suspect/convict to the state seeking to try or punish them"
+      ],
+      [
+       "Requesting jurisdiction",
+       "State asking for the handover"
+      ],
+      [
+       "Prima facie",
+       "On first impression; enough evidence to proceed"
+      ]
+     ],
+     "tip": "The five conditions for extradition and the Abba Kyari/Hushpuppi example are likely exam material."
+    },
+    {
+     "title": "Unit 3: War Crime",
+     "overview": "Realists see war as a tool of national interest. Clausewitz called it 'a continuation of politics by other means'. But even war has rules of engagement, and serious violations of them are war crimes.",
+     "points": [
+      "The rules of war are called the Law of Armed Conflict. War crimes are criminal breaches of these rules, which occur when superfluous injury or unnecessary suffering is inflicted on an enemy (Smith et al., 2017).",
+      "The 1945 Charter of the International Military Tribunal at Nuremberg defined war crimes as 'violations of the laws and customs of war'.",
+      "The 1949 Geneva Conventions first codified war crimes in a humanitarian treaty as 'grave breaches' of the four conventions (wounded and sick on land, wounded and sick at sea, prisoners of war, civilians).",
+      "Examples: wilful killing, torture or inhuman treatment; wilfully causing great suffering; wanton destruction not justified by military necessity; forcing civilians or POWs to serve the enemy; denying them a fair trial; unlawful deportation or confinement; taking or killing hostages; plunder; and wanton destruction of towns.",
+      "Rationale: to keep combatants to what is militarily necessary with minimal collateral damage and to protect human rights in hostilities, because unchecked power has devastating effects on the weak and vulnerable.",
+      "Enforcement: the International Criminal Court (ICC), established 1 July 2002, tries war crimes. The course says punishment is death or long-term imprisonment, which serves as a deterrent."
+     ],
+     "terms": [
+      [
+       "War crime",
+       "Serious violation of the laws and customs of war"
+      ],
+      [
+       "Law of Armed Conflict",
+       "The rules governing conduct in war"
+      ],
+      [
+       "Grave breaches",
+       "Serious violations of the Geneva Conventions"
+      ]
+     ],
+     "tip": "Remember the two definitions (Nuremberg 1945 and Geneva 1949) and the ICC date: 1 July 2002."
+    },
+    {
+     "title": "Unit 4: Terrorism",
+     "overview": "Since the al-Qaeda attacks of 11 September 2001 on the Twin Towers, terrorism has been a major global concern. It is the use of terror (violence and intimidation) to pursue political, religious, economic or other goals, especially when direct military victory is impossible.",
+     "points": [
+      "Dictionary definition: the unlawful use of violence and intimidation, especially against civilians, for political aims.",
+      "The FBI distinguishes international terrorism (by individuals or groups inspired by or linked to designated foreign terrorist organizations or states, including state-sponsored terrorism) from domestic terrorism (for ideological goals from domestic political, religious, social, racial or environmental influences).",
+      "UN General Assembly Resolution 49/60 (9 December 1994): criminal acts meant to provoke terror for political purposes are unjustifiable whatever political, philosophical, ideological, racial, ethnic or religious reason is claimed.",
+      "States sometimes sponsor terrorism (funding, training, harbouring, arming) when their interests converge with terrorists'. In 2019, the most affected countries included Nigeria, Afghanistan, Iraq, Syria, Somalia, Yemen, Pakistan, India, the Philippines and DR Congo (Statista).",
+      "Tactics: dramatic, high-profile attacks such as hijacking, hostage-taking, kidnapping for ransom, bombing, suicide bombing and mass shooting, against symbolic targets (schools, malls, parks, military sites) to destroy people's sense of security (Jenkins, 2021).",
+      "Deadliest groups (2018 Global Terrorism Index, Institute for Economics and Peace): ISIS, the Taliban, al-Shabaab and Boko Haram, with 10,632 deaths over a decade. More than 169 groups caused at least one death in 2017.",
+      "Religion: ISIS (about $2bn a year, the richest as at 2021) seeks an Islamic state across Iraq, Syria, Jordan, Lebanon and Palestine. Al-Qaeda seeks global jihad and a unified Islamic front against Western secular forces. Boko Haram ('Western education is evil', about $25m a year from kidnapping, ransom, looting and levies) seeks to overthrow Nigeria's secular structure.",
+      "Politics and ideology: Hamas (about $1bn a year, from Iran, Qatar and business) fights Israel for a Palestinian Islamic state from the Mediterranean to the Jordan. Hezbollah (Lebanon, about $500m) fights Israel for an Islamic state in Lebanon. FARC (Colombia, about $600m from drugs, kidnapping and gold) seeks to replace capitalism with Marxist socialism. The Taliban (about $400m) wants an Islamic theocracy in Afghanistan; it ruled from 1996 to 2001, banning girls' schooling, music and TV, and retook power on 15 August 2021.",
+      "Motivations, summarised: religion (spreading a faith), ideology (advancing an idea), economy (controlling resources) and politics (controlling territory and government)."
+     ],
+     "terms": [
+      [
+       "Terrorism",
+       "Use of violence/intimidation, especially against civilians, for political aims"
+      ],
+      [
+       "State-sponsored terrorism",
+       "States funding, arming or harbouring terrorists"
+      ],
+      [
+       "Domestic terrorism",
+       "Terrorism driven by home-grown ideological influences"
+      ]
+     ],
+     "tip": "Match each group to its base, aim and funding, especially ISIS, Boko Haram, Hamas, FARC and the Taliban."
+    },
+    {
+     "title": "Unit 5: Genocide",
+     "overview": "When states fail their citizens, people turn to identity groups for their interests, and identity struggles can become violent, sometimes aimed at wiping out another group. Genocide threatens not only the state concerned but international security.",
+     "points": [
+      "Origin of the term: coined in 1944 by Raphael Lemkin, a Polish lawyer, from the Greek 'genos' (race or tribe) and the Latin 'cide' (killing). It means engineering the eradication of a people because of nationality, race, ethnicity or religion.",
+      "Article 2 of the UN Genocide Convention lists five acts: (1) killing members of the group; (2) causing serious bodily or mental harm; (3) deliberately inflicting conditions of life calculated to destroy the group in whole or in part; (4) imposing measures to prevent births; (5) forcibly transferring children to another group.",
+      "Genocide aims at physical destruction, is deliberate and systematic, and is closely linked to ethnic cleansing.",
+      "Rwanda's background: the Hutu majority (about 85%) overthrew the Tutsi monarchy in 1959, sending many Tutsis into exile (for example Uganda). Exiles formed the Rwandan Patriotic Front (RPF), which invaded in 1990. Fighting continued until a 1993 peace deal.",
+      "Trigger: on 6 April 1994 the plane carrying President Juvénal Habyarimana of Rwanda and Cyprien Ntaryamira of Burundi, both Hutus, was shot down. Hutu extremists blamed the RPF and began organised killing.",
+      "Scale: in about 100 days, 800,000 to 1,000,000 Tutsis and moderate Hutus were killed. It ended on 4 July 1994 when the RPF, backed by Uganda, took Kigali from the MRND government. About two million Hutus fled to DR Congo, Tanzania and Burundi.",
+      "Lessons: it could have been avoided through nation-building, strong administrative and security institutions, and leaders putting national interest above personal interest. Genocide's effects (mass murder, refugee crises, cross-border crime) spread beyond borders."
+     ],
+     "terms": [
+      [
+       "Genocide",
+       "Deliberate, systematic destruction of a national, ethnic, racial or religious group"
+      ],
+      [
+       "Ethnic cleansing",
+       "Forced removal or elimination of an ethnic group from an area"
+      ],
+      [
+       "RPF",
+       "Rwandan Patriotic Front: Tutsi-led rebel movement"
+      ]
+     ],
+     "tip": "Know Lemkin (1944), the five Article 2 acts, and Rwanda's key dates: 1959, 1990, 6 April 1994, 4 July 1994, 100 days."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: Concepts in International Organization and Foreign Policy",
+   "intro": "This module explains the Westphalian system and the concept of sovereignty that came with it, why states form alliances and coalitions, why many new states chose non-alignment during the Cold War, and how foreign policy is defined and studied.",
+   "units": [
+    {
+     "title": "Unit 1: The Westphalian System",
+     "overview": "Many theorists date today's state system from the Treaty of Westphalia (1648), which ended the Thirty Years War. It replaced religious authority with secular authority and set up the principle of territorially defined, legally equal, sovereign states, all built on the concept of sovereignty.",
+     "points": [
+      "The Thirty Years War (1618-48) devastated Europe: armies plundered central Europe and lived off the civilian population.",
+      "Effects of the treaty: it embraced sovereignty, so almost all small central European states became sovereign at once; the Holy Roman Emperor's power ended; monarchs agreed to stop fighting for Catholicism or Protestantism; and each monarch chose his people's version of Christianity (Mingst, 2004).",
+      "A core group of states dominated the world until the 19th century: Austria, Prussia, England, France and the United Provinces (Belgium and the Netherlands). In the West (England, France, the United Provinces), capitalism, private enterprise, infrastructure, trading companies and banks thrived. In the East (Prussia, Russia), feudalism and serfdom persisted. Absolutist states dominated both.",
+      "Jean Bodin, a French philosopher, supplied the 'conceptual glue' of sovereignty. In his 'Six Books' (1576) he defined domestic sovereignty as 'absolute authority and perpetual power of a state over its citizens and subjects unrestrained by law'.",
+      "Bodin's definition legitimised the absolute power of feudal monarchs and the Pope. It left no room for citizens to challenge rulers: they were objects, not subjects.",
+      "The meaning has changed. Fawcett: domestic sovereignty is a state's power and authority over all persons, things and territory within its reach, distributed by constitutional arrangements and exercised by those holding political power.",
+      "Conclusion: Westphalia made small states as autonomous as big ones. Bodin also located sovereignty in the commonwealth, the state, not in an individual. Today's state system descends from Westphalia."
+     ],
+     "terms": [
+      [
+       "Treaty of Westphalia",
+       "1648 treaty ending the Thirty Years War; founded the sovereign state system"
+      ],
+      [
+       "Sovereignty",
+       "Supreme authority of a state; Bodin: absolute and perpetual power"
+      ],
+      [
+       "United Provinces",
+       "Present-day Netherlands and Belgium"
+      ]
+     ],
+     "tip": "Key dates: 1576 (Bodin), 1618-1648 (Thirty Years War), 1648 (Westphalia). Also know the five core states."
+    },
+    {
+     "title": "Unit 2: Alliances and Coalitions",
+     "overview": "Alliances and coalitions are survival strategies that states use for economic, political and security reasons, including to achieve a balance of power. They strengthen weak members but are temporary: once their goals are met, they fade and new ones form.",
+     "points": [
+      "Robert Osgood (1968): an alliance is 'a latent war community' based on general cooperation beyond formal provisions, needing continual mutual confidence. Alliances usually form where there is conflict or the threat of it.",
+      "George Liska and William Riker developed the theory of alliance behaviour. Both say alliances disband once their objectives are reached. Liska: alliances are formed essentially against, and only derivatively for, someone or something.",
+      "Cost-benefit logic: decision makers join when they see rewards above costs, considering the marginal utility of membership. When costs exceed rewards, they realign.",
+      "Liska: nations ally for security, stability and status. Alliance cohesion needs an alliance ideology, which rationalises the alliance using a selective memory of the past and a programme for the future, and is kept alive by regular consultation between the leading member and its allies.",
+      "Optimum size: alliances are not formed haphazardly. What matters is the marginal utility of the last unit of commitment and the last unit of cost. Riker's 'size principle': coalitions are just large enough to win. With perfect information they are exactly the minimum winning size; with less information they are larger than needed, which shortens their life.",
+      "Gains and liabilities come in pairs, for example protection versus provocation for security. Burdens and gains, status gains and lost independence must be weighed against other possible alignments (Liska).",
+      "Riker's reasons for joining: the threat of reprisal for refusing, payments of some kind, promises about policy or future decisions, and emotional satisfaction.",
+      "Conclusion: small states can ally to balance stronger ones, and wartime alliances weaken enemies. The one certainty is that major alliances are short-lived."
+     ],
+     "terms": [
+      [
+       "Alliance",
+       "Formal cooperation between states against a common threat"
+      ],
+      [
+       "Size principle",
+       "Riker: coalitions are just big enough to win"
+      ],
+      [
+       "Alliance ideology",
+       "Shared rationale that keeps an alliance cohesive"
+      ]
+     ],
+     "tip": "Remember Osgood's 'latent war community', Liska's security, stability and status, and Riker's size principle."
+    },
+    {
+     "title": "Unit 3: Non-Alignment",
+     "overview": "Non-alignment has no single agreed definition and is often confused with neutralism and neutrality. In essence, it was the policy of newly independent African and Asian states to stay independent of the Cold War blocs while still taking part actively in world affairs.",
+     "points": [
+      "Jansen (1966): the desire and ability of an independent country to follow an independent foreign policy and judge each issue on its own merit.",
+      "Corea: the conscious choice not to be involved in mutually suspicious and hostile politico-military alliances.",
+      "Leopold Senghor (Senegal): 'a determination to think for oneself, to refuse to be an instrument of external powers'.",
+      "Common ground (Ojo and Sesay, 1988): independence and freedom of action in foreign policy; refusal to join entangling, especially Cold War, alliances; and decisions based on the merits of issues, not on who the actors are.",
+      "Purpose: to protect the fragile independence and sovereignty of newly independent states. It was a rebellion against the dominant East-West system and a rejection of the status quo: equidistance and non-commitment toward the US-led and USSR-led blocs.",
+      "Non-alignment versus neutrality: non-alignment ('active neutrality') differs from the traditional neutralism of some Scandinavian countries and from wartime neutrality, which is impartial abstention by states not at war.",
+      "Non-alignment is not passivity or non-involvement. It is active participation on the side of peace, and non-aligned states may even side with a superpower against a threat to peace (George, 1976). Nkrumah: 'not a policy of indifference… a policy of positive action'."
+     ],
+     "terms": [
+      [
+       "Non-alignment",
+       "Policy of staying out of Cold War blocs while acting independently"
+      ],
+      [
+       "Neutrality",
+       "Impartial abstention by states not involved in a war"
+      ],
+      [
+       "Active neutrality",
+       "Another name for non-alignment"
+      ]
+     ],
+     "tip": "Know the three definitions (Jansen, Corea, Senghor), the common denominators, and how non-alignment differs from neutrality, with Nkrumah's quote."
+    },
+    {
+     "title": "Unit 4: Foreign Policy",
+     "overview": "Many national goals can't be achieved within a state's borders, so states must deal with their external environment. The totality of that engagement is foreign policy. Its definition, analysis and study are all contested.",
+     "points": [
+      "Keith Legg and James Morrison (1970): explicit objectives toward the world beyond a social unit's borders, plus strategies and tactics to achieve them. It implies a need to influence other states or international organizations.",
+      "Dorothy Pickles (writing on French foreign policy) agrees: a stated set of attitudes and an implicit or explicit plan for a country's relations with the world. On that basis, some French scholars said the Fourth Republic had no foreign policy.",
+      "David Vital disagrees: foreign policy is a field of related but distinct actions and issues, with no foreign policy 'in general'. Decisions are made in a disjointed way under immediate pressure, across separate structures and issue areas, so Pickles assumes too much rationality.",
+      "Analysis problem 1, level of analysis: individual, state or international system.",
+      "Problem 2, theoretical framework: 'power politics' and 'utopian' analysts ask different questions and reach different conclusions.",
+      "Problem 3, the boundary problem (William Wallace): foreign policy bridges the state and its environment, and straddles Political Science and IR, so domestic and foreign issues are hard to separate.",
+      "Problem 4, scope: foreign policy varies between democratic and non-democratic, and developed and developing, states.",
+      "Classical/traditional approach: each nation is unique, explained by its history and strategic realities, with domestic and external environments kept separate. It uses case studies and institutional analysis.",
+      "Behavioural approaches. Decision-making (R.C. Snyder, 1950s): individuals, not 'states', make policy by confronting their values with their image of the environment. Comparative/adaptive: all states are adapting entities with similar problems, studied comparatively. Bureaucratic politics: permanent civil servants hold expertise, and policy results from bargaining among hierarchically placed players."
+     ],
+     "terms": [
+      [
+       "Foreign policy",
+       "A state's objectives and strategies toward the outside world"
+      ],
+      [
+       "Level of analysis",
+       "Individual, state or system vantage point"
+      ],
+      [
+       "Bureaucratic politics",
+       "Policy as bargaining among government players"
+      ]
+     ],
+     "tip": "Contrast Legg and Morrison or Pickles (planned) with Vital (disjointed). Know the four problems and the approaches with their pioneers."
+    }
+   ]
+  },
+  {
+   "title": "Module 5: Concepts in Security and Strategic Studies",
+   "intro": "The final module covers how states arm, compete and try to limit weapons, how they pool security (collective security and collective defence), deterrence and disarmament, the newer idea of environmental security, and diplomacy as the main peaceful tool of statecraft.",
+   "units": [
+    {
+     "title": "Unit 1: Arms Trade, Arms Race and Arms Control",
+     "overview": "IR swings between cooperation (no state is self-sufficient) and conflict (national interests diverge). In an anarchic world, military power protects interests, so states stay combat-ready. That makes arms trade, arms races and arms control central concepts.",
+     "points": [
+      "Arms trade (the arms industry) is the global industry that makes and sells weapons, military technology and services to states and civilians, either commercially or through military assistance programmes.",
+      "States, as sovereigns, have the legitimate right to use force and are legitimate arms buyers. Terrorists, insurgents, separatists and paramilitaries lack that legitimacy, so their arms trade is black-market and largely illegal.",
+      "SIPRI (2014-2018): the top exporters were the USA, Russia, France, Germany and China; the top importers were Saudi Arabia, India, Egypt, Australia and Algeria.",
+      "Traded items: guns, artillery, ammunition, missiles, military aircraft, vehicles and ships, electronics, night-vision devices, sights and grenades. Small arms and light weapons (SALW) can be carried by one or two people or a vehicle: pistols, light machine guns, MANPADS, RPGs. Heavy weapons are too cumbersome for foot transport and need mounted platforms (NATO).",
+      "An arms race is competition between states or blocs to gain military advantage, driven by action and reaction: if A arms, B assumes the worst and arms, which provokes A further.",
+      "Examples: Britain's HMS Dreadnought (1906) triggered German copies, more British ships and then 'super-dreadnoughts'. The US had the first nuclear weapons until the Soviets tested one in September 1949, and both then escalated toward possible nuclear holocaust.",
+      "Arms races prevent cooperation, raise tension and are coloured by ideology. The paradox is that the more aggressively a state arms, the less secure it becomes.",
+      "Arms control is dialogue between states to reduce or control the spread of arms, for example the Rush-Bagot Treaty (1817) demilitarising the US-Canada border. Nuclear weapons made it far more important. It regulates and manages existing arms and keeps them from harmful actors, which differs from disarmament (reducing or banning).",
+      "Methods: limit the number and kinds of weapons usable in war; limit destruction by shrinking arsenals; reduce total weapons; ban destabilising technologies; build confidence. The main challenge is verification, since states hide the truth, as Iraq's evasiveness that led to the 2003 invasion shows."
+     ],
+     "terms": [
+      [
+       "SALW",
+       "Small arms and light weapons"
+      ],
+      [
+       "Arms race",
+       "Action-reaction military competition"
+      ],
+      [
+       "Arms control",
+       "Regulating/managing arms and their spread"
+      ],
+      [
+       "Verification",
+       "Checking states honour arms agreements"
+      ]
+     ],
+     "tip": "Know the SIPRI top exporters and importers, the Dreadnought and 1949 examples, the 'paradox of the arms race', and how arms control differs from disarmament."
+    },
+    {
+     "title": "Unit 2: Collective Security and Collective Defence",
+     "overview": "ICT and technology make borders porous: good for trade and mobilisation, but attacks can now be coordinated from anywhere. To face threats, states pool their capabilities through collective security (global) and collective defence (regional).",
+     "points": [
+      "Collective security: states pool security resources and act as one to deter aggression. Palmer and Perkins: it confronts would-be aggressors with the concerted power of peace-keeping states and commits them to war if necessary, because future peace is safer once it is shown that 'crime among nations does not pay'.",
+      "An attack on any state is unacceptable and draws a collective response from all. It rests on the belief that 'insecurity anywhere is a threat to security everywhere' and deters by giving aggressors too much to fight.",
+      "The League of Nations (1919) and the United Nations (1945) were both founded on this principle.",
+      "Collective defence: an alliance of countries deters aggression or fights a common enemy through mutual assistance. An attack on one ally is an attack on all.",
+      "It is enshrined in Article 5 of the Washington Treaty, which created NATO. NATO invoked Article 5 after the 11 September 2001 attacks and responded militarily as a body.",
+      "Collective security is global in outlook; collective defence is regional. Both aim to deter or defeat aggression where there is no global sovereign."
+     ],
+     "terms": [
+      [
+       "Collective security",
+       "All states respond collectively to any aggressor (global)"
+      ],
+      [
+       "Collective defence",
+       "Allies defend each other against a common enemy (regional)"
+      ],
+      [
+       "Article 5",
+       "NATO clause: attack on one is attack on all"
+      ]
+     ],
+     "tip": "A favourite question: collective security (League/UN, global) versus collective defence (NATO, Article 5, regional)."
+    },
+    {
+     "title": "Unit 3: Deterrence and Disarmament",
+     "overview": "Unequal power tempts strong states to use force against weaker ones, and left unchecked the world grows more belligerent. Deterrence and disarmament are strategies to discourage the use of force.",
+     "points": [
+      "Deterrence is coercion: threats and promises that persuade a target not to take an action the deterring state objects to, before it happens (for example not attacking a neighbour, or not starting a nuclear programme). The defender changes the target's cost-benefit calculation so expected punishment outweighs gains.",
+      "General deterrence: standing threats that discourage action whether or not an adversary plans it. Example: the US nuclear posture since the late 1940s, which deters attacks on the US homeland.",
+      "Immediate deterrence: aimed at a specific, planned action. Example: Israel's 1970 warning to Syria not to escalate after its failed invasion of Jordan.",
+      "Extended deterrence: protecting an ally from a third state. Example: the 1961 US-Japan Security Treaty, deterring the USSR and now China and North Korea. Extended immediate deterrence protects an ally from a likely near-term attack, arguably the Korean crisis from October 2002.",
+      "Disarmament means drastically reducing arms. It differs from arms control, which is restraint but not reduction.",
+      "Imposed disarmament: the victor disarms the defeated, as the Treaty of Versailles (1919) capped Germany's army at 100,000, and Germany and Japan were restricted after WWII. Voluntary disarmament: negotiated mutual reductions.",
+      "Regional disarmament removes weapons from an area. Four agreements remain in force: the Treaty of Tlatelolco (1967, no nuclear weapons in South America), the Antarctic Treaty (1959, no military use), the Seabed Treaty (1971, no nuclear weapons on the seabed) and the Outer Space Treaty (1967, no nuclear weapons in space)."
+     ],
+     "terms": [
+      [
+       "Deterrence",
+       "Threats/promises to prevent an unwanted action"
+      ],
+      [
+       "Extended deterrence",
+       "Protecting an ally against a third state"
+      ],
+      [
+       "Disarmament",
+       "Drastic reduction or elimination of arms"
+      ]
+     ],
+     "tip": "Match each type of deterrence to its example (US posture, Israel and Syria 1970, US-Japan 1961, Korea 2002) and each disarmament treaty to its date."
+    },
+    {
+     "title": "Unit 4: Environmental Security",
+     "overview": "Security now goes beyond military threats. With the Cold War over, environmental threats are increasingly seen as part of national and international security.",
+     "points": [
+      "Post-Cold War politics lacks a 'strategic imperative', the drive among major states to compete for military power. As military threats eased, environmental threats became clearer (Porter, 1995).",
+      "The Clinton administration adopted environmental security into US national security doctrine.",
+      "Traditional Cold War security meant succeeding in inter-state power competition and military threats. 'National security' flagged the top problems that deserved major resources.",
+      "Environmental security addresses two issues: environmental factors behind potentially violent conflict, and the impact of global environmental degradation on societies and economies. Degradation comes from impersonal social and economic forces and needs cooperative solutions.",
+      "It covers any external threat to societies' wellbeing that public policy can influence. Stress on the earth's life-support systems and renewable resources threatens health and welfare at least as seriously as military threats (Adibe, 1990).",
+      "Haglund (1992) and Matthews (1989): environmental degradation is both a cause and a consequence of inter-state conflict, and cross-border environmental strains are breaking down the 'sacred barriers' of sovereignty.",
+      "These threats are unintended and slow, so planning horizons must be long. Population programmes take a decade or two; rehabilitating a whole ecosystem can take about fifty years.",
+      "Global dimensions: ozone-layer thinning from man-made chemicals (harming health and nutrition); degradation that cuts economic and agricultural opportunity and breeds social conflict; and disputes over shared rivers and fishing grounds. Environmental security is a growing topic in Nigeria."
+     ],
+     "terms": [
+      [
+       "Environmental security",
+       "Treating environmental threats as security threats"
+      ],
+      [
+       "Strategic imperative",
+       "Drive among major powers to compete militarily"
+      ],
+      [
+       "Life-support systems",
+       "Natural systems (air, water, ozone) sustaining life"
+      ]
+     ],
+     "tip": "Remember Porter (1995), the Clinton administration, the two issues environmental security addresses, and the 50-year ecosystem example."
+    },
+    {
+     "title": "Unit 5: Diplomacy",
+     "overview": "Diplomacy is the set of techniques and procedures for conducting relations between states. The word is also used for foreign policy, negotiation, the foreign service, tact, and the functions of diplomats. The unit defines it, traces its history and describes its types.",
+     "points": [
+      "Ernest Satow: 'the application of intelligence and tact to the conduct of official relations between governments of independent states', or briefly, conducting business between states by peaceful means. Morton Kaplan: formulating a strategy for national interests and carrying it out through diplomats.",
+      "Diplomacy is the means and methods by which a state conducts business with other actors. It is not the same as foreign policy, and it is more than negotiation (Ojo, 1988). It 'lubricates' the system for state and non-state actors.",
+      "It usually seeks peace through negotiation but may use coercion, threats and intimidation. Its success depends most on the relative power of the actors.",
+      "History: the earliest records are treaties between Mesopotamian city-states (2850 BC), and Babylonian was the diplomatic language of the Middle East. Modern diplomacy began in Renaissance Italy, driven by permanent international trade, and ambassadors became commercial agents and information gatherers as well.",
+      "Renaissance shortcomings: no agreed order of precedence for presenting credentials or signing treaties, which led to wrangling and even physical fights, and immorality, since unpaid ambassadors turned to bribery and diverting funds.",
+      "The Congress of Vienna (1815) fixed these problems. Its Règlement of 19 March 1815 standardised the rules and set the hierarchy: ambassadors, envoys, ministers and chargés d'affaires (Craig and George, 1995).",
+      "Coercive diplomacy uses threats or limited force to make an opponent undo an encroachment, showing resolve and credibility, with less bloodshed, cost and risk of escalation than war.",
+      "Democratic diplomacy, by the early 20th century, meant governments shed aristocratic aloofness, people spoke through representatives, and trained career officials assisted.",
+      "Gunboat diplomacy means displaying naval or military power to force outcomes, linked to expansionist European powers seeking colonies. Example: in 1851 Britain deposed Kosoko and installed Akitoye on the Lagos throne, then used similar tactics across Nigeria."
+     ],
+     "terms": [
+      [
+       "Diplomacy",
+       "Means and methods of conducting relations between states"
+      ],
+      [
+       "Coercive diplomacy",
+       "Threat/limited force to make an opponent back down"
+      ],
+      [
+       "Gunboat diplomacy",
+       "Show of naval/military power to impose one's will"
+      ]
+     ],
+     "tip": "Know Satow's definition, 2850 BC (Mesopotamia), Renaissance Italy, Vienna 1815 with its four ranks, and the Lagos 1851 gunboat example."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2886 @@
+{
+ "code": "INR122",
+ "title": "Concepts in International Relations",
+ "questions": [
+  {
+   "difficulty": "easy",
+   "question": "Who described International Relations as 'a bundle of subjects'?",
+   "options": [
+    "Sir Alfred Zimmern",
+    "Frederick Dunn",
+    "Trevor Taylor",
+    "Stanley Hoffman"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: In 1935 Zimmern (Oxford) said IR extends from natural sciences to moral philosophy."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Whose definition of International Relations does the course adopt as its operational definition?",
+   "options": [
+    "Stanley Hoffman",
+    "Quincy Wright",
+    "Nicholas Spykman",
+    "Karen Mingst"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Hoffman: factors and activities affecting the external policies and power of the basic units of the world."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which war's catastrophic effect first stimulated serious interest in the study of International Relations?",
+   "options": [
+    "First World War",
+    "Second World War",
+    "Cold War",
+    "Napoleonic Wars"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: About 9 million battle deaths made scholars ask how war could be avoided."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The first chair for the study of International Relations was established in 1922 at the:",
+   "options": [
+    "University College of Wales",
+    "University of Oxford",
+    "London School of Economics",
+    "Harvard University"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The study later spread to continental Europe."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which school, dominant after WWI, viewed human nature as essentially good?",
+   "options": [
+    "Idealism (Utopianism)",
+    "Realism",
+    "Neo-realism",
+    "Marxism"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Idealists blamed evil institutions, not evil people, for war."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a political realist named in the course?",
+   "options": [
+    "Hans Morgenthau",
+    "Woodrow Wilson",
+    "Hedley Bull",
+    "Robert Keohane"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Realists include E.H. Carr, Morgenthau, George Kennan and Henry Kissinger."
+  },
+  {
+   "difficulty": "easy",
+   "question": "International Relations is described as a sub-field of:",
+   "options": [
+    "Political Science",
+    "Sociology",
+    "Economics",
+    "History"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It has grown into an autonomous discipline, especially since WWII."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to realists, the international system is:",
+   "options": [
+    "Anarchic",
+    "Hierarchical",
+    "Governed by a world government",
+    "Harmonious"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: No authority exists above the sovereign state."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Power and Interdependence' describing an interdependent international system?",
+   "options": [
+    "Robert Keohane and Joseph Nye",
+    "Hedley Bull and Adam Watson",
+    "Beer and Ulam",
+    "Dougherty and Pfaltzgraff"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Actors are sensitive and vulnerable to one another's actions."
+  },
+  {
+   "difficulty": "easy",
+   "question": "An international system dominated by two superpowers is described as:",
+   "options": [
+    "Bipolar",
+    "Unipolar",
+    "Multipolar",
+    "Non-polar"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Realists classify systems by polarity."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The famous saying in IR is that there are no permanent friends or enemies, only permanent:",
+   "options": [
+    "Interests",
+    "Alliances",
+    "Treaties",
+    "Wars"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: A nation's friends and foes depend on its interests at the time."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The environment in which international relations takes place is described as one of 'anarchy' because:",
+   "options": [
+    "There is no global sovereign above states",
+    "There are no states",
+    "Wars are constant",
+    "There is no trade"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: There is no world policeman."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which terrorist group is cited as an example of a non-state actor whose understanding helps states cooperate?",
+   "options": [
+    "Boko Haram",
+    "Al-Shabaab",
+    "ISIS",
+    "Hezbollah"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Understanding what drives such groups helps states tackle them together."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A concept is best described as:",
+   "options": [
+    "An abstract or general idea derived from specific instances",
+    "A written treaty",
+    "A political party",
+    "A court decision"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: This is the course's dictionary definition."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which philosopher held that concepts play a dual role, psychological and linguistic?",
+   "options": [
+    "Ockham",
+    "Aristotle",
+    "Plato",
+    "Kant"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: For Ockham a concept is a 'mental word'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The concept that conveys a state's freedom from external control is:",
+   "options": [
+    "Sovereignty",
+    "Anarchy",
+    "Polarity",
+    "Interdependence"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Sovereignty is the course's example of an IR concept."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Frederick Dunn defined IR as:",
+   "options": [
+    "The actual relations across national boundaries, or the body of knowledge of those relations",
+    "Relations between individuals of different states",
+    "Political relations between governments only",
+    "A bundle of subjects"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The course criticises Dunn's definition as both too broad and too restrictive."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Nicholas Spykman described International Relations as relations between:",
+   "options": [
+    "Individuals belonging to different states",
+    "Governments only",
+    "International organizations",
+    "Sovereign and non-sovereign entities"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Quincy Wright included entities of uncertain sovereignty."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Trevor Taylor (1978) said IR has chiefly been concerned with:",
+   "options": [
+    "Political relations between governments",
+    "Trade between firms",
+    "Cultural exchange",
+    "Religious relations"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: He defined it as explaining political activities across state boundaries."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which scholar said IR is not limited by legal formalism about which entities are sovereign?",
+   "options": [
+    "Quincy Wright",
+    "Trevor Taylor",
+    "Frederick Dunn",
+    "Alfred Zimmern"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Wright included relations between entities of uncertain sovereignty."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Before WWI, the study of IR centred on:",
+   "options": [
+    "Diplomatic history and international law",
+    "Behavioural science",
+    "Game theory",
+    "Economic modelling"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The approach was static and legalistic, describing events with no theory."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which two research institutions were set up right after WWI?",
+   "options": [
+    "Royal Institute of International Affairs and the Council on Foreign Relations",
+    "Brookings and RAND",
+    "Chatham House and the UN",
+    "LSE and Harvard"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: One in London, one in New York."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which 1917 event posed a growing threat to the diplomatic-historical paradigm?",
+   "options": [
+    "The Bolshevik Revolution",
+    "The Treaty of Versailles",
+    "The founding of the League",
+    "The US entry into WWI"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It challenged the old approach in the inter-war period."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to C.A.W. Manning, IR begins with the:",
+   "options": [
+    "Context, then considers the content",
+    "Content, then the context",
+    "Decision-making process",
+    "Domestic structure"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: IR is interested in the environment and the inter-relatedness of everything in it."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Who used the systems approach to study the international (rather than the domestic political) system?",
+   "options": [
+    "Kenneth Waltz and Morton Kaplan",
+    "David Easton and Gabriel Almond",
+    "Beer and Ulam",
+    "Bull and Watson"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Easton and Almond applied it to political systems."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Kenneth Waltz, a system is made up of:",
+   "options": [
+    "A structure and units",
+    "States and NGOs",
+    "Laws and courts",
+    "Alliances and wars"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: The units are sovereign states; the structure is an ordering principle."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Beer and Ulam said that by a system they mean at least a high degree of:",
+   "options": [
+    "Interdependence",
+    "Anarchy",
+    "Hierarchy",
+    "Conflict"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Frankel said a system consists of a number of interacting units."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The English 'international society' tradition was developed mainly by:",
+   "options": [
+    "Hedley Bull and Adam Watson",
+    "Keohane and Nye",
+    "Waltz and Kaplan",
+    "Morgenthau and Carr"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: International society needs common rules, institutions and a sense of 'we-ness'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Traditional realists differ from neo-realists in that traditional realists believe:",
+   "options": [
+    "States act on and shape the system",
+    "States are wholly constrained by the structure",
+    "There is no anarchy",
+    "Non-state actors dominate"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Neo-realists stress the constraints of structure."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Using Dale Fuller's definition, Palmer and Perkins argue IR is NOT a science because:",
+   "options": [
+    "Human actions cannot be predicted with exactitude",
+    "It has no subject matter",
+    "It has no theories",
+    "It is too new"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: People, unlike laboratory reagents, are unpredictable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "By Morton Kaplan's criteria, IR can be regarded as a discipline because it has:",
+   "options": [
+    "A distinctive methodology, theories and subject matter",
+    "Exact predictions",
+    "A world government",
+    "Laboratory experiments"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: A discipline needs skills and techniques, theory and a subject matter."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why do superpowers intervene in matters affecting smaller nations, according to the course?",
+   "options": [
+    "Only when it serves their larger interest",
+    "Out of charity",
+    "Because the UN orders it",
+    "To spread democracy always"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Interest is the driving force of international relations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say defining International Relations has proved difficult?",
+   "options": [
+    "The complexity of its nature and scope, and its origins",
+    "There are too few scholars",
+    "It has no subject matter",
+    "It is identical to history"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The problem of definition is partly due to the origin of the discipline."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the course's summary, the difference between Political Science and IR is that:",
+   "options": [
+    "Political Science studies how governments decide; IR studies what they decide",
+    "IR studies how governments decide; Political Science studies what they decide",
+    "They are identical",
+    "Political Science has no theories"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Both need separate theories but should cooperate."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The 'state as actors' approach in IR assumes that:",
+   "options": [
+    "States behave similarly toward their external environment regardless of domestic system",
+    "Domestic politics fully determines foreign policy",
+    "Individuals are the main actors",
+    "Only democracies act rationally"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Such scholars give no significance to decision-making processes."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Realists argued after WWII that peace and stability come from:",
+   "options": [
+    "All states seeking power, producing a balance of power",
+    "World government",
+    "Disarmament",
+    "International law alone"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: States that neglect power invite war."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The idealists believed war could be eliminated by:",
+   "options": [
+    "Removing the institutional arrangements that encourage it",
+    "Building stronger armies",
+    "Balancing power",
+    "Isolationism"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: They wanted a global rather than national approach."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Dougherty and Pfaltzgraff's definition implies that political interaction does not constitute an international system unless:",
+   "options": [
+    "The polities are sovereign",
+    "There is a war",
+    "There is a world court",
+    "Trade is involved"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Their system is a set of polities linked by interactions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which liberal conception sees the international system as a process rather than a structure?",
+   "options": [
+    "The first liberal conception (multiple interacting actors who learn)",
+    "Neo-liberal institutionalism",
+    "The English school",
+    "Neo-realism"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Actors include IGOs, NGOs, MNCs and sub-state bodies."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does neo-liberal institutionalism differ from realism?",
+   "options": [
+    "It accepts anarchy but sees institutions moderating state behaviour",
+    "It denies anarchy",
+    "It ignores state interests",
+    "It says states are not actors"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: States expect future interactions, so institutions matter."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In Keohane and Nye's interdependent system, issues on the international agenda:",
+   "options": [
+    "Have no hierarchy",
+    "Are ranked with security first",
+    "Concern only trade",
+    "Are decided by the UN"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Multiple channels connect states."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is the international political environment described as 'porous'?",
+   "options": [
+    "New actors whose activities cross borders can freely emerge",
+    "Borders are not recognised",
+    "States have no armies",
+    "Treaties are secret"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: E.g. the rise of terrorist organisations stretches existing frameworks."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, the end of the study of IR is to:",
+   "options": [
+    "Help humanity escape past miseries by building the right structures",
+    "Predict events with exactitude",
+    "Abolish states",
+    "Replace diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: It is an objective, systematic approach to international problems."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT listed as a policy importance of studying IR?",
+   "options": [
+    "Guaranteeing that all international problems are solvable",
+    "Predicting future events from past patterns",
+    "Promoting global and regional collaboration",
+    "Managing complex patterns that could cause conflict"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: The course admits many IR problems are unsolvable."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is no nation able to exist in complete 'autarchy'?",
+   "options": [
+    "Common challenges like climate change and terrorism require collaboration",
+    "International law forbids it",
+    "The UN requires trade",
+    "Borders are open"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Collaboration takes the form of treaties, alliances and organizations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'Sortal concepts' provide criteria for:",
+   "options": [
+    "Individuation and identity",
+    "Moral judgement",
+    "Measuring power",
+    "Ranking states"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: E.g. 'dog' tells us whether we see one dog or two."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Raymond Aron suggested that the ambiguity in 'international relations' is:",
+   "options": [
+    "Part of reality itself, not a failure of concepts",
+    "Due to poor concepts",
+    "Solved by systems theory",
+    "Caused by realists"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: So one should not expect too much of concepts alone."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's robin example shows that without concepts:",
+   "options": [
+    "Communication would be nearly impossible",
+    "Birds cannot be classified",
+    "Science would be exact",
+    "Language would be simpler"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Concepts are the basis for meaning-making and communication (Jonassen, 2006)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who defined war as 'a continuation of politics by other means'?",
+   "options": [
+    "Carl von Clausewitz",
+    "Sun Tzu",
+    "John Keegan",
+    "Hans Morgenthau"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Clausewitz: war is an act of violence to compel the opponent to fulfil our will."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which ancient strategist called war 'a matter of life and death, a road to either safety or to ruin'?",
+   "options": [
+    "Sun Tzu",
+    "Clausewitz",
+    "Machiavelli",
+    "Thucydides"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: He said it is a subject of inquiry that must not be neglected."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Peace is usually defined as:",
+   "options": [
+    "The absence of war",
+    "A treaty",
+    "A balance of power",
+    "An alliance"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: War is contrasted with peace."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The two broad classes of war are:",
+   "options": [
+    "Limited and total war",
+    "Civil and guerrilla war",
+    "Nuclear and conventional war",
+    "Holy and secular war"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Civil and asymmetric warfare are discussed too."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A war between factions within one state over territory or government is a:",
+   "options": [
+    "Civil war",
+    "Limited war",
+    "Total war",
+    "Asymmetric war"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Examples: the American, Russian and Nigeria-Biafra civil wars."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Warfare between parties of unequal strength, where the weaker exploits the stronger's weaknesses, is:",
+   "options": [
+    "Asymmetric warfare",
+    "Total war",
+    "Limited war",
+    "Conventional war"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Defined by Mack (1975)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The fundamental political unit in the international system is the:",
+   "options": [
+    "State",
+    "UN",
+    "Multinational corporation",
+    "NGO"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: The state is the key player."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which treaty (1648) started the state-centric European state system?",
+   "options": [
+    "Peace of Westphalia",
+    "Treaty of Versailles",
+    "Treaty of Vienna",
+    "Treaty of Utrecht"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: It ended the hierarchical Christian commonwealth under Pope and Emperor."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a governmental non-state actor?",
+   "options": [
+    "NATO",
+    "Amnesty International",
+    "Red Cross",
+    "Ford Foundation"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: International institutions set up by states."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a non-governmental actor?",
+   "options": [
+    "OXFAM",
+    "OPEC",
+    "The African Union",
+    "The UN"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: NGOs advance particular social, humanitarian or welfare interests."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The national interest for which a state is normally ready to go to war is its:",
+   "options": [
+    "Vital/core interest",
+    "Secondary interest",
+    "General interest",
+    "Polemic interest"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It covers national survival and territorial integrity."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Protecting a state's nationals and their investments abroad is an example of:",
+   "options": [
+    "Secondary/variable interest",
+    "Vital interest",
+    "General interest",
+    "Aspirational interest"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: This is usually handled by embassies."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Global peace and security that no state can achieve alone is an example of:",
+   "options": [
+    "General/complementary interest",
+    "Vital interest",
+    "Secondary interest",
+    "Operational interest"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: General interests need other states' cooperation."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who defined balance of power as power distributed among several nations with approximate equality?",
+   "options": [
+    "Hans Morgenthau",
+    "Quincy Wright",
+    "Ernest Haas",
+    "A.J.P. Taylor"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Quincy Wright stressed an 'invincible combination' against any aggressor."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which British Prime Minister called balance of power 'the wonderful, unconscious tradition of British foreign policy'?",
+   "options": [
+    "Winston Churchill",
+    "Castlereagh",
+    "Neville Chamberlain",
+    "Margaret Thatcher"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: This refers to balance of power as a policy."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a technique of balance of power?",
+   "options": [
+    "Acquisition of allies",
+    "Non-alignment",
+    "Extradition",
+    "Recognition"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Others are undermining the enemy, territory, armaments and disarmament."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the Marxian view, war is the product of:",
+   "options": [
+    "The strains and stresses of monopolistic capitalism",
+    "Man's evil nature",
+    "Arms dealers' plots",
+    "Balance of power failures"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Capitalism seeks new markets, raw materials and investment outlets (Lenin, 1970)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which theory blames wars on 'international bankers and munitions makers'?",
+   "options": [
+    "Military-industrial complex theory",
+    "Marxian theory",
+    "Evil nature of man",
+    "Balance of power theory"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Groups with vested interests in military spending promote conflict (Rosen, 1973)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is NOT one of the groups in the military-industrial complex?",
+   "options": [
+    "Humanitarian NGO workers",
+    "Ex-soldiers employed in munitions industries",
+    "Legislators whose constituencies benefit from defence projects",
+    "Owners of military-supply industries"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Professional soldiers and high government officials also belong to the complex."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Morgenthau traced 'the ambiguity of evil in human action' to man's:",
+   "options": [
+    "Ineradicable lust for power",
+    "Economic needs",
+    "Fear of death",
+    "Religious zeal"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: This is the 'evil nature of man' theory."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Who said 'war has its origin in the dark, unconscious sources in the human psyche'?",
+   "options": [
+    "Reinhold Niebuhr",
+    "Karl Marx",
+    "Clausewitz",
+    "St Augustine"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Augustine, Malthus and Swift also held the evil-nature view."
+  },
+  {
+   "difficulty": "medium",
+   "question": "From the US perspective, which of these is an example of a limited war?",
+   "options": [
+    "The 1991 Gulf War",
+    "World War II",
+    "The French Revolutionary Wars",
+    "The Thirty Years War"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Others: Korea, Vietnam, Afghanistan 2001, Iraq 2003."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How many civil wars occurred in the 1990s alone, according to the course?",
+   "options": [
+    "About 195",
+    "About 50",
+    "About 20",
+    "About 500"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: About 50 occurred between 1816 and the end of WWI."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The Algerians against the French and the Vietcong against the US used which form of warfare?",
+   "options": [
+    "Asymmetric (guerrilla) warfare",
+    "Total war",
+    "Nuclear war",
+    "Conventional limited war"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: The weaker side exploits the stronger side's weaknesses."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Hopkins and Mansbach define an international actor by its:",
+   "options": [
+    "Behavioural attributes of autonomy",
+    "Legal sovereignty",
+    "Territory",
+    "Military size"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: So international actors are 'relatively autonomous actors'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Supranational institutions are those which:",
+   "options": [
+    "Can take decisions binding on members even if they did not approve",
+    "Have no members",
+    "Only give advice",
+    "Are run by NGOs"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: The term is often used for European institutions set up since 1950."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The UN Secretary-General has dispatched peacekeeping operations to which of these places?",
+   "options": [
+    "Congo, Lebanon and Cyprus",
+    "Germany, France and Italy",
+    "Brazil, Chile and Peru",
+    "Japan, China and Korea"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: This shows the power of governmental non-state actors."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The Brookings Institution defined national interest as:",
+   "options": [
+    "The general and continuing ends for which a nation acts",
+    "An action a state takes",
+    "A vision of the good life",
+    "Political argument"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Lerche and Said gave a similar long-term definition."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Unlike Brookings and Lerche and Said, Dyke treats national interest as:",
+   "options": [
+    "An action",
+    "A permanent guide",
+    "A myth",
+    "A system"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The first two see it as a permanent guide to state action."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Joseph Frankel analysed national interest at three levels:",
+   "options": [
+    "Aspirational, operational and polemic",
+    "Vital, secondary and general",
+    "Situation, policy and system",
+    "Local, regional and global"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: These are his three analytical perspectives."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Ernest Haas identified how many meanings of balance of power?",
+   "options": [
+    "Eight",
+    "Three",
+    "Five",
+    "Two"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: They include distribution of power, equilibrium, hegemony and power politics."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Castlereagh, British foreign secretary in the 1820s, described balance of power as a:",
+   "options": [
+    "Just equilibrium preventing any member from imposing its will",
+    "Policy of conquest",
+    "System of hegemony",
+    "Military alliance"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: This is balance of power as a situation of equilibrium."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In which type of war is there little or no distinction between combatants and civilians?",
+   "options": [
+    "Total war",
+    "Limited war",
+    "Asymmetric war",
+    "Civil war"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: The whole population and all resources are mobilised."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Total war has been replaced in the modern era by:",
+   "options": [
+    "Guerrilla warfare and weapons of mass destruction",
+    "Limited wars only",
+    "Diplomacy only",
+    "Civil wars"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: These are cheaper, quicker and more effective."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course call the Gulf, Afghanistan and Iraq wars limited only 'from the US perspective'?",
+   "options": [
+    "For the countries attacked, they were not limited",
+    "Nuclear weapons were used",
+    "The US occupied every capital",
+    "They lasted decades"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Each attacked country used all the force it had."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The main criticism of the military-industrial complex theory is that it assumes:",
+   "options": [
+    "Political behaviour is driven by private interest, not national interest",
+    "Wars are caused by capitalism",
+    "Man is evil",
+    "States are equal"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: When survival is at stake, principled conviction guides behaviour."
+  },
+  {
+   "difficulty": "hard",
+   "question": "John Keegan's political-rationalist account assumes war is:",
+   "options": [
+    "An orderly affair between states with declared beginnings and ends",
+    "Unplanned chaos",
+    "Always civil",
+    "Fought only by guerrillas"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: It assumes identifiable combatants and strict obedience."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why are few civil wars 'solely domestic' today?",
+   "options": [
+    "Refugees, outside funding, arms sales and diplomatic support make them international",
+    "The UN fights them",
+    "They are fought abroad",
+    "They are declared by treaty"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Their effects spill across borders."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The state-centric view has been criticised because:",
+   "options": [
+    "Absolute sovereignty no longer has an empirical basis",
+    "States no longer exist",
+    "Non-state actors are illegal",
+    "It ignores Westphalia"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: All states, even superpowers, face external constraints."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course argues that since 1945 the notion of equality of states has been made suspect by:",
+   "options": [
+    "The hegemony of the US and the Soviet Union in their spheres",
+    "The UN Charter",
+    "The growth of NGOs",
+    "Decolonisation"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Many African, Asian and Latin American states are dependent."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How can a NATO decision to raise defence spending affect non-members?",
+   "options": [
+    "It can reduce Western European aid to Third World countries",
+    "It forces them to join NATO",
+    "It has no effect",
+    "It raises their own budgets"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Institutions affect members and non-members."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is national interest one of the most controversial concepts in IR?",
+   "options": [
+    "It has many interpretations, is abused by politicians and has no single definition",
+    "It is defined in the UN Charter",
+    "Only realists use it",
+    "It applies only to great powers"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: It means different things to different people."
+  },
+  {
+   "difficulty": "hard",
+   "question": "At Frankel's 'polemic' level, national interest is used to:",
+   "options": [
+    "Justify one's position and prove opponents wrong in argument",
+    "Describe ideal goals",
+    "List policies actually pursued",
+    "Measure military power"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The aspirational level is the vision of the good life; the operational level is the policies actually pursued."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Arnold Wolfers says people who demand policy reflect the national interest want leaders to:",
+   "options": [
+    "Rise above narrow sectional economic interests to the interest of the whole nation",
+    "Go to war",
+    "Ignore public opinion",
+    "Join alliances"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: This is the 'more inclusive interests of the whole nation'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Hartmann describes vital (core) interests as essentially:",
+   "options": [
+    "Conservative: they protect things a state already has",
+    "Revolutionary",
+    "Temporary",
+    "Shared by all states"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: They include survival and protection of institutions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Morgenthau, nations engaged in the struggle for power actually aim at:",
+   "options": [
+    "Superiority of power in their own favour",
+    "Exact equality of power",
+    "Disarmament",
+    "Neutrality"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Since no nation can foresee its miscalculations, all seek maximum power."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does disarmament serve the balance of power?",
+   "options": [
+    "It reduces the instability and economic cost of an unrestrained arms race",
+    "It ends all alliances",
+    "It gives one state superiority",
+    "It increases territory"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Rivals reduce arms proportionately."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Alliances in the classical European balance of power system were based on:",
+   "options": [
+    "Interest and capabilities, not friendship",
+    "Religion",
+    "Royal marriages only",
+    "Ideology"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: States with shared threatened interests ally against the threat."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Private international law is also known as:",
+   "options": [
+    "Conflict of laws",
+    "Law of nations",
+    "Law of the sea",
+    "Humanitarian law"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It regulates private relationships across national borders."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Public international law is also referred to as the:",
+   "options": [
+    "Law of nations",
+    "Conflict of laws",
+    "Municipal law",
+    "Civil law"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It governs relations between states and international entities."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a source of international law?",
+   "options": [
+    "Treaties",
+    "Newspaper editorials",
+    "Party manifestos",
+    "Opinion polls"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The three broad sources are treaties, customs and general principles of law."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A cross-border divorce case falls under:",
+   "options": [
+    "Private international law",
+    "Public international law",
+    "International criminal law",
+    "Law of war"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: So do transnational commercial disputes."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Extradition involves:",
+   "options": [
+    "Handing over an accused or convicted person to the requesting jurisdiction",
+    "Expelling a diplomat",
+    "Recognising a new state",
+    "Declaring war"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It is a cooperative law-enforcement arrangement."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which Nigerian police officer did the US request in connection with the 'Hushpuppi' scam?",
+   "options": [
+    "Abba Kyari",
+    "Ramon Abbas",
+    "Ibrahim Idris",
+    "Mohammed Adamu"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Ramon Abbas (Hushpuppi) was the self-confessed fraudster."
+  },
+  {
+   "difficulty": "easy",
+   "question": "An extradition request may be refused if the suspect is sought for a:",
+   "options": [
+    "Political crime",
+    "Murder",
+    "Fraud",
+    "Theft"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The definition of political crime is open to subjectivity."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The law of war is also known as the:",
+   "options": [
+    "Law of Armed Conflict",
+    "Law of Nations",
+    "Conflict of Laws",
+    "Law of the Sea"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: War crimes are criminal breaches of these rules."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The International Criminal Court was established on:",
+   "options": [
+    "1 July 2002",
+    "24 October 1945",
+    "1 January 1994",
+    "9 December 1948"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: It tries war crimes."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a war crime?",
+   "options": [
+    "Taking hostages",
+    "Declaring war",
+    "Signing a treaty",
+    "Recalling an ambassador"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Others include wilful killing, torture and plunder."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The attacks on the Twin Towers in the US happened on:",
+   "options": [
+    "11 September 2001",
+    "6 April 1994",
+    "15 August 2021",
+    "7 December 1941"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: They were carried out by al-Qaeda terrorists."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Boko Haram literally translates as:",
+   "options": [
+    "Western education is evil",
+    "People of the Sunnah",
+    "Islamic State",
+    "Holy war"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: It seeks to overthrow Nigeria's secular structure."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which group is described as the richest terrorist organization in the world as at 2021?",
+   "options": [
+    "ISIS",
+    "Boko Haram",
+    "Hamas",
+    "FARC"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: ISIS had an annual turnover of about $2 billion."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who coined the word 'genocide' in 1944?",
+   "options": [
+    "Raphael Lemkin",
+    "Hannah Arendt",
+    "Hans Morgenthau",
+    "Kofi Annan"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Lemkin was a Polish lawyer."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Rwandan genocide took place in:",
+   "options": [
+    "1994",
+    "1959",
+    "1990",
+    "2001"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: About 800,000 Tutsis and moderate Hutus were killed in 100 days."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Genocide comes from the Greek 'genos' and the Latin 'cide', meaning:",
+   "options": [
+    "Race/tribe and killing",
+    "People and law",
+    "Nation and war",
+    "Group and land"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: It means killing a race or tribe."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Palmer and Perkins, international law is a law:",
+   "options": [
+    "Among states, not over them",
+    "Over states",
+    "For individuals only",
+    "Made by the UN alone"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It presumes and preserves sovereignty: a friend, not an enemy, of sovereignty."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Oppenheim defined international law as the body of customary and conventional rules considered legally binding by:",
+   "options": [
+    "Civilized states in their intercourse with one another",
+    "The UN Security Council",
+    "All individuals",
+    "International courts only"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: This is a state-centric definition."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Whose definition of international law is considered more inclusive because it covers entities with international personality?",
+   "options": [
+    "Schwarzenberger",
+    "Oppenheim",
+    "Jessup and McDougal",
+    "Palmer and Perkins"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: It includes non-state actors, not just sovereign states."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The common weakness of the Oppenheim and Jessup and McDougal definitions is that they are:",
+   "options": [
+    "State-centric",
+    "Too inclusive",
+    "Religious",
+    "Unwritten"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: They exclude non-state actors."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which of these is an example of public international law?",
+   "options": [
+    "International humanitarian law",
+    "Cross-border divorce",
+    "Transnational commercial dispute",
+    "Inheritance between foreigners"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Others: treaty law, law of the sea, human rights law, refugee law."
+  },
+  {
+   "difficulty": "medium",
+   "question": "International law derived from consistent state practice, even without formal agreement, is:",
+   "options": [
+    "Custom",
+    "Treaty",
+    "General principles",
+    "Judicial precedent"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Practice over time makes it an accepted norm."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In extradition, the state making the formal request is called the:",
+   "options": [
+    "Requesting jurisdiction",
+    "Requested jurisdiction",
+    "Host state",
+    "Sending state"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The state asked to hand over the person is the requested jurisdiction."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How does extradition deter would-be offenders?",
+   "options": [
+    "It removes the barrier sovereignty creates to catching fugitives",
+    "It abolishes borders",
+    "It creates a world police",
+    "It cancels political crimes"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Offenders cannot escape justice by fleeing."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 1945 Charter of the International Military Tribunal at Nuremberg defined war crimes as:",
+   "options": [
+    "Violations of the laws and customs of war",
+    "Any killing in war",
+    "Acts of aggression only",
+    "Crimes by civilians"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: This was the earliest definition."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 1949 Geneva Conventions defined war crimes as:",
+   "options": [
+    "Grave breaches of the four conventions",
+    "Acts of terrorism",
+    "Political crimes",
+    "Violations of trade law"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: The four cover wounded on land, wounded at sea, prisoners of war and civilians."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What are the two punishments for war crimes mentioned in the course?",
+   "options": [
+    "Death and long-term imprisonment",
+    "Fines and exile",
+    "Sanctions and embargo",
+    "Deportation and fines"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: This shows there are consequences even in war."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which UN General Assembly resolution (1994) said terrorist acts are unjustifiable in any circumstance?",
+   "options": [
+    "Resolution 49/60",
+    "Resolution 688",
+    "Resolution 1373",
+    "Resolution 242"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Adopted on 9 December 1994."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The FBI defines domestic terrorism as violent criminal acts to further ideological goals stemming from:",
+   "options": [
+    "Domestic influences",
+    "Foreign terrorist organizations",
+    "State sponsors",
+    "International treaties"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: International terrorism is linked to foreign organizations or states."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the 2018 Global Terrorism Index, which four groups were the deadliest?",
+   "options": [
+    "ISIS, the Taliban, al-Shabaab and Boko Haram",
+    "Hamas, Hezbollah, FARC and al-Qaeda",
+    "ISIS, Hamas, IRA and ETA",
+    "Boko Haram, FARC, Hezbollah and the Taliban"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Compiled by the Institute for Economics and Peace."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which UN convention article lists five genocidal acts?",
+   "options": [
+    "Article 2 of the Genocide Convention",
+    "Article 38 of the ICJ Statute",
+    "Article 51 of the UN Charter",
+    "Article 2(4) of the UN Charter"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: The convention is on the prevention and punishment of genocide."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Genocide is closely associated with the concept of:",
+   "options": [
+    "Ethnic cleansing",
+    "Extradition",
+    "Balance of power",
+    "Non-alignment"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Genocide is deliberate and systematic."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement captures the two fundamental points implied by the definitions of international law?",
+   "options": [
+    "It is a law for global actors, not individuals, and it operates between, not above, sovereign states",
+    "It is above states and applies to individuals",
+    "It applies only in wartime",
+    "It is made by a world parliament"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: These are the course's two deductions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which two questions does private international law answer?",
+   "options": [
+    "Which jurisdiction may hear the case, and which jurisdiction's law applies",
+    "Who started the war, and who won",
+    "Which state is sovereign, and which is not",
+    "Which treaty is valid, and which is void"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: These are the conflict-of-laws questions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "'General principles of law' as a source means laws:",
+   "options": [
+    "Derived from principles common to the great legal systems of the world",
+    "Written in UN resolutions",
+    "Created by custom only",
+    "Found only in treaties"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: They promote justice as dictated by common sense and right reason."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the conditions for extradition listed in the course?",
+   "options": [
+    "The suspect must be a citizen of the requesting state",
+    "The act must be a crime in both countries",
+    "The suspect can expect a fair trial",
+    "There must be a prima facie case"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The penalty must also be proportionate and the crime serious."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A 'prima facie case' means:",
+   "options": [
+    "An act that on first impression appears to be a crime until proven otherwise",
+    "A proven conviction",
+    "A political offence",
+    "A civil dispute"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It is one of the conditions for extradition."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say the 'political crime' exception is open to abuse?",
+   "options": [
+    "Rulers may treat threats to their personal survival as threats to the state, targeting critics",
+    "It covers all crimes",
+    "It is defined by the UN",
+    "It applies only to diplomats"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Human rights activists and critics become easy targets."
+  },
+  {
+   "difficulty": "hard",
+   "question": "War crimes occur when combatants inflict:",
+   "options": [
+    "Superfluous injury or unnecessary suffering",
+    "Any casualties",
+    "Damage to military targets",
+    "Defeat on the enemy"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Defined by Smith et al. (2017)."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT listed as a war crime?",
+   "options": [
+    "Attacking enemy soldiers in combat",
+    "Compelling prisoners of war to serve the hostile power",
+    "Wanton destruction not justified by military necessity",
+    "Unlawful deportation of civilians"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Lawful combat against combatants is not a war crime."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The main purpose of defining and documenting war crimes is to:",
+   "options": [
+    "Restrict combatants to militarily necessary acts and protect human rights in hostilities",
+    "Ban all wars",
+    "Help winners punish losers",
+    "Create new states"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Unchecked power has devastating consequences for the weak."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which group seeks to eliminate capitalism and establish Marxist-socialist welfare, funded mainly by drugs and kidnapping?",
+   "options": [
+    "FARC (Colombia)",
+    "Hezbollah",
+    "Hamas",
+    "al-Shabaab"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Its motivation is ideological rather than religious."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Hamas's main aim, according to the course, is:",
+   "options": [
+    "Militant struggle against Israel and a Palestinian Islamic state from the Mediterranean to the Jordan",
+    "Global jihad against all Christians",
+    "A Marxist Colombia",
+    "An Islamic state in Lebanon"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: It is funded by Iran, Qatar and business investments."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The Taliban ruled Afghanistan from 1996 to 2001 and retook power on:",
+   "options": [
+    "15 August 2021",
+    "11 September 2001",
+    "1 July 2002",
+    "4 July 1994"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Under its rule girls were barred from school."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The common thread in the motivations of terrorist groups, according to the course, is:",
+   "options": [
+    "Religious, political and ideological considerations",
+    "Economic poverty only",
+    "Ethnic hatred only",
+    "Foreign aid"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Some also seek economic control over resources."
+  },
+  {
+   "difficulty": "hard",
+   "question": "What event on 6 April 1994 triggered the Rwandan genocide?",
+   "options": [
+    "The shooting down of the plane carrying Presidents Habyarimana and Ntaryamira",
+    "The RPF invasion",
+    "The 1959 Hutu revolution",
+    "The fall of Kigali"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Hutu extremists blamed the RPF."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The Tutsi rebel group formed in exile that invaded Rwanda in 1990 was the:",
+   "options": [
+    "Rwandan Patriotic Front (RPF)",
+    "MRND",
+    "Interahamwe",
+    "FDLR"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: It took Kigali on 4 July 1994 with Ugandan backing."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the five genocidal acts in Article 2?",
+   "options": [
+    "Denying a group the right to vote",
+    "Imposing measures to prevent births within the group",
+    "Forcibly transferring children to another group",
+    "Causing serious bodily or mental harm"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: The others are killing members and inflicting destructive conditions of life."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Treaty of Westphalia was signed in:",
+   "options": [
+    "1648",
+    "1618",
+    "1576",
+    "1815"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It ended the Thirty Years War (1618-1648)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Thirty Years War lasted from:",
+   "options": [
+    "1618 to 1648",
+    "1648 to 1678",
+    "1914 to 1944",
+    "1576 to 1606"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It devastated Europe."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which French philosopher developed the concept of sovereignty?",
+   "options": [
+    "Jean Bodin",
+    "Jean-Jacques Rousseau",
+    "Voltaire",
+    "Montesquieu"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: He provided the 'conceptual glue' for Westphalia."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Jean Bodin's 'Six Books' on the state were published in:",
+   "options": [
+    "1576",
+    "1648",
+    "1625",
+    "1789"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: They systematically presented sovereignty."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Under the Westphalian settlement, each monarch could choose:",
+   "options": [
+    "The version of Christianity for his people",
+    "His successor's nationality",
+    "Membership of the UN",
+    "The Pope"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Monarchs agreed not to fight for Catholicism or Protestantism."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who described an alliance as 'a latent war community'?",
+   "options": [
+    "Robert Osgood",
+    "George Liska",
+    "William Riker",
+    "Hans Morgenthau"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Osgood, 1968."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which two scholars developed the theory of alliance behaviour?",
+   "options": [
+    "George Liska and William Riker",
+    "Keohane and Nye",
+    "Bull and Watson",
+    "Legg and Morrison"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Their works became preeminent."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Nations join alliances for security, stability and:",
+   "options": [
+    "Status",
+    "Religion",
+    "Language",
+    "Culture"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: These are Liska's 'three S's'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Alliances, according to the course, are generally:",
+   "options": [
+    "Short-lived",
+    "Permanent",
+    "Never disbanded",
+    "Illegal"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: They disband once their objectives are achieved."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which former Senegalese president said non-alignment is 'a determination to think for oneself'?",
+   "options": [
+    "Leopold Senghor",
+    "Kwame Nkrumah",
+    "Abdou Diouf",
+    "Julius Nyerere"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: He added that it means refusing to be an instrument of external powers."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Non-alignment is essentially a policy of equidistance from:",
+   "options": [
+    "The East and West blocs",
+    "Africa and Asia",
+    "The UN and the AU",
+    "Rich and poor states"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It rejected Cold War alliances."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Non-alignment is sometimes called:",
+   "options": [
+    "Active neutrality",
+    "Isolationism",
+    "Collective defence",
+    "Imperialism"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It is different from traditional neutralism."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which Ghanaian leader said non-alignment 'is not a policy of indifference' but of positive action?",
+   "options": [
+    "Kwame Nkrumah",
+    "Jerry Rawlings",
+    "Kofi Annan",
+    "John Kufuor"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Positive action means working for world peace and cooperation."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who defined foreign policy as explicit objectives toward the world beyond a social unit's borders, plus strategies to achieve them?",
+   "options": [
+    "Keith Legg and James Morrison",
+    "David Vital",
+    "Dorothy Pickles",
+    "William Wallace"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Legg and Morrison, 1970."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The decision-making approach to foreign policy was pioneered in the 1950s by:",
+   "options": [
+    "R.C. Snyder and associates",
+    "David Vital",
+    "Graham Allison",
+    "Hans Morgenthau"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: It holds that individuals, not 'states', make policy."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which approach to foreign policy stresses the role of civil servants?",
+   "options": [
+    "Bureaucratic politics approach",
+    "Classical approach",
+    "Comparative approach",
+    "Decision-making approach"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Politicians come and go; bureaucrats stay and have expertise."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Bodin defined domestic sovereignty as:",
+   "options": [
+    "Absolute authority and perpetual power of a state over its citizens, unrestrained by law",
+    "Power shared with citizens",
+    "Authority limited by a constitution",
+    "Freedom from foreign control only"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It legitimised absolute monarchs."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which states formed the core group that dominated the world after Westphalia until the 19th century?",
+   "options": [
+    "Austria, Prussia, England, France and the United Provinces",
+    "USA, USSR, China, UK and France",
+    "Spain, Portugal, Italy and Greece",
+    "Russia, Japan, Turkey and Persia"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: The United Provinces are present-day Belgium and the Netherlands."
+  },
+  {
+   "difficulty": "medium",
+   "question": "After Westphalia, which Western states underwent an economic revival under capitalism?",
+   "options": [
+    "England, France and the United Provinces",
+    "Prussia and Russia",
+    "Austria and Spain",
+    "Poland and Hungary"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Prussia and Russia reverted to feudal practices."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Fawcett's later definition of domestic sovereignty is:",
+   "options": [
+    "The power and authority of a state over all persons, things and territory within its reach",
+    "Absolute power unrestrained by law",
+    "Power of the Pope",
+    "Freedom from war"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It is distributed by constitutional arrangements."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Liska says a primary prerequisite for alliance cohesion is:",
+   "options": [
+    "An alliance ideology",
+    "A common language",
+    "Equal military size",
+    "A shared border"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Ideology rationalises the alliance and is kept alive by periodic consultation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Liska, alliances are formed essentially:",
+   "options": [
+    "Against, and only derivatively for, someone or something",
+    "For friendship",
+    "For trade only",
+    "To spread religion"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: They are formed against threats."
+  },
+  {
+   "difficulty": "medium",
+   "question": "William Riker's 'size principle' says actors form coalitions:",
+   "options": [
+    "Just large enough to win and no larger",
+    "As large as possible",
+    "With all available allies",
+    "Of equal powers only"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: With perfect information they form a minimum winning coalition."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Riker, a state decides to realign when:",
+   "options": [
+    "The costs of alliance membership exceed the rewards",
+    "The alliance wins a war",
+    "A new leader is elected",
+    "The UN demands it"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: States weigh marginal utility."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Jansen defined non-alignment as the desire and ability of an independent country to:",
+   "options": [
+    "Follow an independent foreign policy, judging each issue on its merit",
+    "Join both blocs",
+    "Remain isolated",
+    "Avoid the UN"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Jansen, 1966."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Corea defined non-alignment as the conscious choice not to be involved in:",
+   "options": [
+    "Mutually suspicious and hostile politico-military alliances",
+    "International trade",
+    "The UN",
+    "Regional organizations"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: This means the Cold War blocs."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Non-alignment was mainly a means of protecting the independence of:",
+   "options": [
+    "Newly independent African and Asian states",
+    "European powers",
+    "The superpowers",
+    "Latin American dictatorships"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It was a rebellion against the East-West system."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Dorothy Pickles saw foreign policy as:",
+   "options": [
+    "A stated set of attitudes and a plan about a country's relations with the outside world",
+    "Disjointed responses to events",
+    "Military strategy only",
+    "Trade policy only"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: On this basis, some said France's Fourth Republic had no foreign policy."
+  },
+  {
+   "difficulty": "medium",
+   "question": "David Vital argued that foreign policy is:",
+   "options": [
+    "A field of related but distinct actions, often made disjointedly in response to events",
+    "A coherent master plan",
+    "A set of laws",
+    "Identical to domestic policy"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: He said there can be no foreign policy 'in general'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which approach to foreign policy treats each nation as unique and uses history and case studies?",
+   "options": [
+    "Classical/traditional approach",
+    "Comparative approach",
+    "Decision-making approach",
+    "Bureaucratic politics approach"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: It separates domestic and external environments."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which approach views all nations as adapting entities with similar problems?",
+   "options": [
+    "Comparative (adaptive) perspective approach",
+    "Classical approach",
+    "Bureaucratic politics approach",
+    "Systems approach"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: It relies on comparison, not case studies."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the bureaucratic politics approach, government policy results from:",
+   "options": [
+    "Bargaining among players positioned hierarchically in government",
+    "The will of the president alone",
+    "Public opinion",
+    "International law"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Civil servants are permanent and expert."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why was Bodin's definition of sovereignty important for 16th-century politics?",
+   "options": [
+    "It legitimised the absolute power of monarchs and left no room for citizens to challenge rulers",
+    "It created democracy",
+    "It abolished monarchy",
+    "It ended the Thirty Years War"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Citizens became objects, not subjects, of their leaders."
+  },
+  {
+   "difficulty": "hard",
+   "question": "With the Treaty of Westphalia came which founding principle of international relations?",
+   "options": [
+    "Territorial integrity of legally equal, sovereign states",
+    "Rule by the Pope",
+    "Collective security",
+    "Non-alignment"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Religious authority gave way to secular authority."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's conclusion on Westphalia is that a small state is:",
+   "options": [
+    "As autonomous and self-assertive as big ones",
+    "Subordinate to big states",
+    "Not sovereign",
+    "Protected only by alliances"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Many small central European states became sovereign at a stroke."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Without complete information, Riker says coalition members create coalitions that are:",
+   "options": [
+    "Larger than necessary, and less information means larger coalitions",
+    "Smaller than necessary",
+    "Exactly the right size",
+    "Impossible to form"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: This contributes to their short lifespan."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Liska pairs the gains and liabilities of alignment. The pair for security is:",
+   "options": [
+    "Protection and provocation",
+    "Payment and punishment",
+    "Status and isolation",
+    "Trade and debt"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Status gains must be weighed against lost independence."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of Riker's reasons for joining an alliance?",
+   "options": [
+    "Religious obligation",
+    "Threat of reprisal for refusing",
+    "Receiving payments",
+    "Gaining emotional satisfaction"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Obtaining promises about policy is another reason."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why do alliances tend to have a short lifespan, according to Liska and Riker?",
+   "options": [
+    "They disband once their objectives are achieved",
+    "They are illegal",
+    "They are too small",
+    "Members always fight"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: New alliances then form and the cycle continues."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is a common denominator of the definitions of non-alignment?",
+   "options": [
+    "Actions dictated by the merits of issues, not the identity of the actors",
+    "Joining the stronger bloc",
+    "Total isolation",
+    "Abstaining from the UN"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Independence and refusing entangling alliances are the others."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How does non-alignment differ from traditional neutrality?",
+   "options": [
+    "It is active participation in world affairs on the side of peace, not impartial abstention",
+    "It means joining wars",
+    "It is passive non-involvement",
+    "It is the same thing"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Traditional neutralism is linked to some Scandinavian countries."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A non-aligned state may team up with a superpower when:",
+   "options": [
+    "A state threatens international peace and security",
+    "It needs trade",
+    "Its leader wants to",
+    "The superpower pays it"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: This is the 'positive action' side of non-alignment (George, 1976)."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to William Wallace, the 'boundary problem' in foreign policy analysis involves:",
+   "options": [
+    "Bridging the state and its environment, and straddling Political Science and IR",
+    "Disputed borders",
+    "Defining territorial waters",
+    "Separating states from NGOs"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: It is hard to separate domestic from foreign issues."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The 'level of analysis' problem means foreign policy can be studied from the standpoint of:",
+   "options": [
+    "The individual, the state or the international system",
+    "Only the state",
+    "Only the UN",
+    "Only public opinion"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Each level raises different concerns."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The 'scope of subject' problem arises because:",
+   "options": [
+    "Foreign policy differs between democratic and non-democratic, developed and developing states",
+    "There is too little data",
+    "Only great powers have foreign policy",
+    "It is a new subject"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: The terrain is extensive and diverse."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why might 'power politics' and 'utopian' analysts reach different conclusions about the same foreign policy?",
+   "options": [
+    "The theoretical framework affects the focus, the questions and the conclusions",
+    "They use different data",
+    "They study different countries",
+    "They use different languages"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: This is the theoretical framework problem."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The decision-making approach says decision makers reach decisions by confronting:",
+   "options": [
+    "Their values with their image of the environment",
+    "Public polls",
+    "Military capabilities",
+    "International law"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Analysis centres on the individuals who act for states."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Vital's main criticism of Pickles's definition is that it:",
+   "options": [
+    "Suggests more rational procedure than states actually show",
+    "Ignores the military",
+    "Is too narrow",
+    "Ignores international organizations"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: In reality, decisions are disjointed and responsive."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The two major kinds of relationships in international relations are:",
+   "options": [
+    "Cooperation and conflict",
+    "Trade and aid",
+    "War and treaty",
+    "Alliance and isolation"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Cooperation because no state is self-sufficient; conflict because of diverging interests."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which institute reported the largest arms exporters and importers for 2014-2018?",
+   "options": [
+    "Stockholm International Peace Research Institute (SIPRI)",
+    "Institute for Economics and Peace",
+    "RAND Corporation",
+    "Chatham House"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: SIPRI tracks the arms trade."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to SIPRI, the largest arms exporter in 2014-2018 was:",
+   "options": [
+    "The United States",
+    "Russia",
+    "China",
+    "France"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Followed by Russia, France, Germany and China."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to SIPRI, the largest arms importer in 2014-2018 was:",
+   "options": [
+    "Saudi Arabia",
+    "India",
+    "Egypt",
+    "Nigeria"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Followed by India, Egypt, Australia and Algeria."
+  },
+  {
+   "difficulty": "easy",
+   "question": "SALW stands for:",
+   "options": [
+    "Small arms and light weapons",
+    "Strategic arms limitation weapons",
+    "Surface-to-air light weapons",
+    "Standard army land warfare"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Weapons one or two people or a vehicle can carry."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which treaty (1817) demilitarised the US-Canada border?",
+   "options": [
+    "Rush-Bagot Treaty",
+    "Treaty of Ghent",
+    "Jay Treaty",
+    "Treaty of Paris"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: An early example of arms control."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Collective security is built on the belief that:",
+   "options": [
+    "Insecurity anywhere is a threat to security everywhere",
+    "Each state should defend itself",
+    "Alliances are permanent",
+    "Neutrality ensures peace"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: An attack on any state attracts a collective response."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which organizations were founded on the principle of collective security?",
+   "options": [
+    "The League of Nations (1919) and the United Nations (1945)",
+    "NATO and the Warsaw Pact",
+    "OPEC and the AU",
+    "ECOWAS and the EU"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Both took a global approach to deterring aggression."
+  },
+  {
+   "difficulty": "easy",
+   "question": "NATO is an example of:",
+   "options": [
+    "Collective defence",
+    "Collective security",
+    "Non-alignment",
+    "Arms trade"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: An attack on one ally is an attack on all."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The principle of collective defence is enshrined in Article 5 of the:",
+   "options": [
+    "Washington Treaty",
+    "UN Charter",
+    "Treaty of Versailles",
+    "Rome Statute"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: The Washington Treaty created NATO."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Deterrence is a form of:",
+   "options": [
+    "Coercion",
+    "Diplomacy by bribery",
+    "Isolation",
+    "Disarmament"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It uses threats and promises to stop an action before it happens."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Treaty of Versailles (1919) limited the German army to:",
+   "options": [
+    "100,000 troops",
+    "500,000 troops",
+    "50,000 troops",
+    "1,000,000 troops"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Disarmament imposed by the victor on the defeated."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which treaty bans nuclear weapons in South America?",
+   "options": [
+    "Treaty of Tlatelolco (1967)",
+    "Antarctic Treaty (1959)",
+    "Outer Space Treaty (1967)",
+    "Seabed Treaty (1971)"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It is one of four regional disarmament agreements."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which US administration adopted 'environmental security' into US national security doctrine?",
+   "options": [
+    "The Clinton administration",
+    "The Reagan administration",
+    "The Bush administration",
+    "The Obama administration"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Environmental threats emerged as military threats subsided."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The earliest record of inter-state diplomacy dates back to:",
+   "options": [
+    "2850 BC",
+    "1815 AD",
+    "1648 AD",
+    "500 BC"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: Treaties between Mesopotamian city-states."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Modern diplomacy began in:",
+   "options": [
+    "Renaissance Italy",
+    "Ancient Greece",
+    "Imperial China",
+    "Victorian Britain"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: Permanent international trade accelerated it."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Small arms trade among terrorists, insurgents and separatists is mostly:",
+   "options": [
+    "Illegal, carried out on the black market",
+    "Legal and licensed",
+    "Run by the UN",
+    "Restricted to heavy weapons"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: These actors lack legitimacy to use force."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Heavy weapons are those that:",
+   "options": [
+    "Are too cumbersome for foot transport and need mounting platforms",
+    "Can be carried by one person",
+    "Are only nuclear",
+    "Are used only at sea"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Defined by NATO."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Arms races are usually fuelled by the logic of:",
+   "options": [
+    "Action and reaction",
+    "Balance of trade",
+    "Collective security",
+    "Non-alignment"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: State B assumes the worst of state A's arms build-up and responds."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which 1906 British battleship set off a naval arms race with Germany?",
+   "options": [
+    "HMS Dreadnought",
+    "HMS Victory",
+    "HMS Hood",
+    "HMS Bismarck"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It led to 'super-dreadnoughts'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The Soviet Union displayed its own atomic device in:",
+   "options": [
+    "September 1949",
+    "August 1945",
+    "October 1962",
+    "1957"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: This ended the US nuclear advantage and escalated the race."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 'paradox of the arms race' is that a state aggressively seeking arms:",
+   "options": [
+    "Becomes more and more insecure",
+    "Becomes fully secure",
+    "Avoids war entirely",
+    "Reduces tension"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Arms races increase tension and preclude cooperation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which statement best distinguishes arms control from disarmament?",
+   "options": [
+    "Arms control regulates and manages existing arms; disarmament reduces or bans them",
+    "They are identical",
+    "Disarmament only limits growth",
+    "Arms control abolishes all weapons"
+   ],
+   "answer": 0,
+   "explanation": "M5U1/U3: Arms control means restraint, not reduction."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 2003 invasion of Iraq is cited as an example of which problem in arms control?",
+   "options": [
+    "Verification",
+    "Proliferation of small arms",
+    "Collective security",
+    "Gunboat diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: States often hide the truth about their weapons."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When did NATO invoke Article 5 for a military response?",
+   "options": [
+    "After the 11 September 2001 attacks on the US",
+    "During the Korean War",
+    "After the 1991 Gulf invasion",
+    "During the Cuban Missile Crisis"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: This shows collective defence in action."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Using threats to prevent an action whether or not an adversary actually plans it is called:",
+   "options": [
+    "General deterrence",
+    "Immediate deterrence",
+    "Extended deterrence",
+    "Coercive diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Example: the US nuclear posture since the late 1940s."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Israel's 1970 warning to Syria not to escalate its invasion of Jordan is an example of:",
+   "options": [
+    "Immediate deterrence",
+    "General deterrence",
+    "Extended deterrence",
+    "Disarmament"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It targeted a specific, imminent action."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 1961 US-Japan Security Treaty is an example of:",
+   "options": [
+    "Extended deterrence",
+    "Immediate deterrence",
+    "General deterrence",
+    "Arms control"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: The US defends an ally against third-party attack."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Environmental security addresses which two issues?",
+   "options": [
+    "Environmental causes of violent conflict, and the effect of global environmental degradation on societies",
+    "Military spending and arms trade",
+    "Terrorism and genocide",
+    "Trade and aid"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Porter, 1995."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Ernest Satow defined diplomacy as:",
+   "options": [
+    "The application of intelligence and tact to official relations between governments of independent states",
+    "A strategy for national interest carried out by diplomats",
+    "The same as foreign policy",
+    "The art of war"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: More briefly, conducting business between states peacefully."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which congress removed the shortcomings of Renaissance diplomacy and standardised its rules?",
+   "options": [
+    "Congress of Vienna (1815)",
+    "Congress of Berlin (1884)",
+    "Peace of Westphalia (1648)",
+    "Hague Conference (1899)"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: Its rules were embodied in the Règlement of 19 March 1815."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Using threats or limited force to make an opponent call off an encroachment is:",
+   "options": [
+    "Coercive diplomacy",
+    "Democratic diplomacy",
+    "Gunboat diplomacy",
+    "Summit diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: It achieves objectives with little bloodshed."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, why are arms races hard to resolve?",
+   "options": [
+    "They preclude cooperation, increase tension and are coloured by ideology",
+    "They are illegal",
+    "They are always short",
+    "They involve only small states"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Ideological assumptions make them intractable."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the ways arms control is carried out?",
+   "options": [
+    "Imposing reparations on defeated states",
+    "Limiting the number and kinds of weapons usable in war",
+    "Banning destabilising technologies",
+    "Developing confidence-building measures"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Reducing arsenals and overall weapon numbers are other ways."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Palmer and Perkins say collective security involves a commitment to go to war because:",
+   "options": [
+    "Future peace is more secure once it is shown that 'crime among nations does not pay'",
+    "War is profitable",
+    "Neutral states demand it",
+    "It ends sovereignty"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Aggressors are confronted with concerted power."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The main difference between collective security and collective defence is that:",
+   "options": [
+    "Collective security is global in outlook; collective defence is regional",
+    "Collective defence is global; collective security is regional",
+    "They are the same",
+    "Collective security uses nuclear weapons"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Both deter or defeat aggression."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why do improvements in ICT make collective security more important?",
+   "options": [
+    "Attacks on targets can now be coordinated from anywhere, increasing vulnerability",
+    "Borders have disappeared",
+    "ICT replaced armies",
+    "Wars are fought online only"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Borders no longer block flows of resources and ideas."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In deterrence, the defender tries to alter the target's:",
+   "options": [
+    "Cost-benefit calculations, so punishment outweighs gain",
+    "Government",
+    "Alliances",
+    "Borders"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It prevents an action that has not yet happened."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The Korean peninsula crisis from October 2002 is arguably a case of:",
+   "options": [
+    "Extended immediate deterrence",
+    "General deterrence",
+    "Disarmament",
+    "Collective security"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Defending an ally against a likely near-term attack."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the three historical methods of disarmament in the course?",
+   "options": [
+    "Arms race",
+    "Imposed disarmament on the defeated",
+    "Voluntary negotiated disarmament",
+    "Regional disarmament"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: An arms race is the opposite of disarmament."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which pair correctly matches a regional disarmament treaty to its date?",
+   "options": [
+    "Antarctic Treaty 1959; Seabed Treaty 1971",
+    "Tlatelolco 1959; Antarctic 1967",
+    "Outer Space 1971; Seabed 1967",
+    "Antarctic 1971; Tlatelolco 1959"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Tlatelolco and Outer Space are both 1967."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The distinguishing feature of post-Cold War world politics that let environmental threats emerge is the absence of:",
+   "options": [
+    "A strategic imperative to compete for military power",
+    "International law",
+    "Non-state actors",
+    "Diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Porter, 1995."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does environmental security require very long policy planning horizons?",
+   "options": [
+    "Its threats develop slowly; rehabilitating an ecosystem can take about fifty years",
+    "Laws take long to pass",
+    "Armies need training",
+    "The UN is slow"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Population programmes take a decade or two to show results."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Haglund and Matthews say environmental strains that cross borders are beginning to:",
+   "options": [
+    "Break down the 'sacred barriers' of national sovereignty",
+    "Strengthen sovereignty",
+    "End all wars",
+    "Replace diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Environmental degradation is both a cause and a consequence of conflict."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is diplomacy not synonymous with foreign policy, according to the course?",
+   "options": [
+    "Diplomacy is the means and methods by which a state conducts business with others",
+    "Diplomacy sets goals while foreign policy carries them out",
+    "They are synonymous",
+    "Foreign policy is only military"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: It is also more than negotiation (Ojo, 1988)."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, the most important variable in diplomacy's success is:",
+   "options": [
+    "The relative power of the actors involved",
+    "The language used",
+    "The number of diplomats",
+    "The location of talks"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: Diplomacy may use coercion as well as negotiation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which was a shortcoming of Renaissance diplomacy?",
+   "options": [
+    "No agreed order of precedence, and unpaid ambassadors resorting to bribery",
+    "Too many rules",
+    "Permanent embassies",
+    "Professional training"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: Disputes over precedence sometimes led to physical fights."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The British deposition of Kosoko and installation of Akitoye in Lagos in 1851 is an example of:",
+   "options": [
+    "Gunboat diplomacy",
+    "Coercive diplomacy",
+    "Democratic diplomacy",
+    "Summit diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U5: It was a brazen display of naval power."
+  }
+ ]
+}

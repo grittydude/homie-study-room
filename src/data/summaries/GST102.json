@@ -1,0 +1,633 @@
+{
+ "code": "GST102",
+ "modules": [
+  {
+   "title": "Module 1: Paragraphs and Formal Letters",
+   "intro": "Good writing is built from good paragraphs. This module teaches how to organise a paragraph (topic sentence, development, coherence, transitional devices), how to develop it by illustration, description, cause and effect, definition, and comparison and contrast, and how to write formal letters, including complaints, replies and requests.",
+   "units": [
+    {
+     "title": "Unit 1: Writing Paragraphs: Topic Sentence and Coherence",
+     "overview": "Longer writing (letters, reports, articles) is a series of related paragraphs, each introducing a new idea that develops the central theme. Paragraph breaks also prevent boredom. A good paragraph has a topic sentence, development, coherence and transitional devices.",
+     "points": [
+      "A paragraph is a piece of writing unified by a central, controlling idea, its topic. A topic sentence expresses it and may be a statement, a generalisation or a problem.",
+      "Position: most often at the beginning, but it can come at the end, in the middle, or be implied. At the start, it helps the writer keep unity (every sentence relates to it) and tells the reader at once what the paragraph is about. At the end it is harder to do, but everything builds up to it and the conclusion is more effective (e.g. Durant's 'One art alone... the art of war').",
+      "Developing the topic means expanding the idea with information, explanation, examples and illustrations. Example 1 (animals) develops by examples: hunter, farmer, fisherman, city dweller, then a summing-up. Example 3 (sea life) uses a topic statement, elaboration, the codfish illustration and a summing-up.",
+      "When writing, list everything you know about the topic, then make every sentence contribute to the central idea. Drop what doesn't fit. This gives unity.",
+      "Coherence: the writer leads the reader logically and smoothly from one idea to the next, so each sentence clearly leads to the next (e.g. reordering the ant-and-sun sentences).",
+      "Transitional devices are words and phrases that act as signposts and show the logical relationship between sentences (e.g. firstly, secondly, moreover, most important of all, too, similarly).",
+      "Result: therefore, as a result, consequently, thus, hence. Examples: for example, for instance, specifically, as an illustration. Comparison: similarly, likewise. Contrast: but, yet, still, however, nevertheless, on the other hand.",
+      "Addition: moreover, furthermore, also, too, besides, in addition. Time: now, later, meanwhile, since then, after that. Sequence: first, second, third, then, next, finally."
+     ],
+     "terms": [
+      [
+       "Topic sentence",
+       "Sentence stating a paragraph's central idea"
+      ],
+      [
+       "Unity",
+       "Every sentence supports the central idea"
+      ],
+      [
+       "Coherence",
+       "Logical, smooth flow from idea to idea"
+      ],
+      [
+       "Transitional device",
+       "Linking word showing the relationship between sentences"
+      ]
+     ],
+     "tip": "Be ready to classify transitional devices by function (result, example, comparison, contrast, addition, time, sequence). This is easy MCQ material."
+    },
+    {
+     "title": "Unit 2: Developing Paragraphs: Illustration and Description",
+     "overview": "Paragraphs can be developed in several ways, depending on purpose, topic and reader. Some methods stay within one topic (illustration, description, definition, cause and effect); others involve a second topic (comparison and contrast). Methods can be combined.",
+     "points": [
+      "Choose the method that best gets across the point stated in your topic sentence. There are no fixed rules, but some topics suit some methods better.",
+      "Illustration means giving examples. It is one of the easiest ways to develop a topic. Examples make abstract generalisations understandable, persuade the reader the generalisation is true, and add interest. Introduce them with 'for example' or 'for instance'.",
+      "The 'warm-blooded animals are helpless at first' paragraph illustrates this: young birds and bats learn to fly, seals must be taught to swim, birds sing better after hearing adults, older harvest mice build better nests, and young elephants must learn to use the trunk.",
+      "Guidelines: give enough examples; relate each logically to the main idea; develop each with interesting details, not a bare list; and choose a reasonable cross-section of the group.",
+      "Description creates a clear word picture of people, places, objects, habits, conditions or scenes, and often appears inside letters, narratives, reports and travelogues. A larger, more precise vocabulary helps.",
+      "Description usually covers place, position and direction; measurements (weight, size, volume, distance); shapes and patterns; colours and textures; and materials.",
+      "The porpoise paragraph gives an accurate picture without stating the author's feelings, moving from the general (a small whale, 300 lb, gunmetal hide, 8-12 ft) to specifics (teeth, blowhole, eyes, ears, brain). Good descriptions go from general to specific.",
+      "When describing, begin with the general appearance, choose physical details that support it, give characteristics (size, colour, design, weight, material), and for scenes follow a definite order (near to far, high to low, left to right) using position words such as above, below, opposite, between, beyond and alongside."
+     ],
+     "terms": [
+      [
+       "Illustration",
+       "Developing a paragraph with examples"
+      ],
+      [
+       "Description",
+       "Creating a word picture through detail"
+      ],
+      [
+       "Cross-section",
+       "A representative sample of a group"
+      ]
+     ],
+     "tip": "Know the four guidelines for illustration and the four for description, plus the 'general to specific' order."
+    },
+    {
+     "title": "Unit 3: Developing Paragraphs: Cause and Effect, Definition, Comparison and Contrast",
+     "overview": "Academic writing constantly explains why things happen, what things mean and how things differ. This unit adds cause and effect, definition, and comparison and contrast as paragraph-development methods.",
+     "points": [
+      "Cause and effect answers 'Why did it happen?' or 'What will happen if...?' There are often many causes, immediate and earlier. You may discuss one or more causal links, or trace a chain (A causes B, B causes C).",
+      "With several parallel causes, start with the least important and end with the most important. Make clear whether causes are immediate or earlier, direct or indirect; consider multiple causes; account for every link; and give details.",
+      "Example of listing causes: erosion by glaciers, frost and wind, with water the greatest cause (dissolved chemicals soften rock, which is weathering). Example of listing effects: an earthquake bursts gas mains, wrecks railways and collapses buildings, with statistics (Lisbon 1755, Peru 1970). Separate major and minor effects. Example of a chain: the sun gives heat, then rain, then lakes and rivers (water and hydroelectric power) and plants, then food. Useful phrases: resulting in, leading to, causing, consequently, with the result that.",
+      "Definition explains what something means, especially technical terms. The simplest method is a synonym, or placing the term in a general class and distinguishing it (formal, dictionary-style). Abstract ideas (freedom, democracy) need extended definitions: uses, parts, examples, similarities, differences and what it is not. Example: 'A map is a representation of an area of land, sea, or sky.'",
+      "Definitions often use defining relative clauses, which act like adjectives and specify the noun ('a warm-blooded vertebrate that has four limbs'). They are essential and never set off by commas. Relative pronouns: that (persons or things), which (things), who (persons), whose (possessive), whom (object), and with prepositions 'about whom' or 'of which'.",
+      "Comparison and contrast shows how two things are alike or different, which mirrors how we make decisions (choosing a university, a job, a toothpaste). Its purposes: to give information through distinctions, to explain the unfamiliar by the familiar, and to show one thing is superior.",
+      "Two arrangements: cover all points about one subject, then the other (the hierarchy paragraph: people, then monkeys), or go point by point (Earth versus Moon: the Moon is dead, airless, waterless and lifeless with extreme temperatures; the Earth is lush, has volcanoes and an atmosphere). Contrast expressions: is different from, but, yet, while, although, whereas, despite the fact that, on the other hand."
+     ],
+     "terms": [
+      [
+       "Cause and effect",
+       "Explaining why something happens and its results"
+      ],
+      [
+       "Extended definition",
+       "Definition expanded with uses, examples, contrasts"
+      ],
+      [
+       "Defining relative clause",
+       "Clause (no commas) that specifies a noun"
+      ],
+      [
+       "Comparison/contrast",
+       "Showing similarities/differences between two things"
+      ]
+     ],
+     "tip": "Know the 'least to most important' ordering rule, the relative pronoun uses (who, which, whose, whom, that) and the two ways to organise a comparison."
+    },
+    {
+     "title": "Unit 4: Formal Letters: Stylistic Forms and Essential Parts",
+     "overview": "'Formal' means following society's rules and conventions. We use formal communication with strangers, business associates and superiors, and in business, law and government. Formal letters have set styles and layout.",
+     "points": [
+      "Formal style markers: formal vocabulary; few phrasal verbs; the passive voice and impersonal 'it' ('It is suggested that candidates...'); avoiding I, you and we; no contractions ('The meeting will commence at 4 p.m.'); and prepositions placed before relative or question words ('in whom she could confide', 'In which street do you live?').",
+      "There are degrees of formality: 'When his father died, Ramesh had to look for a job' up to 'On his father's demise, Mr Ramesh Chandra was obliged to seek employment'. Formal letters need not sound stilted or pompous, so aim to sound natural and friendly.",
+      "Informal letters are like long-distance private conversations and vary in style. Formal letters are more set and are used for enquiries, job applications, letters to editors, orders and reservations. Semi-formal (semi-official) letters go to colleagues by name.",
+      "Essentials: keep letters brief (one or two main points, usually one page, never a rambling letter); put complex topics in a report with a covering letter; be clear, precise and complete without needless detail (compare the weak watch-company letter with its pointed rewrite); state facts accurately, since a signed letter may be legally binding; and keep a courteous, considerate tone.",
+      "Tone: prefer the active voice ('Please let us know the cash memo number so that we can process the replacement') to the impersonal passive. Avoid stilted, outdated jargon such as 'gracious letter', 'of the 7th instant', 'I wish to state that', 'be advised that', 'pursuant to' and 'notwithstanding the fact that'.",
+      "Composing: make an outline; write a rough draft in three parts (why you're writing, the important facts, what you want the reader to do); then check grammar, spelling and punctuation. Appearance matters: type on unruled white A4 with good envelopes, or follow your organisation's format.",
+      "Layout: your address at the top right (no name above it); the date below it (6th May, 1988, or 6/5/88 and similar); the recipient's reference number on the left; the recipient's name and/or designation and address (drop 'The' if you give both name and title); the salutation two spaces below; and a title ('Re:' when replying to an earlier letter or issue).",
+      "Salutations: 'Dear Mr/Ms/Dr Surname' when you know the name (use Ms unless she prefers Miss or Mrs; don't abbreviate Professor or Captain); 'Dear Sir/Madam' when you don't; a position ('Dear Parent/Guardian'); or an 'Attention:' or subject line to a department. Body: single-spaced with double spaces between paragraphs, indented or not. Close: 'Yours sincerely' or 'Sincerely' (or 'Best wishes' for friends), always followed by a comma, with the typed name four spaces below and the signature between. Enclosures and 'cc' go on the left, two spaces below the close."
+     ],
+     "terms": [
+      [
+       "Formal style",
+       "Language following conventions: passive, impersonal, no contractions"
+      ],
+      [
+       "Salutation",
+       "Greeting, e.g. 'Dear Sir'"
+      ],
+      [
+       "Complimentary close",
+       "Ending, e.g. 'Yours sincerely,'"
+      ],
+      [
+       "cc",
+       "Copies sent to other people"
+      ]
+     ],
+     "tip": "Learn the formal-style markers and the letter layout positions: address top right, date below it, 'Re:' title, comma after the close, cc and enclosures bottom left."
+    },
+    {
+     "title": "Unit 5: Formal Letters: Complaints and Requests",
+     "overview": "Daily life brings things that bother us and things we need done. Formal letters of complaint, replies to complaints (adjustment letters) and letters of request handle these properly.",
+     "points": [
+      "Complaints: be accurate, since complaining without reason annoys the reader. Don't be rude or nasty, because the reader may not be responsible. Don't delay, because delay weakens your case and details are forgotten. Don't apologise ('I am very sorry to bring this up', 'We regret to inform you'), because it weakens your case. Get straight to the point.",
+      "Firm phrases you can use: '...unless you can give us better service, we shall be forced to consider other suppliers', '...we are far from satisfied with the service you offer', '...please make sure that problems like these do not arise again'.",
+      "The specimen (Elektra Televisions): they ordered 50 20-inch picture tubes, received 16-inch ones, returned them, received nothing and kept being billed. It states the facts, requests action ('Would you please send...? If you are unable to do so, please inform us immediately') and encloses copies of the order and bills. The tone is polite but firm.",
+      "For the faded T-shirt, the best opening is factual and specific (date, cash memo number, the problem), not emotional or apologetic.",
+      "Adjustment letter (reply to a complaint): investigate first. Then (1) acknowledge, thank and apologise at once; (2) if you can't resolve it immediately, say what you are doing; (3) if the complaint is justified, explain the error (e.g. the dispatch department or a computer mix-up); (4) state exactly what you have done or will do (tubes sent by road, T-shirt returned to the manufacturer).",
+      "For unjustified complaints, be firm but polite. Explain the findings (e.g. cracks showing the unit was dropped, which is outside the guarantee) and perhaps offer goodwill, such as charging only for parts.",
+      "Requests to organisations are the most common formal letters. Example: a teacher asking Yankari Tourism about bus days, times, air-conditioning, the fare for thirty students and accommodation tariffs.",
+      "Request phrases: 'Could you please send me...', 'I would like to know...', 'I would be grateful if you could...', 'Would it be possible for you to send...', 'I am writing to inquire about...'. For extra requests: 'I would be grateful if you could also enclose...', 'Another point I am not certain about is...'."
+     ],
+     "terms": [
+      [
+       "Letter of complaint",
+       "Formal letter raising a problem politely but firmly"
+      ],
+      [
+       "Adjustment letter",
+       "Reply to a letter of complaint"
+      ],
+      [
+       "Letter of request",
+       "Formal letter asking for information or action"
+      ]
+     ],
+     "tip": "Do's and don'ts of complaint letters (no apology, no delay, accurate, polite but firm) and the four-step adjustment letter are likely questions."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: Job and Order Letters, Reports and Summaries",
+   "intro": "This module completes formal letters (job applications, accepting and declining offers, ordering goods, writing to government and organisations), then teaches report writing (events and experiments) and summary writing, step by step with worked passages.",
+   "units": [
+    {
+     "title": "Unit 1: Formal Letters: Jobs, Ordering Goods, and Letters to Government",
+     "overview": "Job letters and order letters are written mainly to commercial organisations. Letters to government and other bodies concern everyday civic problems. All follow formal-letter conventions with specific emphases.",
+     "points": [
+      "A curriculum vitae (CV) is a short factual account of your education and employment. Always send it with a covering letter of application, as they are inseparable. The CV states facts; the letter interprets them for this specific job and shows you can select and organise information.",
+      "An application letter must catch the reader's attention favourably, convince them you're qualified, and ask for an interview, all in one typed, error-free page.",
+      "Opening: name the job and where you saw it (e.g. 'advertised in The New Nigerian on 21 June'), because firms may advertise several jobs. For speculative letters, say what kind of job you seek.",
+      "Middle: relate your CV facts to the job (e.g. a stenographer in charge of a typists' pool applying to be a Private Secretary). If you're changing fields without experience, admit it frankly, explain why, and show your interest and qualities.",
+      "Closing: ask for an interview tactfully, neither begging ('I hope my letter receives your kind favour...') nor presuming ('I am sure you will see I am best qualified'). Be polite but direct: 'I will appreciate an opportunity to talk to you in person... available at your convenience.' Add availability and contact details.",
+      "Acceptance (within a week): thank them and accept the job by title, state your starting date, and close by looking forward to working there. Refusal (immediately, if you accept elsewhere): be tactful and courteous, since they invested effort in you. Thank them, give honest reasons, and part as friends.",
+      "Order letters must be specific and complete: exact name or part number, size, style, colour and quantity. Leave out clutter like why you need the items. Be accurate, since a misplaced decimal is costly. Start straight to the point; send official order forms with a covering letter.",
+      "In order letters also confirm the terms and method of payment (bank draft, cheque), any discount agreed (prompt-payment, quantity or cash discounts), packing and dispatch instructions (your letter is evidence if goods arrive damaged, e.g. crockery in crates marked 'fragile'), and the date needed with the reason and fastest transport.",
+      "Letters to authorities. Complaint or protest: be specific (e.g. the sanitation at ABU's Area G), ask firmly but politely and suggest a solution, end forcefully, address the right person (bills to the Accounts Officer), and mention earlier complaints. Instructions (change of address, stopping a cheque): give complete essential information and make clear what you expect. Requests (better bus service): state the problem, request a detailed solution and ask for immediate action."
+     ],
+     "terms": [
+      [
+       "Curriculum vitae",
+       "Factual summary of education and work history"
+      ],
+      [
+       "Letter of application",
+       "Covering letter interpreting your CV for a job"
+      ],
+      [
+       "Order letter",
+       "Formal letter specifying goods to supply"
+      ]
+     ],
+     "tip": "Know the three aims of an application letter, how to request an interview properly, and what an order letter must confirm (payment, discount, packing, date)."
+    },
+    {
+     "title": "Unit 2: Writing Reports I: Reporting Events",
+     "overview": "A report is an organised (its parts form a whole), factual and objective (free of personal feelings) presentation of information. Reports must be planned like any serious task.",
+     "points": [
+      "Stage 1: ask what information is to be conveyed, why, and for whom. Stage 2: gather material from various sources and take notes, so you don't rely on memory. Stage 3: prepare an outline with an introduction, body and conclusion.",
+      "Example outline (the Lokoja fire). Introduction: a major fire in Lokoja. Body: the exact time and place, cause, casualties and property loss. Conclusion: why the fire lasted so long and precautions to prevent recurrence.",
+      "Stage 4, language, depends on the topic and reader. Write to communicate, not to impress or mystify. (1) Be clear: definite, not vague, and free of ambiguity (a word or sentence that can be read more than one way). (2) Be simple and brief: one thing at a time, short sentences, no extra words.",
+      "(3) Avoid repetition: use synonyms or rewrite (e.g. 'This narration is narrated by a narrator...'). (4) Avoid jargon (insider technical words) unless the readers are fellow experts.",
+      "Types of report: on events; on meetings and speeches; on interviews; on tests and experiments; on surveys.",
+      "Accident reports help find causes, prevent recurrence, and may be used by police or insurers. Begin with the nature of the accident and any injury or damage, give precise time, date, place, witnesses and sources, and indicate the cause.",
+      "The Lokoja fire: noticed at 10.45 a.m. on 29 June on the fifth floor of a building on the Byepass. Floors 5-8 were gutted. Several fire services, the Army, Navy and Air Force helicopters were involved, workers built a rope causeway, and the fire was out by about 3.30 p.m. Three died and about 55 were hospitalised. Cause: an electrical short-circuit, worsened by neglected safety precautions, so officials planned statutory notices to owners of high-rise buildings."
+     ],
+     "terms": [
+      [
+       "Report",
+       "Organised, factual, objective presentation of information"
+      ],
+      [
+       "Objective",
+       "Not influenced by personal feelings"
+      ],
+      [
+       "Ambiguity",
+       "Language open to more than one meaning"
+      ],
+      [
+       "Jargon",
+       "Specialist language hard for outsiders to understand"
+      ]
+     ],
+     "tip": "Learn the definition of a report, the four language rules (clear, simple and brief, no repetition, no jargon) and the five types of report."
+    },
+    {
+     "title": "Unit 3: Writing Reports II: Reporting Experiments",
+     "overview": "Experiments happen in every field, from physics to medical technology. Reporting them needs careful planning, accurate observation and recording, and clear, impersonal writing.",
+     "points": [
+      "Before the experiment: understand the problem and its theory, formulate a hypothesis, and be clear what you're testing and why. Break the problem into parts.",
+      "Experimentation is observation under specific conditions. Eliminate outside influences so relationships between facts can be seen. Observation implies selection, so decide what to observe.",
+      "Arrange the apparatus to suit your purpose and follow your planned procedure. Record carefully and honestly in your notebook: purpose, set-up, procedure, results, conclusions, and even things you don't yet understand.",
+      "Illustrations clarify and save space. Diagrams and drawings show apparatus (e.g. circuit diagrams); graphs show trends, distribution and comparisons; maps show geographical distribution; tables give compact numerical data.",
+      "Report contents: subject; apparatus and materials; procedure; observations; conclusions (results, interpretation, recommendations); drawings, diagrams or graphs. Use the passive voice, clear sentences, no jargon, and be objective and accurate.",
+      "Chemistry example: preparing hydrogen. Dilute sulphuric acid on 5 g of granulated zinc in a Woulfe bottle with a thistle funnel; the gas is collected by displacement of water. Observations: colourless, odourless, burns at the jar's mouth with a lighted splinter, and lighter than air. Conclusion: the gas is hydrogen.",
+      "Features of experiment reports: impersonal (no I, we, they); objective and unambiguous; systematic and logical; well-labelled diagrams; formal (no abbreviations or contractions, full sentences); no wasted words, expressing facts rather than impressing.",
+      "Physics example: rate of cooling of water heated to 80, 70 and 90°C in a 1-litre flask, with readings every minute for 5 minutes and then every 2 minutes for 10, and a graph of temperature against time. Steps in summary: plan, arrange the apparatus, observe, record, report."
+     ],
+     "terms": [
+      [
+       "Hypothesis",
+       "Proposed explanation to be tested"
+      ],
+      [
+       "Passive voice",
+       "Form used in experiments: 'The gas is collected...'"
+      ],
+      [
+       "Apparatus",
+       "Equipment used in an experiment"
+      ]
+     ],
+     "tip": "Know the six contents of an experiment report, the six language features, and which illustration suits which purpose."
+    },
+    {
+     "title": "Unit 4: Writing Summaries I: Techniques of Summarising",
+     "overview": "Summarising is a daily academic skill: condensing lectures, notes, readings and essay conclusions. The aim is a precise, concise version keeping only the essentials. Some loss of detail and richness is expected.",
+     "points": [
+      "Skills: separate essential from non-essential ideas, distinguish details from main ideas, remove repetition and restatement, and condense.",
+      "Method 1, sentence by sentence (the Nile passage): from each sentence remove words and clauses that only add detail without destroying the core meaning.",
+      "Nile sentence 1: remove the clause 'when the melting snows and the rains... swell its tributaries' and 'through the hot plains'. Keep 'gently in its course' and 'in the first half of the year', because they set up the contrast with 'but later on the Nile overflows'.",
+      "Nile sentence 2: keep 'rich' and 'fertile' (essential), and drop 'muddy', 'from Ethiopia', 'deep' and 'stretches of green' (details). Sentence 3: keep 'soft, rich' and 'without the use of the plough' (they show remarkable softness), drop 'barley and wheat', and merge 'settlers' and 'settlements of farmers'.",
+      "Generalisation: replace a list of examples with a general statement, e.g. stone implements, flint weapons and copper become 'They learnt the art of tool-making with the use of stone, flint and copper' (materials kept because they matter historically).",
+      "Jojoba passage, removing repetition: merge 'People depend on plants' with 'Plants... are important to people'; collapse 'in prehistoric times / before history was written / for thousands of years' into one phrase; replace repeated nouns with pronouns ('scientists' becomes 'they', 'records' becomes 'these'); or make the statement impersonal ('Records of the domestication of plants are very recent...').",
+      "Check pronoun reference after rewriting (e.g. change 'they' to 'these' to avoid confusion), shorten connectives like 'On the other hand', and combine the repeated 'three reasons' sentences."
+     ],
+     "terms": [
+      [
+       "Summary",
+       "Concise restatement of essential ideas"
+      ],
+      [
+       "Generalisation",
+       "General statement covering several examples"
+      ],
+      [
+       "Redundancy",
+       "Repeated or unnecessary words/ideas"
+      ]
+     ],
+     "tip": "Remember the three techniques: remove non-essential detail, remove repetition (use pronouns), and generalise lists of examples. Also, why some phrases must stay (contrast and essential meaning)."
+    },
+    {
+     "title": "Unit 5: Writing Summaries II: More on Techniques",
+     "overview": "This unit practises a paragraph-by-paragraph method on three passages (Integrated Pest Management, earthworms and volcanoes): find the main points, assemble them, then polish for repetition and links.",
+     "points": [
+      "Method: (1) isolate the main point(s) in each paragraph; (2) put them together as a summary; (3) check for repetition and remove it, and make sure sentences are properly linked, adding connectives where needed.",
+      "Main ideas may be stated in one sentence or built from several. Sentences that only explain or add information about an idea already stated can go.",
+      "IPM passage, paragraph 1: the problem is that 'agricultural pests are winning the battle against the poisonous chemicals', and the solution is that farmers, scientists and food planners are trying Integrated Pest Management (IPM). The rest of the passage expands the solution.",
+      "IPM, paragraph 2: a plan combining several methods (natural enemies, controlling breeding environment, stronger seed strains) to control pest populations so crops grow well. After the first mention, use 'IPM' and replace the repeated 'the pests' with 'their'.",
+      "IPM, paragraphs 3 and 4: from the Texas example keep only 'the cotton crop in Texas in 1977 was better than average', linked with 'As a result of using IPM'. Generalise the UNEP figures (223 resistant pests) to 'a large number of pests'. Abbreviate the well-known UN but not its lesser-known Environment Programme. Drop a closing line that repeats the opening.",
+      "Earthworms passage: keep the general benefits (increase crops, turn and freshen soil, faster growth, make soil porous, absorbent and even), leave out references to Weigel and the fine details, and add 'Worms offer all these benefits, yet they make few demands' to signal the shift from functions to needs (moisture, darkness, food). Drop the unconnected Worm Growers' Association line.",
+      "A summary need not follow the original's order. What matters is a clear, connected line of argument, even if the original's argument is less clear.",
+      "The volcano passage (Mount St Helens 1980, volcanic particles affecting climate, cycles of eruptions, weak spots in the Earth's crust, and links between earthquakes and later eruptions) is used for further practice in the same method."
+     ],
+     "terms": [
+      [
+       "Main idea",
+       "Central point of a paragraph"
+      ],
+      [
+       "Linking words",
+       "Connectives that join summary sentences logically"
+      ],
+      [
+       "IPM",
+       "Integrated Pest Management"
+      ]
+     ],
+     "tip": "Know the three-step method (isolate, assemble, check repetition and links) and examples of each from the IPM and earthworm passages."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Speaking Skills",
+   "intro": "We spend about two-thirds of each day speaking, and in a mixed country like Nigeria clear spoken English matters. This module covers English sounds (letters versus sounds, stress, intonation, vowels and consonants), then speaking in real situations: interviews, seminar presentations and public speeches.",
+   "units": [
+    {
+     "title": "Unit 1: Letters and Sounds in English",
+     "overview": "English spelling and pronunciation don't match neatly, so you must learn the sounds themselves, along with word stress and intonation, to speak clearly and be understood.",
+     "points": [
+      "There is no one-to-one correspondence between letters and sounds, and there are more sounds than letters. The same sound can have many spellings (even, these, green, read, field, key, people all share the vowel of 'see'), and the same spelling can sound different (bough, cough, though, rough, through).",
+      "Keep meaningful distinctions: peak/pick, date/debt, set/sat, cut/cart, heard/hard, full/fool, here/hair, seat/sheet, ledger/leisure. Use a dictionary often, where one symbol stands for one sound.",
+      "Stress is extra force on a word or syllable. A syllable is a minimal rhythmic unit (En.glish, foun.da.tion, con.ver.sa.tion, pro.nun.ci.a.tion). In words of two or more syllables, at least one syllable carries main stress, and some also have weaker secondary stress.",
+      "Stress patterns: two syllables, first stressed (SECtion, LETter, BROADcast) or second stressed (preSENT as a verb, beTWEEN, comPLETE); three syllables, first stressed (BULletin, BIcycle, CUStomer) or second stressed (obJECtive, imPORtant, disCUSsion); main stress on the third with secondary on the first (conversation).",
+      "Why stress matters: wrong stress causes misunderstanding (EXport versus exPORT; 'Turn ON the red light' versus 'Turn on the red LIGHT'). Many Nigerian speakers (e.g. Igbo, Yoruba) transfer strong stress on every word, which hinders understanding.",
+      "Intonation: long sentences split into tone (breath or sense) groups, e.g. 'When I went to see him / he was still in bed'. The nucleus is the last important word, where the pitch moves: falling (high to low) or rising (low to high).",
+      "Falling tone is used for statements ('I haven't the time'), wh- questions ('Where's he gone?'), commands ('Close the door'), exclamations ('How extraordinary!') and question tags expecting agreement ('It's hot today, isn't it?').",
+      "Rising tone is used for yes/no questions ('Have they gone?'), incomplete utterances and subordinate clauses ('If it rains / we'll go by taxi'), friendly wh- questions ('What's your name?' to a child), polite requests and invitations ('Could I borrow your pen?', 'Do come in'), and items in a list of alternatives before the last ('tea / coffee / or a soft drink?')."
+     ],
+     "terms": [
+      [
+       "Stress",
+       "Extra force on a syllable or word"
+      ],
+      [
+       "Syllable",
+       "Minimal rhythmic unit of speech"
+      ],
+      [
+       "Tone group",
+       "Breath/sense group within a sentence"
+      ],
+      [
+       "Nucleus",
+       "Point of pitch movement in a tone group"
+      ]
+     ],
+     "tip": "Expect syllable-count and stress-placement questions, plus 'which tone for which sentence type'. Memorise the falling versus rising lists."
+    },
+    {
+     "title": "Unit 2: English Vowels and Consonants",
+     "overview": "Because spelling is unreliable, learners should master the sound symbols used in dictionaries (Longman Dictionary of Contemporary English, Oxford Advanced Learner's Dictionary), based on British Received Pronunciation (RP), also called Standard Southern British.",
+     "points": [
+      "The course lists 20 RP vowel sounds with key words: sheep, ship, bed, bad, calm, pot, caught, put, boot, cut, bird, the second syllable of cupboard, and the diphthongs in make, note, bite, now, boy, here, there and poor.",
+      "Slanting bars /.../ show that a symbol represents a sound, not a letter.",
+      "Dictionary conventions (Longman): a vowel symbol in italics may be pronounced or not; one symbol placed above another means either vowel is acceptable; an upright mark before a syllable shows main stress (e.g. 'purify').",
+      "Vowel contrasts to practise: seek/sick, sleep/slip, leave/live; pen/pan, bet/bat, men/man; sent/saint, tell/tale; odd/ode, not/note, cost/coast. The course says Nigerian variants of RP vowels are not acceptable at present, so aim for the cited RP sounds.",
+      "English has 24 consonant sounds (key words: pen, back, tea, day, key, gay, cheer, jump, few, view, thing, then, soon, zero, fishing, pleasure, hot, sum, sun, sung, led, red, yet, wet). Sixteen symbols match ordinary letters; only eight are new (for the sounds in cheer, jump, thing, then, fishing, pleasure, sung, and /j/ as in yet).",
+      "Consonant contrasts: peas/peace (/z/ and /s/), jew/zoo, sew/show, pact/fact, vine/wine, go/know, harm/charm, ledger/leisure.",
+      "Spelling traps: the 'ng' sound (/ŋ/) appears in finger, hang, uncle and song, while knob, known and knock have a silent k; 's' can sound /s/ (dice, loose) or /z/ (raise, laws, lose); 'sh' sounds can be spelt -tion, -ci- or ss (promotion, special, assure). Master these sounds through constant practice."
+     ],
+     "terms": [
+      [
+       "Received Pronunciation (RP)",
+       "Standard educated British accent used in dictionaries"
+      ],
+      [
+       "Diphthong",
+       "Gliding vowel combining two qualities (e.g. in 'boy')"
+      ],
+      [
+       "Consonant",
+       "Sound made with obstruction of airflow"
+      ]
+     ],
+     "tip": "Know the totals (20 vowels, 24 consonants, 8 new consonant symbols), the slanting-bar convention and common minimal pairs."
+    },
+    {
+     "title": "Unit 3: Interviews",
+     "overview": "An interview is called a personality test. A written test shows subject knowledge, while an interview shows your capacity to think and act responsibly in the job. In Nigeria, interviews are usually in English, the language of administration and a link language, so good spoken English is essential.",
+     "points": [
+      "Prepare on the subject matter, starting the day you finish the written test (for a sales job, read on salesmanship). List situations likely to arise in the job and be mentally ready for them.",
+      "Dress and appearance reflect personality, and first impressions may be last impressions, so be neat, clean and appropriate (not flashy).",
+      "Know current affairs, since boards test awareness of trends in culture, politics and the economy beyond your own field.",
+      "Specimen interview (David, Sales Officer): neat dress, greeted the chairman and sat only when asked, described his job specifically (promoting sales through mass media, getting orders from retailers), gave a candid reason for changing jobs, and offered long-term ideas (advertising and quality matter more than personal patronage). He was slightly over-eager to show his knowledge.",
+      "Doctor for a village hospital: a courteous, honest candidate who understands villagers and is willing to accept lower pay and a challenge.",
+      "Mr Nwafor, bad version: dazzling suit and unkempt hair, didn't greet the board, insulted his boss as a 'stick-in-the-mud', was defensive about his limp, accepted an unreliable contractor ('the end justifies the means') and walked off with a pencil. Good version: neat and unassuming, respectful about his boss ('a good old man who won't accept new ideas'), handled the limp question with humour, and refused the corrupt deal ('I would rather give up my job').",
+      "Express things modestly and politely: 'I feel I can take up greater challenges than my present job offers', not 'My pay is ridiculous!'",
+      "Avoid wrong notions: the interview isn't a battle to prove you a fool, and it doesn't make or mar your career, so stay calm. Mrs Imam (teacher) showed confidence, imaginative teaching ideas (games, stories, pictures, films), patience with weak students, and calm, balanced answers to provoking questions."
+     ],
+     "terms": [
+      [
+       "Personality test",
+       "What an interview essentially is"
+      ],
+      [
+       "Current affairs",
+       "Recent events in politics, economy, culture"
+      ],
+      [
+       "Affectation",
+       "Unnatural, put-on behaviour (to avoid)"
+      ]
+     ],
+     "tip": "Know the three areas of preparation (subject, appearance, current affairs) and contrast Nwafor's bad and good interviews."
+    },
+    {
+     "title": "Unit 4: Seminar Presentation",
+     "overview": "In a seminar, experts who have studied a subject give their exposition and views, and discussion follows. Seminars and conferences bring experts together, and summaries and recommendations may result. Good delivery needs careful articulation, stress on key words and effective modulation of the voice.",
+     "points": [
+      "A seminar may address any important national issue (e.g. pollution or falling educational standards). Its aims include finding solutions and making recommendations, not discussing personal problems.",
+      "Inauguration: a distinguished person welcomes participants, introduces the theme and keynote speaker, and declares the seminar open.",
+      "Sessions: a seminar may run several days, with each session on a broad aspect of the topic. The chairperson invites papers, then questions and comments, and keeps discussion from becoming a 'verbal duel' or heated argument.",
+      "Preparing a talk: decide your main points, their order and the time available. Avoid monotony, use an overhead projector, charts and diagrams, and support arguments with evidence.",
+      "Beginning: focus attention on the main concerns. Prof. G. Ram Reddy's paper 'Distance Education: What, Why and How?' outlines its three questions, then defines distance education (also called correspondence education, home study, independent study, external study, open learning).",
+      "Logical development: Reddy argues distance education is needed because of problems of access (in 1951 India had 22 universities and later about 160, yet tertiary enrolment was only 4.8% compared with the USA's 55%), quality and relevance. Formal education needs full-time teachers, full-time learners, classrooms and face-to-face contact, which is costly. Summarise main points at the end of each section ('To recapitulate...').",
+      "Conclusion: bring the sections together and clinch the talk with an anecdote, story or quotation (Reddy used Ekalavya from mythology).",
+      "Discussion: read papers circulated in advance, and note points to clarify or challenge. Criticism must be constructive. Speakers may refute objections by pointing to what they said (e.g. phased adoption of technology in developing countries, mobile learning centres like North Island College's in Canada)."
+     ],
+     "terms": [
+      [
+       "Seminar",
+       "Meeting where experts present and discuss papers"
+      ],
+      [
+       "Inaugural speech",
+       "Opening address of a seminar"
+      ],
+      [
+       "Recapitulate",
+       "Briefly restate main points"
+      ]
+     ],
+     "tip": "Know the seminar structure (inauguration, sessions with a chair, paper, discussion) and how to begin, develop and conclude a paper."
+    },
+    {
+     "title": "Unit 5: Public Speech Making",
+     "overview": "A public speech addresses a mixed audience of varied fields and education levels, not just experts. A country's socio-cultural setting shapes how speeches are made, and in Nigeria protocol (official recognition and respect) is very important. The model used is Prof. Olugbemiro Jegede's welcome address as NOUN National Coordinator at the Course Materials Development Meeting in Lokoja on 4 March 2002.",
+     "points": [
+      "Begin with a protocol list: recognise dignitaries in order of importance (Governor, ministers, committee chairmen...), ending with 'Ladies and Gentlemen'. Leaving it out seems impolite, uncultured and undiplomatic.",
+      "Then give a captivating background: words of welcome ('I warmly welcome you all to this historic occasion'), the reason for the gathering (a month-long course-materials workshop with over 125 academics), questions to consider ('What is open and distance learning? Why Open University? Why Lokoja?') and the premise ('If education is very expensive, try ignorance').",
+      "Background facts in the speech: the first National Open University opened on 22 July 1983 and was suspended by General Buhari's budget pronouncement on 25 April 1984. Open and distance learning (ODL) is cost-effective, and traditional classroom education alone can't reach Nigeria's population.",
+      "The body should read as spoken: personal pronouns (I, we) and spoken signposts ('My first point...', 'I will mention only three due to time constraints'), logical organisation (each paragraph with a topic sentence and supporting points, answering the opening questions in turn), and no jargon for a mixed audience.",
+      "Attention-getters: 'The only way to do this is...', 'It is therefore not difficult to see...', rhetorical questions ('What has Lokoja got to do...?'), enumeration ('First, Lokoja... Second... Third...'), and re-addressing the audience ('Your Excellencies, Ladies and Gentlemen...'). Voice, rising and falling tones and emphasis also help listeners follow.",
+      "Why Lokoja: its historic link to distance education. Northern emirs banished there by the colonialists in the 1800s carried on distance education. The workshop aimed to write 183 courses and adapt 235 in 54 programmes.",
+      "Conclude in stages: appreciation (thanking helpers, sponsors like the ETF, the President, the Minister and the Kogi State government); the main take-home focus (irreversible steps to make education accessible, affordable and equitable); a call for support toward Education for All; and a valedictory salutation or prayer ('God bless Nigeria. Thank you very much.'). Never end abruptly or leave the audience confused. Leave a lasting impression."
+     ],
+     "terms": [
+      [
+       "Protocol",
+       "Formal recognition of dignitaries in order of rank"
+      ],
+      [
+       "Premise",
+       "The basic idea a speech is built on"
+      ],
+      [
+       "Valedictory statement",
+       "Final farewell/salutation of a speech"
+      ]
+     ],
+     "tip": "Know the protocol rules (order of importance, end with 'Ladies and Gentlemen'), the four parts of a good background, and the three parts of a conclusion."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: Grammar and Usage",
+   "intro": "Grammar is the rules and structure of English. Usage is how that structure affects the way we use the language. This module covers articles, concord and sentence types, tenses, gerunds and participles, active and passive voice and the infinitive, and modal auxiliaries, with special attention to common errors made by Nigerian users of English.",
+   "units": [
+    {
+     "title": "Unit 1: Articles, Concord and Sentences",
+     "overview": "English has parts of speech (nouns, verbs, adjectives, adverbs and so on), and the smallest but very important item is the article. This unit covers article use, subject-verb agreement (concord) with be, do and have, and the types of sentences.",
+     "points": [
+      "'A' and 'an' are indefinite articles (any one, not a particular one); 'the' is the definite article (a particular, known one). Use 'an' before a vowel sound ('an old man') and 'a' before a consonant sound. Example: 'The man standing there is a friend of mine': a particular man, and one friend among many.",
+      "Common Nigerian errors are omitting articles where they are needed and adding them where they are not. Practice: 'close the door', 'for a long time', 'What a beautiful shirt!', 'The news spread quickly throughout the city'.",
+      "Concord is grammatical agreement. 'Be' changes with tense, person and number: am (I, present); is (he, she, it, singular nouns, present; informal 's); are (plurals and you, present; informal 're); was (I, he, she, it, singular, past); were (plurals and you, past).",
+      "With 'there' as the grammatical subject, the verb agrees with the true subject that follows: 'There is a girl...', 'There are fifty students...', 'There was an interesting programme...', 'There were hundreds of people...'.",
+      "Do/does: 'do' with plurals, I and you; 'does' with third person singular ('Does your father know...?'). Have/has: 'have' with plurals, I and you; 'has' with third person singular ('Has he arrived?', 'The teacher has advised me...').",
+      "Sentence types by function: statements or assertive (affirmative or negative), questions or interrogative, commands and requests or imperative, and exclamatory (ending with '!', e.g. 'Life is short!').",
+      "Sentence types by complexity: simple (one subject, one predicate: 'Susan is a girl'); compound (more than one subject or predicate: 'Ngozi and her husband went home', 'John came home and Mary saw him'); complex (an embedded clause: 'The man that you saw yesterday was the former President'); compound-complex (compound subjects plus complex embedding)."
+     ],
+     "terms": [
+      [
+       "Article",
+       "a/an (indefinite), the (definite)"
+      ],
+      [
+       "Concord",
+       "Grammatical agreement (e.g. subject-verb)"
+      ],
+      [
+       "Imperative",
+       "Command or request sentence"
+      ],
+      [
+       "Complex sentence",
+       "Sentence with an embedded/subordinate clause"
+      ]
+     ],
+     "tip": "Expect fill-in-the-gap concord items (is/are, was/were, do/does, has/have) and article items. Watch 'there is/are' agreement."
+    },
+    {
+     "title": "Unit 2: Tenses",
+     "overview": "Tenses regulate time and aspect, showing whether an event is ongoing, completed or yet to be completed. Mixing tenses makes you look careless and uneducated, so learn the main forms.",
+     "points": [
+      "Simple present: the base verb, with -s or -es for the third person singular ('He speaks English'). It is used for habits ('I go for a walk every morning') and permanent truths ('The sun rises in the east').",
+      "Present continuous: be + -ing ('I am painting a picture'), for actions happening now. Some verbs are not normally used in the continuous: hear, like, know, have (possession), want, contain, remember. So say 'I hear a strange noise', not 'I am hearing'.",
+      "Ways to express the future: simple future ('I shall see you in the evening'); 'going to' for intention ('We are going to spend the vacation in Delhi'), likelihood ('It is going to rain'), something about to happen ('The train is going to start') or a planned programme ('My father is going to Bombay next month'); and the future continuous for a plan ('I'll be staying here for a week').",
+      "Simple past for completed past events not linked to the present. Forms: add -d or -ed (looked, filled); add -t (dreamt, learnt); change letters (eat to ate, teach to taught); or no change (cut, hit, shut). With 'did' in negatives and questions, use the base verb ('Did the Nightingale sacrifice...?').",
+      "Past continuous: was/were + -ing, stressing continuity in the past ('The butterfly was running after a sunbeam').",
+      "Present perfect: has/have + past participle, for past events affecting the present ('I have read all of Hardy's novels'). Never use it with past time expressions: 'I have written a letter an hour ago' is wrong; 'I have just written a letter' is right. It often goes with just, since and for.",
+      "Present perfect continuous: has/have + been + -ing, for an action that started in the past and is still going on ('The farmers have been ploughing for two hours now'), or one that has just finished ('I am tired; I have been playing cricket'). Contrast the past continuous ('were ploughing when it started raining').",
+      "Past perfect: had + past participle. Uses: the earlier of two past actions ('Karim's wife had already fallen into the river when he got there'; past perfect for the earlier action, simple past for the later); continuation up to a past time; hypothetical conditions ('If Karim had looked...'); after 'wish' for impossible wishes; and in reported speech ('She said that she had fallen...')."
+     ],
+     "terms": [
+      [
+       "Aspect",
+       "Whether an action is ongoing or completed"
+      ],
+      [
+       "Present participle",
+       "-ing form of a verb"
+      ],
+      [
+       "Past participle",
+       "Third form of a verb (e.g. written)"
+      ],
+      [
+       "Past perfect",
+       "had + past participle; earlier past action"
+      ]
+     ],
+     "tip": "Common traps: continuous forms of stative verbs ('I am knowing' is wrong), and the present perfect with past time expressions. Know the five uses of the past perfect."
+    },
+    {
+     "title": "Unit 3: Gerunds and Participles",
+     "overview": "Gerunds are verbal nouns ending in -ing. Participles are the present (-ing) and past (-ed or third form) forms used in compound verbs or as adjectives. Both are areas where Nigerian users of English often make errors.",
+     "points": [
+      "A gerund is a verbal noun describing an action or experience, in the -ing form, and it can take noun positions: subject ('Flying can be dangerous', 'Seeing is believing'), complement ('I like flying planes'), or after prepositions ('accused of passing secret information', 'without breaking eggs').",
+      "Some verbs take a gerund: enjoy ('enjoys going'), avoid ('avoid making a noise'), mind ('Would you mind coming...'), regret ('never regret helping'), give up, feel like, look forward to ('looking forward to meeting'), be worth ('worth bothering about'). Others take 'to': wish to, ask someone to, advise someone to.",
+      "Gerunds and participles make writing compact: 'I saw the plane that was flying to London' becomes 'I saw the plane flying to London'.",
+      "Participles. Present participle: forms continuous tenses ('Why are we going there?') or acts as an adjective ('a loving mother', 'a sliding door', 'a moving bus', 'a revolving chair', 'a smiling face', 'a nagging wife'). Past participle: forms the passive ('The problem can be considered') or acts as an adjective ('a worried look', 'a tired man', 'caged birds').",
+      "Past tense versus past participle: go/went/gone, see/saw/seen, do/did/done, write/wrote/written; some are identical (considered, played, said); some don't change (cut, read, though 'read' changes pronunciation).",
+      "Common Nigerian errors are omitting the -ed participle: 'Your case will be consider' should be 'considered'; 'You have been inform' should be 'informed'; 'He felt unconcern' should be 'unconcerned'; 'a defeat life' should be 'a defeated life'; 'got me confuse' should be 'confused'."
+     ],
+     "terms": [
+      [
+       "Gerund",
+       "-ing verb used as a noun"
+      ],
+      [
+       "Present participle",
+       "-ing form used in continuous tenses or as adjective"
+      ],
+      [
+       "Past participle",
+       "-ed/third form used in perfect, passive, or as adjective"
+      ]
+     ],
+     "tip": "Be ready to correct missing-participle errors (consider becomes considered) and to choose gerund or to-infinitive after verbs like mind, enjoy, avoid and advise."
+    },
+    {
+     "title": "Unit 4: The Active, the Passive and the Infinitive",
+     "overview": "Choosing active or passive voice, and using the infinitive correctly, affects how directly and clearly you communicate. Misusing them can make your English sound ridiculous.",
+     "points": [
+      "Active voice: the subject acts on the object with no inversion (S-V-O), e.g. 'John ate the yam', 'He cleared his throat', 'She saw Steven on the road'. It is the most direct way of presenting an idea.",
+      "Sentences with a complement rather than an object can't be made passive: 'The boy is in the garden', 'She is a beautiful girl'.",
+      "Passive voice: swap object and subject and add 'by' for the doer. 'His throat was cleared by him', 'A girl is needed by everybody', 'Secret exits were made by Silas and others'.",
+      "Passive forms: is/are/was/were + past participle ('as fast as it was used'); is/are + being + past participle ('changes that are being wrought'); has/have + been + past participle ('This subject has been much discussed'); will + be + past participle ('The answer will be known'); modal + be + past participle ('Food production can be increased', 'You must be restrained'). Always a form of 'be' plus the past participle.",
+      "Use the passive when the action matters more than the doer ('He was killed in a fight'), for scientific experiments, processes ('Glass is made from sand which is melted...') and historical events ('The First Battle of Panipat was fought in 1526'), and for an impersonal style. Name the doer with 'by' ('addressed by the Prime Minister').",
+      "Finite verbs change with tense and subject (am, is, are, was, were); non-finite forms don't (being, been). The infinitive is the base form, used after other verbs, with or without 'to' ('I can go', 'I want to go', 'It is important to go'). No 'to' after make or let ('make us wait', 'let me touch').",
+      "'Too + adjective + to-infinitive' means 'so... that... not': 'It is too cold to go out', 'He was too angry to speak'. To-infinitive phrases can replace clauses: 'It is necessary for us to do something', 'He was the first to congratulate me'.",
+      "Purpose: 'Badrinath went out to buy stamps'; 'This fence is to keep stray animals out'; 'We need a match to light this stove'. A common error is putting the infinitive in the past: say 'I did not see him to tell him', never 'to told him'."
+     ],
+     "terms": [
+      [
+       "Active voice",
+       "Subject performs the action (S-V-O)"
+      ],
+      [
+       "Passive voice",
+       "Subject receives the action: be + past participle"
+      ],
+      [
+       "Infinitive",
+       "Base form of a verb, often with 'to'"
+      ],
+      [
+       "Finite verb",
+       "Verb that changes with tense and subject"
+      ]
+     ],
+     "tip": "Practise converting active to passive (be + past participle, by + agent), the 'too... to' pattern, and the 'to + base form only' rule."
+    },
+    {
+     "title": "Unit 5: Modal Auxiliaries",
+     "overview": "Modal auxiliaries are special helping verbs (can, may, must, ought to, should, would, with past forms could, might, would) that add meanings like ability, permission, possibility, obligation, advice and politeness.",
+     "points": [
+      "Can/could: ability ('I can swim well', 'Money cannot buy everything'); being allowed by rules ('You can't pick the ball up in football'); permission ('Can we go to the shops?'). 'Can be able' is wrong, because 'can' already means 'be able'.",
+      "May/might: possibility ('He may come or he may not', 'It may rain tonight'); permission, used politely ('May I come in?').",
+      "Must versus have to: both express obligation. 'Must' is imposed by the speaker ('You must clean your own boots', 'Tell him he must be here by five; I insist'). 'Have to' is imposed by external circumstances or rules and is preferred for habits ('You have to clean your boots when you join the army', 'I always have to look numbers up'). 'Must' has no past or future, so use 'had to' and 'will have to'. 'Mustn't' means prohibition ('You mustn't drink this; it is poison').",
+      "Ought to: duty or moral obligation, with no outside authority ('You ought to send more money to your parents'). 'Ought to have' + past participle means a neglected duty ('You ought to have applied last month; now it is too late').",
+      "Should is like 'ought to' but less forceful than must or have to. It expresses duty, sensible action and advice ('You should pay your debts', 'I think you should wear your glasses', 'Should I go by taxi?'). It is used after suggest, insist, recommend and arrange: 'He insisted that I should sell the house'.",
+      "Would: polite requests and wishes ('Would you please tell me the way...?'; 'I would like to see the manager' is more polite than 'I want'); preference with rather or sooner ('He would rather talk than listen'); past habit, like 'used to' ('They would wait for us every day'); and insistence or refusal ('I asked him several times, but he wouldn't').",
+      "Why modals matter: probability (may, might), ability (can, could), obligation, compulsion and orders (must, ought to, shall, should), and politeness (would like, may I, could I)."
+     ],
+     "terms": [
+      [
+       "Modal auxiliary",
+       "Helping verb expressing ability, permission, obligation, etc."
+      ],
+      [
+       "Obligation",
+       "Duty to do something (must/have to/ought to)"
+      ],
+      [
+       "Neglected duty",
+       "ought to have + past participle"
+      ]
+     ],
+     "tip": "Know must (speaker's authority) versus have to (external rule), 'can be able' as an error, 'had to' as the past of must, and 'would like' for politeness."
+    }
+   ]
+  }
+ ]
+}

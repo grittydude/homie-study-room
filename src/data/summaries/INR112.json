@@ -1,0 +1,662 @@
+{
+ "code": "INR112",
+ "modules": [
+  {
+   "title": "Module 1: Pre-colonial African Society",
+   "intro": "This module lays the foundation for the course. It argues that Africa is the birthplace of humanity, describes how pre-colonial African societies were organized economically, politically and socially, shows that they had real legal systems, and explains how African communities related to each other across borders long before European colonization.",
+   "units": [
+    {
+     "title": "Unit 1: Africa as the Origin of Humanity",
+     "overview": "Western writers once called Africa the 'dark continent' with no history before European contact. Archaeology and Darwinian theory have overturned that view: the earliest human ancestors, the earliest tools and early technologies are all traced to Africa. The unit walks through the theories of man's origin, the fossil evidence, the stone tools of each age and Africa's early technological gifts.",
+     "points": [
+      "Six theories of man's origin are listed: spontaneous generation, uniformitarianism, prior simpler form, inheritance, degeneration and natural selection. Spontaneous generation says each organism appeared in its present form with no link to other species. Uniformitarianism (James Hulton) stresses common evolutionary processes.",
+      "Darwin's theory of natural selection is the one the course says links man's origin most strongly to Africa. Harsh conditions killed off weaker organisms ('survival of the fittest'). Survivors developed adaptive features, and over time gradual differences produced new species.",
+      "The fossil evidence is mostly in Africa. In 1925 the earliest primate, Australopithecus, was identified in South Africa; it had opposable fingers for gripping and making tools, and teeth like man's except the molars. In 1959 Zinjanthropus ('the nut cracker') was found at Olduvai Gorge, Tanzania, and dated to 1.7 million years.",
+      "Three Australopithecus species are named, and the suggested line runs aferensis → africanus (the 'gracile' type) → robustus. Homo habilis sits between the australopithecines and Homo erectus. Scholars treat the move to habilis and erectus as the arrival of 'true' humans who walked upright, used tools and carried items.",
+      "The argument is about location: a fossil matters because it shows the organism lived where it was found. Because every stage, from Australopithecus to Homo sapiens, has been found in Africa, Africa is presented as the ancestral root of humanity. Resistance to this idea came from biblical beliefs and from Europeans unwilling to accept African ancestry.",
+      "Dating methods: stratigraphy (objects in lower layers of earth are older than those above), radiocarbon/carbon-14 dating (organic materials such as charcoal and bone up to about 50,000 years old) and mitochondrial DNA (genetic material passed unchanged from mother to child). mtDNA shows modern humans began leaving Africa about 150,000 years ago.",
+      "The Stone Age has three parts. Early Stone Age: pebble tools (Oldowan, after Olduvai Gorge), then shaped choppers, cleavers and picks (the Acheulian industry), made by Australopithecus and Homo erectus. Middle Stone Age: tools varied by environment, with Lupemban (Angola) and Tshitolian (Kasai, DR Congo) in forests and Stillbay, Magosian and Wilton in grasslands. Late Stone Age: microliths ('small stones') slotted into shafts as arrow points, made by the Bushmen (Khoi Khoi/Hottentots), found in Ghana and Nigeria from about 10,000 years ago.",
+      "Africa's technological contributions include mastering fire about 55,000 B.C. (Montague cave in South Africa, Kalambo cave in Zambia), which let early humans occupy caves and cook food; domesticating wild animals; and terracotta, the artistic use of clay."
+     ],
+     "terms": [
+      [
+       "Hominid",
+       "Primate with an enlarged brain that walks on two legs"
+      ],
+      [
+       "Homo sapiens",
+       "'Modern man' or 'thinking man'"
+      ],
+      [
+       "Stratigraphy",
+       "Dating by earth layers: lower is older"
+      ],
+      [
+       "Microlith",
+       "Very small stone tool, Late Stone Age"
+      ],
+      [
+       "Acheulian",
+       "Industry of choppers, cleavers and picks"
+      ]
+     ],
+     "tip": "Expect date and place questions: 1925 (South Africa), 1959 (Olduvai, Tanzania, 1.7 million years), 55,000 B.C. (fire). Know which theory is credited to whom."
+    },
+    {
+     "title": "Unit 2: The Nature of Pre-colonial African Society",
+     "overview": "Pre-colonial Africans were organized and intelligent societies with working economic, political and social systems. The unit explains how trade worked without written contracts, why African states were not 'territorial' like European ones, and how social institutions such as the family and chieftaincy kept order.",
+     "points": [
+      "Trade thrived long before colonization; between the 4th and 14th centuries the old empires were famous for commerce. Goods were often bought on credit and paid for over time, so people needed ways to make sure debts were honoured.",
+      "Enforcement relied on trust, reputation, the extended family and chieftaincy. A debt was not just personal: if one person defaulted, the honour of the whole family or village was at stake, so relatives pressured debtors to pay.",
+      "Panyarring was the sharpest tool. If a debtor defaulted, the creditor's village seized any inhabitant of the debtor's village and put that person to work until the debt was paid. It seems harsh today, but it worked because it used community pride as a guarantee.",
+      "Trade enforcement was simple because trade was simple. Production was agrarian (herding and farming for subsistence), technology limited surpluses, barter was common, and there were no written laws or records.",
+      "Territoriality is the key contrast with Europe. Africa had low population density and plenty of land, and people moved when soil was exhausted or disease struck. So wars were fought to capture cattle, slaves and treasure, not land. In Europe, about 500 political units in 1500 were reduced to only 25 by 1900 through wars of territorial conquest.",
+      "African boundaries were imprecise and fluid, and power faded quickly away from the centre. Geoffrey Herbst said African political organizations 'were created, rose and fell naturally in response to opportunities and challenges'. Until modern medicine eased population limits, the age-grade system and gerontocracy (rule by elders) were the dominant political form.",
+      "Colonial borders imposed after the Berlin Conference (1884-85) were a huge break, reordering Africa on European ideas of space. After independence, armies and police inherited from colonial rule had no clear role and were often turned toward domestic politics.",
+      "Social life: village chiefs held court with councils of elders, could banish offenders, and passed down laws by oral tradition, sometimes performed as ritual. Languages split by zone: Mande in the savannah, Kwa (Ewe, Akan, Ga, Yoruba, Nupe, Ibo) in the forest. Forest peoples grew root crops, fruit and legumes, kept hump-less cattle, goats, pigs and poultry, and maize and cassava arrived only with Europeans. Societies were organized by lineage (patrilineal or matrilineal)."
+     ],
+     "terms": [
+      [
+       "Panyarring",
+       "Seizing a member of a defaulting debtor's village until the debt is paid"
+      ],
+      [
+       "Gerontocracy",
+       "Rule by elders"
+      ],
+      [
+       "Territorial state",
+       "State defined by fixed borders and control of land"
+      ]
+     ],
+     "tip": "A classic essay/MCQ angle: compare state formation in Africa (fluid, low density, wars for cattle and slaves) and Europe (territorial conquest, 500 → 25 units)."
+    },
+    {
+     "title": "Unit 3: Municipal Law in Pre-colonial Africa",
+     "overview": "Municipal (domestic) law means the internal law of a society. The unit shows that pre-colonial African societies had real legal systems with sources, law-makers, enforcers, courts and checks on rulers, and that these domestic systems shaped how they dealt with neighbours.",
+     "points": [
+      "Without law, society slides into what Thomas Hobbes called the State of Nature, where life is 'brutish, nasty and short'. African societies avoided this because they had effective laws backed by strong sanctions.",
+      "Uganda shows how dynamic these societies were. Nilotic herders migrated from Sudan (14th-16th centuries) and founded Bunyoro and Ankole. Buganda grew mostly at Bunyoro's expense. The kabaka (king of Buganda) could come from any clan and had total authority but no standing army, while the omukama of Bunyoro came only from the royal clan. The earliest confirmed date in Ugandan history is 1680, from a solar eclipse.",
+      "There were two sources of law. (1) Customs/religion: ancestral worship and ritual set moral standards, such as the Adae Ceremony of the Ashanti. Religion mainly supplied 'negative values' (taboos), and only customs essential for peace became law. Breaking them insulted the gods and could bring banishment or death. (2) Indigenous legislation/proclamation: rulers and councils made new laws to meet new needs, as in Oyo, Dahomey, Benin and Ashanti, so customary law was not static.",
+      "Legislature: in centralized states the ruler alone made law (rare, found in Islamized areas and Dahomey) or the king made it in council. The Alaafin of Oyo legislated with the Oyo Mesi (kingmakers), and the Ashantehene consulted the Omanhene. In republican (acephalous) societies, councils of chiefs and age grades made law, like Greek city-states.",
+      "Executive: there was no real separation of powers, and the ruler enforced his own laws using palace guards and prisons. Some power was delegated to provincial chiefs and cult groups such as the Ogboni (Yoruba) and Ekpe.",
+      "Judiciary: the ruler was usually the judge. The Hausa-Fulani had the Alkali court, with appeals to the Emir. Ashanti courts ran from the Odikurow (village head) to the Ohene (divisional chief) to the Omanhene (paramount chief), with a federal supreme court above. Judges filling gaps in custom created 'discretionary law', a kind of precedent. The king was 'Alase Ekeji Orisa', second in command to the gods.",
+      "Checks and balances meant rulers were not absolute. In Oyo, the Oyo Mesi and Ogboni advised the Alaafin and, in extreme cases, could ask him to 'open the calabash' (commit suicide). Among the Vai of Liberia and Sierra Leone, a supreme council of nobles limited the king."
+     ],
+     "terms": [
+      [
+       "Municipal law",
+       "The internal/domestic law of a state"
+      ],
+      [
+       "Oyo Mesi",
+       "Kingmakers and council of the Alaafin"
+      ],
+      [
+       "Ogboni",
+       "Yoruba cult group that checked and enforced law"
+      ],
+      [
+       "Alkali court",
+       "Hausa-Fulani court; appeals went to the Emir"
+      ]
+     ],
+     "tip": "Learn the three 'arms' (legislature, executive, judiciary) with one African example each, plus one check on the ruler."
+    },
+    {
+     "title": "Unit 4: Cross-Boundary Interactions",
+     "overview": "Cross-boundary interaction means relations between different cultural or linguistic groups or states, whether peaceful (trade, culture, marriage) or violent (war and conquest). These relations spread religions, titles, emblems and currencies, and are the root of African international relations.",
+     "points": [
+      "Trade drove most interaction: agricultural produce, gold and salt moved along the Trans-Saharan and Atlantic routes. The slave trade also mattered: the Trans-Saharan trade enriched some northern states, and the Atlantic trade became central to Yoruba, Ashanti, Dahomey, Igbo and Benin.",
+      "Local markets rotated between villages on set days and were run mostly by women. Long-distance trade was run by specialist merchant clans such as the Mandinka-speaking Dyula, whose name became a word for 'trader'. They used family networks, slave porters, donkey trains and canoes. Ibn Battuta described village women selling millet and rice for salt and glass.",
+      "The trans-Saharan caravan crossing took two months. It began with horse-drawn chariots, but the camel made it practical, and after Islam spread in the 7th century Arab and Berber merchants organized it. By about 1000 A.D. there were four main routes: two from Sijilmasa (Morocco), and others from Tunis to Hausaland and from Tripoli to Bornu via the Fezzan.",
+      "North Africa sent south cloth, steel, cowries, Venetian beads, copper (for Ife and Benin bronze casting) and Barbary horses. West Africa sent north gold above all, plus pepper, kola, gum, leather, cloth and slaves. Total trade was worth more than 500,000 ounces of gold a year.",
+      "Sudanic political authority worked at two levels: the village (family heads, elders, chief) and the lineage or age group. The state 'had no boundaries, only spheres of influence; no name, only the title of its ruler; no body of law, only obligations from kinship'.",
+      "In the forest belt, villages exchanged what they lacked (fish for pots), which grew into rotating markets, again largely run by women as part-time traders.",
+      "Institutions crossed borders. The acephalous Igbo adopted kingship from Benin (the Obi of Onitsha and his Ndichie). The Efik and Ibibio used Nsibidi writing. Islam entered from the 7th century, and Kanem-Borno was regarded as a Muslim state. The Hausa took the camel from the Berbers, Tuaregs and Moors.",
+      "Peace tools: the Ashanti and Fante used daughters married into the other side as 'ambassadors of peace'. Wrestling matches opened friendly ties, and intermarriage led to shared names and ceremonies."
+     ],
+     "terms": [
+      [
+       "Dyula",
+       "Mandinka-speaking trading clan; the name means 'trader'"
+      ],
+      [
+       "Acephalous",
+       "Without a central ruler or king"
+      ],
+      [
+       "Nsibidi",
+       "Sign/writing system used by Efik and Ibibio cults"
+      ]
+     ],
+     "tip": "Know the trans-Saharan routes, what went north (gold) versus south (salt, horses, cowries), and examples of borrowed institutions."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: International Law in Pre-colonial and Modern Times",
+   "intro": "This module compares where international law came from in pre-colonial Africa (custom, religion, oaths) and in the modern Western system (treaties, custom and general principles under Article 38). It also covers the laws of war in both periods.",
+   "units": [
+    {
+     "title": "Unit 1: Sources of Pre-colonial African International Law",
+     "overview": "Pre-colonial African communities traded, married, allied and fought with one another, and from these interactions grew a body of unwritten rules, conventions and customs governing relations in peace and war. This is what the course calls pre-colonial African international law.",
+     "points": [
+      "Treaties were sealed with ceremony, ritual or sacrifice, and the sanction was religious: whoever broke them would die or suffer violent punishment. This helps explain why many African societies survived centuries of war.",
+      "Trade interdependence created the need for rules. Oyo and Nupe exported kola to the Hausa states; the Nupe traded potash, shea butter and cereals for yams and palm oil; the Jukun exported groundnuts, pepper, ivory and ostrich feathers. Salt (made by evaporating sea water), cotton cloth (the famous Kano cloth), iron (worked in the Nok area for 2,000 years), leather and soap (the Plantain Islands soap that Portugal banned) were all exported.",
+      "Long-distance trade created trade routes and market towns that needed officials and produced revenue for rulers, which in turn required rules between communities. Trade was also a leading cause of wars.",
+      "Source 1, municipal laws: according to Robert Smith, African societies shared similar customary law, so their international law was an extension of their domestic law. Treaties were unwritten and could be secret or open. Examples: Kano and Katsina (about 1650), the boundary deal ending Idris Aloma's Kanem wars, the Oyo and Dahomey peace treaties (1730 and 1748), Jarapanga (Ashanti and the defeated Dagomba), and the anti-Ibadan alliance of the Ekiti states.",
+      "Source 2, religious practices: traditional beliefs condemned evil and rewarded good, and set standards across borders. Islam, often spread by conquest, brought the Qur'an as a guide and created uniformity among Islamized states in disposing of booty and treating captives, while accommodating local custom.",
+      "Source 3, myths and belief systems: before Islam, shared beliefs made treaties sacred and binding through oaths, sacred emblems and potions.",
+      "Source 4, conventions are practices that became rules through repetition: paying tribute to an overlord; exchanging and respecting emissaries (often royals with badges); and formally declaring war, as with the Yoruba 'Aroko' war message. A balancing convention sent a side's 'excess' killed to the side that lost more, to limit destruction.",
+      "Conclusion: the development of modern international law was Euro-centric. African international law was driven by economic need. It lacked areas such as the law of the sea or human rights law, but it still guided relations effectively."
+     ],
+     "terms": [
+      [
+       "Aroko",
+       "Yoruba symbolic war message sent through an ambassador"
+      ],
+      [
+       "Convention",
+       "A practice that became a rule through regular use"
+      ],
+      [
+       "Tribute",
+       "Payment from a weaker state to an overlord"
+      ]
+     ],
+     "tip": "Be able to name all four sources and give one example of each, especially the treaty examples with dates."
+    },
+    {
+     "title": "Unit 2: Laws of War in Pre-colonial Africa",
+     "overview": "Even war has limits. The unit sets modern laws of war (the Geneva Conventions and their principles) beside the limits pre-colonial Africans observed: protected places, protected people and banned methods.",
+     "points": [
+      "Cicero claimed 'laws are silent amidst the clash of arms', but modern war-crime trials disprove it: Slobodan Milosevic (Yugoslavia), Jean Kambanda (Rwanda), Hinga Norman (Sierra Leone) and calls to try Charles Taylor (Liberia).",
+      "The modern law has five parts: the 1st Geneva Convention (wounded and sick on land), the 2nd (wounded, sick and shipwrecked at sea), the 3rd (prisoners of war), the 4th (civilians) and the Additional Protocols of 1977.",
+      "A combatant is any member of the armed forces except medical and religious staff, or an armed group member under responsible command who carries arms openly. Non-combatants are civilians. Protected persons and objects include the Red Cross/Red Crescent, hospitals, safety zones, cultural property and flags of truce.",
+      "Olowo-Ake (2005) gives four principles. Distinction: attack combatants, never civilians, though civilians who take up arms lose protection. Proportionality: incidental harm must not be excessive compared to the military advantage. Military necessity: the 1868 Saint Petersburg Declaration says the only legitimate aim is to weaken enemy forces. Limitation: the choice of weapons and methods is not unlimited.",
+      "Purposes of the laws of war: limit war to its political goals, end it quickly, protect people and property not involved, safeguard prisoners and the sick, and help restore peace. Fighting without uniform or open arms, wearing enemy uniform and hostage-taking are violations.",
+      "Pre-colonial protections: shrines and sacred bushes could not host fighting, and anyone sheltering there was safe; no violation is recorded. Rivers and wells could never be poisoned, because water should not be denied even to an enemy. Horsemen could not strike a fallen enemy or one whose back was turned, which was seen as cowardice.",
+      "Women were protected as the 'weak sex', though women warriors (common in Yoruba history) were respected in battle. Children, seen as gifts from the gods, and the elderly were protected for their harmlessness, and there was severe punishment for disrespecting their bodies.",
+      "Prisoner-of-war rules: POWs are in the power of the hostile government, not their captors; must be humanely treated; keep personal belongings except arms; may be made to work, though not on military operations; must give their true name and rank; are not punished for an earlier successful escape; and lose POW status if caught bearing arms after release on parole."
+     ],
+     "terms": [
+      [
+       "Combatant",
+       "Armed forces member (except medical and religious staff) who may be attacked"
+      ],
+      [
+       "Proportionality",
+       "Civilian harm must not be excessive compared to military gain"
+      ],
+      [
+       "Parole",
+       "Release of a POW on a promise of honour not to fight again"
+      ]
+     ],
+     "tip": "Match each Geneva Convention to its subject, and each principle to its definition. These are easy MCQ marks."
+    },
+    {
+     "title": "Unit 3: The Nature of Modern International Law",
+     "overview": "International law is the body of rules legally binding on states in their relations, also called the law of nations. The unit traces how it grew out of European history, how wars and new technology reshaped it, and the debates about whether it is 'real' law and how it is interpreted and enforced.",
+     "points": [
+      "Public international law governs entities with international personality (states, and increasingly organizations and individuals). Private international law deals with private matters crossing more than one jurisdiction.",
+      "Africa had diplomatic practice before colonialism: African jurists at the court in Delhi in the 14th century, envoys between Portugal and the Oba of Benin and the Congo ruler in the 15th century, and alliances between Ghana or Mali and Morocco. Akinjide laments that historians recorded little of it.",
+      "Modern international law, built over 400-500 years, was a Western creation serving Western interests. That is why post-colonial African states accept it only selectively and point to pre-colonial sources.",
+      "Before nation-states, Europe was ruled by the Pope and the Holy Roman Emperor through overlapping feudal ties, so a comprehensive international law was neither needed nor possible. The Treaty of Westphalia (1648) created sovereign territorial states and the need for rules among equals, drawing on Roman law, Christianity and the Renaissance. Europe excluded 'non-Christian' peoples until the mid-19th century.",
+      "Hugo Grotius's De jure belli ac pacis (1625) was the first comprehensive formulation, and its key principle was the sovereignty and legal equality of states. Later milestones: the Congress of Vienna (international rivers, ranks of diplomats), the Declaration of Paris (abolished privateering, contraband and blockade rules), the Geneva Convention of 1864 (the wounded) and the Declaration of London (prize law).",
+      "The world wars exposed weaknesses. The League of Nations failed, the UN was created, war crimes became punishable, and the International Law Commission was set up in 1947. Later developments include space law (1967 and 1979), the Antarctic Treaty (1959), the Limited Test Ban (1963), the NPT (1968), SALT (1972), the Law of the Sea (1983), GATT (1947) and the International Criminal Court (2002, repudiated by the US under George W. Bush).",
+      "Is it really law? Hobbes, Pufendorf and Austin said no, because no sovereign enforces it. Yet states treat it as law, with sanctions including public opinion, self-help, third-party intervention, UN measures and, as a last resort, war. Enforcement by states is through diplomatic pressure, reputation, sanctions, severing ties, and self-defence (alone or collectively).",
+      "There are no international courts with general authority to interpret the law, so states interpret it themselves. The Vienna Convention on the Law of Treaties, Art. 31(1), combines three approaches: textual (ordinary meaning), subjective (the drafters' intention, in context) and effective (in light of object and purpose)."
+     ],
+     "terms": [
+      [
+       "Law of nations",
+       "Another name for international law"
+      ],
+      [
+       "Treaty of Westphalia",
+       "1648 treaty that created the modern sovereign state system"
+      ],
+      [
+       "Effective interpretation",
+       "Reading a treaty in light of its object and purpose"
+      ]
+     ],
+     "tip": "Memorize the timeline: 1625 Grotius, 1648 Westphalia, 1864 Geneva, 1947 ILC, 1963 Test Ban, 1968 NPT, 2002 ICC."
+    },
+    {
+     "title": "Unit 4: Sources of Modern International Law",
+     "overview": "Pre-colonial sources were flexible and uncodified, partly because there were no institutions such as an international court. Modern sources are set out in Article 38 of the Statute of the International Court of Justice. The unit explains each source and asks how well international law has served Africa.",
+     "points": [
+      "Article 38 (nicknamed 'the Bible of the Poor' because people use it for quick answers) lists three primary sources: international conventions/treaties, international custom (general practice accepted as law) and general principles of law recognized by civilized nations. The subsidiary means are judicial decisions and the teachings of highly qualified publicists (Art. 38(1)(d)).",
+      "Treaties are formal agreements that states voluntarily accept. To count, the parties must have capacity, intend to act under international law, agree (a meeting of wills) and intend legal obligations. Only multilateral treaties adopted by many states are 'law-making', and even these bind only the parties, like legislation that applies only to those who sign.",
+      "Custom is consistent state practice plus opinio juris (the belief that the practice is legally required). Practices become law through repetition by many states over time, general acquiescence, and states acting as if bound. Codification picked up after 1945 through the ILC, but many new states distrust custom.",
+      "General principles must be general rather than narrow, recognized by civilized nations, and common to most legal systems. Some norms reach jus cogens (peremptory) status, binding all states.",
+      "Judicial decisions and writings are subsidiary, not independent sources. Article 59 says an ICJ decision binds only the parties to that case, so there is no binding precedent, though judges still give weight to earlier rulings. Scholars' writings show what the law is and argue for what it ought to be.",
+      "Some experts add unilateral acts as a source. Equity also plays a part: under Art. 38(2) the ICJ may decide ex aequo et bono (on fairness) if the parties agree. Security Council Chapter VII measures, such as sanctions and tribunals for Yugoslavia (1993) and Rwanda (1994), have also expanded the law.",
+      "The earliest treaty cited is the Treaty of Peace, Alliance and Extradition between Pharaoh Rameses II of Egypt and the King of Cheta.",
+      "Africa and international law: the course argues it has failed Africa. Africa's state system came from destroying native systems and imposing artificial borders. The OAU accepted uti possidetis juris (keeping colonial borders) to avoid chaos, but this effectively sanctioned Africa's loss of identity. Colonial treaty law, slavery and the Berlin partition are the external causes, and flawed, unjust rules are the internal ones."
+     ],
+     "terms": [
+      [
+       "Opinio juris",
+       "Belief that a practice is legally required"
+      ],
+      [
+       "Jus cogens",
+       "Peremptory norm binding all states"
+      ],
+      [
+       "Ex aequo et bono",
+       "Deciding on fairness/equity, if parties agree"
+      ],
+      [
+       "Uti possidetis juris",
+       "Principle of keeping inherited colonial borders"
+      ]
+     ],
+     "tip": "Know which sources are primary and which are subsidiary, Article 38 versus Article 59, and the four conditions for a treaty."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Writers, Disputes, Recognition and Jurisdiction",
+   "intro": "Because pre-colonial African jurists left few written records, this module turns to the European writers who shaped international law. It then covers three practical topics: how disputes are settled peacefully, how states and governments are recognized, and what jurisdiction states have over land, sea and air.",
+   "units": [
+    {
+     "title": "Unit 1: Classical Writers on International Law",
+     "overview": "Africa surely had great legal thinkers, but their work is lost. As Akinjide notes, there must have been treaties in Arabic script now lost to us. International law became a separate field in the late 16th century. Before then, writers mixed it with theology and ethics. The unit studies the forerunners and four key writers.",
+     "points": [
+      "Forerunners: Francisco de Vitoria, a theology professor at Salamanca (1526-1546), whose Reflectiones theologicae mixed theology with international law. Alberico Gentili, a civil-law professor at Oxford, wrote De jure belli (1598) and was the first to separate international law from ethics and theology and treat it as a branch of jurisprudence.",
+      "Hugo Grotius (born 1583, South Holland) earned a doctorate in law at 16, became advocate-general at 24, and later served as Sweden's ambassador at the French court. His De jure praedae (1604) responded to the seizure of a Portuguese ship by the Dutch East India Company. His De jure belli ac pacis (1625) is his masterpiece. Holland's leading position in Europe helped his ideas spread.",
+      "Grotius's ideas: he condemned wars started 'for trivial or no reasons'. He said war should only be fought to obtain a right and kept within good faith, and that justice is 'the highest utility'. He based international law on natural law, 'the dictate of right reason'. His lasting legacy is freedom of the open seas and humane limits on war.",
+      "Richard Zouche (1590-1661) was Regius Professor of law at Oxford and a judge of the High Court of Admiralty. His 1650 work became 'the first manual of international law'. He accepted natural law but preferred deriving law from state practice, which makes him the precursor of the positive school. He also distinguished the law of peace from the law of war.",
+      "Emerich de Vattel (1714-1769) was Swiss and served Saxony's diplomatic service. His Le Droit des gens (1758) was a practical manual for statesmen. He introduced the legal equality of states: 'since men are naturally equal, so are states'. He separated necessary law (natural, unchangeable, with only three just causes of war: self-defence, redress of injury and punishment of offences) from voluntary law (states judge themselves, so each side is presumed to have a just cause). He rejected Grotius's view of the state as the prince's patrimony.",
+      "Samuel Pufendorf (born 1632, Saxony) is the founder of the naturalist school. While imprisoned for eight months by the Danes he meditated on Grotius and Hobbes, then wrote Elementa jurisprudentiae (1661), which won him the world's first chair of the law of nature and nations at Heidelberg. Under the pseudonym Severinus de Monzambano (1667) he attacked the Holy Roman Empire. At Lund he wrote De jure naturae et gentium (1672).",
+      "Pufendorf's ideas: against Hobbes, the state of nature is peace, though weak. The state is a moral person whose will is the sum of individual wills, which anticipates Rousseau. International law belongs to all humanity, not only Christendom. His 'collegial' theory of church and state paved the way for religious toleration. His great rival Leibniz dismissed him."
+     ],
+     "terms": [
+      [
+       "Natural law",
+       "Law based on reason/divine order, binding all"
+      ],
+      [
+       "Positive school",
+       "View that state practice is the source of law"
+      ],
+      [
+       "Necessary vs voluntary law",
+       "Vattel: ideal natural law versus law as states actually apply it"
+      ]
+     ],
+     "tip": "Match each writer to nationality, book, year and idea. Mixing up Zouche (positivist precursor) and Pufendorf (naturalist founder) is a common trap."
+    },
+    {
+     "title": "Unit 2: Settlement of International Disputes",
+     "overview": "Diplomacy is the peaceful conduct of relations between states. Wars always end, often through negotiation and treaties. The unit traces dispute settlement from pre-colonial treaties to modern arbitration and courts, then explains each method.",
+     "points": [
+      "Pre-colonial treaties were solemn and sealed with oaths. Robert Smith notes that most were meant to end hostilities: Kano and Katsina (about 1650); the late 16th-century boundary agreement after Idris Aloma's Kanem wars, perhaps the first written border agreement in the Central Sudan; and Oyo and Dahomey (1730 and 1748), the second through the good offices of the Portuguese fort director at Whydah, setting Dahomey's annual tribute to Oyo.",
+      "What has changed is not the methods but the actors: today, non-state actors take part as well as states.",
+      "UN Charter Article 33 lists negotiation, enquiry, mediation, conciliation, arbitration, judicial settlement and regional arrangements, to which good offices should be added. Mediation and arbitration came before judicial settlement historically.",
+      "Modern arbitration has three phases. (1) The Jay Treaty (1794, US and UK) set up three mixed commissions. (2) The Alabama Claims (1872): under the Treaty of Washington (1871), a five-member tribunal found the UK had breached neutrality in the American Civil War and ordered compensation, which was paid. (3) The Hague Peace Conference (1899) produced the Convention on Pacific Settlement, and the Permanent Court of Arbitration followed (1900, working from 1902). The 1907 conference failed to create a permanent court because states could not agree how to choose judges, but its draft inspired the PCIJ.",
+      "Commercial disputes, such as sale of goods, carriage, banking and insurance, are settled by negotiation, litigation or arbitration, sometimes conciliation. Alternative Dispute Resolution (ADR) covers the non-court methods: arbitration, consultation and conciliation.",
+      "Negotiation styles. Competitive: zero-sum, high demands, few concessions; it can harden positions and lead to court. Co-operative: compromise and trust-building; fewer breakdowns and better relationships, but weak when power is unequal. Problem-solving or 'principled': expands joint gains, for example staggered payments that suit both parties; best for international trade, where reputation matters.",
+      "Mediation: a skilled third party helps the parties find their own solution. It is accessible, voluntary, confidential and facilitative, and dominant in Japan, Taiwan and China. Conciliation: the conciliator is more 'pushy', hears both sides, then proposes or even drafts terms. Good offices: a third party just brings the parties to talk. No one must offer it, it is advisory and never binding, and it is not an unfriendly act."
+     ],
+     "terms": [
+      [
+       "ADR",
+       "Alternative Dispute Resolution: non-court methods"
+      ],
+      [
+       "Zero-sum",
+       "One side's gain equals the other's loss"
+      ],
+      [
+       "Good offices",
+       "Third party bringing disputants to negotiate, without proposing terms"
+      ]
+     ],
+     "tip": "Know the differences between mediation, conciliation and good offices, and the three arbitration phases (1794, 1872, 1899)."
+    },
+    {
+     "title": "Unit 3: Recognition in International Law",
+     "overview": "Recognition is accepting a fact, such as a new state, government or annexation, and giving it legal status. It is largely a political decision by each state, but it has legal consequences. The 1997 change from Mobutu's Zaire to Kabila's Democratic Republic of Congo showed that recognition still matters.",
+     "points": [
+      "Recognition can be explicit (a formal declaration) or implicit (tacit), and de facto or de jure. Things that can be recognized include belligerent rights, occupation or annexation, maritime flags, states and governments.",
+      "De facto recognition comes from actions: diplomatic activity, statements on the other state's issues (such as boundaries), and accepting its passports. De jure recognition is formal, through treaty-like agreement, and is stronger. Example: the UK recognized the USSR de facto in 1921 and de jure in 1924. The US recognized Israel de facto in 1948, and the USSR recognized it de jure three days later.",
+      "Recognizing a government implies recognizing its state, but not the reverse. It is needed after a coup or revolution, not after normal constitutional change. The Taliban (1996-2001) were recognized by only three states.",
+      "Recognition can be implied by acts such as a head-of-state visit or a bilateral treaty, so states sometimes declare that no recognition is meant, as the US did with the PLO in 1988.",
+      "The Stimson Doctrine is non-recognition of illegal situations, such as Rhodesia (1965) and the Soviet annexation of the Baltic States. Withdrawing recognition is harsher than breaking diplomatic relations.",
+      "Statehood needs territory, a citizenry and an effective, independent government; the test is the reality on the ground (the 'principle of effectiveness'). Recognizing a state too early ('premature recognition') breaches non-interference and has no legal effect. Political conditions such as democracy and human rights are often added in practice but are not legal criteria. There are about 190 recognized states.",
+      "Government-in-exile cases: the ousted government may still be treated as the de jure government while a new de facto government holds control. Switzerland recognizes only states, not governments.",
+      "The two theories. Constitutive: a state legally exists only once others recognize it. This is linked to positivism, where law comes from consent. Declaratory: recognition merely declares a fact that already exists. This is linked to natural law. Critics say the declaratory view confuses fact with law, while the constitutive view wrongly equates identifying a state with diplomatic recognition. Neither solves the problem. In practice, acceptance by bodies such as the UN or AU matters."
+     ],
+     "terms": [
+      [
+       "De facto",
+       "In fact; tentative recognition from contacts"
+      ],
+      [
+       "De jure",
+       "In law; full, formal recognition"
+      ],
+      [
+       "Stimson Doctrine",
+       "Non-recognition of situations created illegally"
+      ],
+      [
+       "Constitutive theory",
+       "Recognition creates statehood"
+      ]
+     ],
+     "tip": "Remember: constitutive = positivist, declaratory = natural law. The 1921/1924 USSR example is a favourite question."
+    },
+    {
+     "title": "Unit 4: Jurisdiction of States",
+     "overview": "States are the main actors in international relations. This unit defines the state, explains how states acquire and control territory on land, at sea and in the air, and discusses legal equality and sovereignty.",
+     "points": [
+      "A state is a territorially based political unit with a central government, a legal entity with no external superior and no internal equal. Its four elements are territory, population, government and sovereignty. A nation has a homogeneous population but lacks sovereignty and a specific territory.",
+      "The modern state dates from the Treaty of Westphalia (1648), which ended the Thirty Years War, limited international relations to sovereign states, and stressed their equality.",
+      "There are four ways to acquire land. Prescription: long, unchallenged control. Cession: transfer, either after war or by purchase, for example France ceding Louisiana to the USA, the Oba of Lagos ceding Lagos in 1861, and Alaska bought from Russia. Conquest: abolished by the Stimson Doctrine of 1932. Occupation: claiming unclaimed land, where 'inchoate title' from discovery competes with the need for 'effective occupation', as in the scramble for Africa.",
+      "Roman property principles, especially uti possidetis juris, still shape territorial law, which is why there are calls for reform.",
+      "Seas: under customary law territorial waters ran 3 nautical miles. Beyond that are the high seas, free to all (a principle from Rome). Spain, Portugal and Britain once tried to close the seas, but protests, including the US before the War of 1812, restored freedom. The Law of the Sea Treaty sets 12 miles and created a seabed authority. Since 1945 some states claim up to 200 miles. One view sees the oceans as 'the common heritage of mankind', while coastal states make sweeping claims.",
+      "The 1958 conventions covered the continental shelf, the territorial sea, the high seas and fishing. In 1967 Ambassador Arvid Pardo of Malta pushed for reform in the interest of developing states, which led to the International Tribunal for the Law of the Sea.",
+      "Air: a state controls the airspace over its land and waters. Aircraft over the high seas belong to their flag state, but must be licensed to enter national airspace.",
+      "Legal equality: states are unequal in fact but equal in law. The PCIJ distinguished the two in 1935, and the UN Charter (Art. 2) speaks of 'sovereign equality'. Each state has one vote and cannot be sued in another's courts. Chief Justice Marshall (The Antelope): 'Russia and Geneva have equal rights'.",
+      "Sovereignty is supreme authority within the territory without outside interference. Critics say treaties and the UN Charter limit it. Morgenthau called it 'a formal standard' of how nations should treat one another, not a description of reality."
+     ],
+     "terms": [
+      [
+       "Prescription",
+       "Title from long, unchallenged control"
+      ],
+      [
+       "Cession",
+       "Transfer of territory by agreement or purchase"
+      ],
+      [
+       "High seas",
+       "Ocean beyond national waters, free to all"
+      ],
+      [
+       "Sovereignty",
+       "Supreme authority without external interference"
+      ]
+     ],
+     "tip": "Learn the four ways of acquiring territory with an example each, and the sea limits: 3 miles customary, 12 miles under the Law of the Sea, claims up to 200 miles."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: Schools of Thought and Diplomacy",
+   "intro": "This module looks first at the theories that explain what international law is and why it binds states, and then at diplomacy: its origins, techniques and institutions, the people who practise it, and how it worked in pre-colonial Africa.",
+   "units": [
+    {
+     "title": "Unit 1: Contending Schools of Thought on International Law",
+     "overview": "Traditionally, international law is the body of rules accepted by civilized states as binding. But its boundaries with municipal law are blurred, it has no central enforcer, and states contest it. Different schools explain its nature differently.",
+     "points": [
+      "Is it law? The main difference from municipal law is that international law lacks enforcement, so it is followed mostly when powerful states back it, through custom, reciprocity or the courts. Developing countries complain of a 'democratic deficit' in the organizations where it is made.",
+      "Examples: the Kellogg-Briand Pact (1928, 63 states) renounced war but failed in the 1930s. The Genocide Convention dates from 1948. The Gulf War (1990) enforced Kuwait's sovereignty, and UNSC Resolution 688 (1991) created no-fly zones in Iraq. Terrorism is hard to handle because the law is state-centric. Since Nuremberg and the Universal Declaration of Human Rights, individuals have rights and responsibilities.",
+      "Monism versus dualism. Monists see one legal system with international and municipal law as parts of it; the only question is which is superior, and all law ultimately addresses individuals. Dualists (pluralists) see two separate systems: municipal law comes from within the state, is hierarchical and is a command from a sovereign to citizens, while international law comes from relations between equal states.",
+      "Positivism: law comes from concrete state practice, treaties and customs, not God. Law is 'the command of a sovereign backed by force', so municipal law is 'more law' than international law. Its scholars are Gentili, Zouche, Bynkershoek and Moser. John Austin went furthest, saying international law is not true law because there is no world government.",
+      "Naturalism/moralism comes from medieval thought. Pufendorf, Vattel and Lorimer held that obligations come from a higher, divine or rational law. Unlike positivists, naturalists do not deny international law just because there is no enforcer above the state.",
+      "Utopianism held that harmonious, law-abiding relations were possible through international morality and legalism. World War I discredited it and gave rise to power-politics (realist) theories, though utopians still hope to reform institutions.",
+      "Idealism looks at politics through moral values and legal norms and is concerned with how states should behave, not how they do. It rests on internationalism (universal principles), harmony and cooperation, and on collective security to save generations from war. It is close to utopianism.",
+      "Pre-colonial Africa: rulers stressed obedience to municipal law, so the outlook was monist. It was also naturalist/moralist rather than positivist, as shown by the constant appeal to gods and deities."
+     ],
+     "terms": [
+      [
+       "Monism",
+       "One unified legal system"
+      ],
+      [
+       "Dualism",
+       "International and municipal law are separate systems"
+      ],
+      [
+       "Positivism",
+       "Law = sovereign command / state practice"
+      ],
+      [
+       "Naturalism",
+       "Law derives from a higher (natural/divine) law"
+      ]
+     ],
+     "tip": "Know which school pre-colonial Africa fits (monist + naturalist) and Austin's argument against international law."
+    },
+    {
+     "title": "Unit 2: Understanding Diplomacy",
+     "overview": "Diplomacy is the peaceful management of international relations. It means foreign policy, negotiation, a tool of policy and the work of diplomats. It covers how states communicate, bargain, protect citizens and gather information, through bilateral and multilateral channels.",
+     "points": [
+      "There are three types of diplomacy. Summit: heads of government deal directly. Conference: foreign ministers, ambassadors and delegates with plenipotentiary powers, which is the most common form. Parliamentary: the most multilateral, with debates, draft resolutions, elections, budgets and voting blocs, as in a parliament.",
+      "Origins: envoys must have been protected even in early times, or negotiation would be impossible. Euro-American accounts begin with Greece, but Ekpebu argues African states such as Kush, Ghana, Mali and Songhai practised diplomacy earlier. Smith notes that al-Saghir (10th century) records an ambassador, Muhammed ibn Arafa, sent by the Imam of Tahert to a Sudanic state, possibly Gao. Ghana's capital had a mosque for visiting Muslim envoys, and Ghana had relations with the Almoravids.",
+      "In the Greek city-states envoys were orators who argued in public assemblies and enjoyed inviolability. Hostage-taking and ultimatums came later. Critics called this diplomacy 'ambiguous vacuity', 'the art of talking without saying anything'.",
+      "Rome made treaties for everything and spread the idea that treaties are sacred like contracts. Envoys who argued too long were given deadlines, then stripped of privilege, branded spies and sent home.",
+      "The Byzantine Empire was weak and surrounded by enemies, so it relied on diplomacy: near-permanent ambassadors who sent regular reports, used to play enemies against each other. This was the first systematic, professional diplomacy. It was copied by Venice and then the Italian states, Spain and France. The Italians added cunning and duplicity, but modern career diplomacy owes more to France (permanent embassies).",
+      "Techniques: negotiation at summit, conference or plenary level; persuasion through appeals to reason, pride or fear; propaganda, the manipulation of symbols, prominent in the Cold War; mediation and conciliation; coercion such as ultimatums, sanctions and withdrawing relations; and judicial proceedings, for example Cameroon taking Nigeria to court over Bakassi.",
+      "Mechanisms: past treaties guide new negotiations, and the international community provides forums for multilateral diplomacy.",
+      "Institutions: the foreign ministry at home (headed by a minister or secretary of state) and missions abroad (embassies, legations, consulates). Ranks run from ambassador to minister, envoy, internuncio and chargé d'affaires. Missions represent their country, protect its interests, gather and report information, negotiate and promote friendship. They are 'the ears, hands and mouth' of the home government and shape policy through their reports."
+     ],
+     "terms": [
+      [
+       "Plenipotentiary",
+       "Envoy with full powers to negotiate and sign"
+      ],
+      [
+       "Propaganda",
+       "Deliberate manipulation of symbols to shape attitudes"
+      ],
+      [
+       "Legation",
+       "Diplomatic mission below embassy rank"
+      ]
+     ],
+     "tip": "Know each era's contribution: Greece (orators), Rome (sacred treaties), Byzantium (first professional diplomacy), Italy (cunning), France (permanent embassies)."
+    },
+    {
+     "title": "Unit 3: Who Is a Diplomat?",
+     "overview": "Leaders cannot deal with every nation personally, so they appoint skilled representatives. Pre-colonial African monarchs did the same, choosing envoys of character and intelligence. The unit separates professional from non-professional diplomats and explains their qualities, functions, immunities and continuing relevance.",
+     "points": [
+      "Professional diplomats are career officers whose skills serve foreign affairs: civil servants and specialists in foreign offices and missions who draft reports and cables, starting junior and rising. The course says ambassadors are not included here, as they are often political appointees.",
+      "Non-professional diplomats have a different main career. Heads of state or government are limited by their term and lean on career staff. Foreign ministers are political appointees who advise the head of government and run the foreign service; examples are Olu Adeniji (Nigeria) and Condoleezza Rice (US). Ministers of finance or agriculture become diplomats when they negotiate with the IMF or World Bank. Special emissaries are sent for ceremonies or special negotiations at the head of state's choice.",
+      "Qualifications: astute, shrewd, a good negotiator, flexible, persuasive and broadly knowledgeable, so as to avoid pitfalls. Fluency in French and English is essential. The diplomat must be a citizen and a graduate, frank and honest, and trustworthy above all.",
+      "Representation: the ambassador represents both the power and the person of the head of state, receives similar courtesies, follows instructions rather than speaking for himself, and attends ceremonies and cultural events.",
+      "Negotiation is the classic, central function: bargaining for the best deal, like an attorney. Technical details now go to specialists.",
+      "Information/observation: diplomats are the 'antenna' of the state, reporting on economic, political, military and social conditions and analysing trends so policy matches reality. Communist states misused this for espionage, leading to persona non grata expulsions.",
+      "Protection: advancing the rights of the country and its nationals abroad, defending its image, and evacuating citizens in crises.",
+      "Privileges and immunities: inviolability of the person, family, residence and documents (even in war, the host must let them leave safely); immunity from criminal, civil and administrative jurisdiction, which only the sending state can waive, expressly; free and secure communication, including code and diplomatic bags; and exemption from taxes and customs duties.",
+      "Relevance: some say ICT makes diplomats unnecessary, but the course argues technology has strengthened their role. People-to-people contact cannot be replaced."
+     ],
+     "terms": [
+      [
+       "Persona non grata",
+       "Diplomat declared unwelcome and expelled"
+      ],
+      [
+       "Inviolability",
+       "Diplomat's person and property cannot be touched"
+      ],
+      [
+       "Special emissary",
+       "Envoy sent for a particular event or negotiation"
+      ]
+     ],
+     "tip": "The four functions (representation, negotiation, information, protection) and the four immunities are common exam material."
+    },
+    {
+     "title": "Unit 4: Historical Evolution of Pre-colonial African Diplomacy",
+     "overview": "Diplomacy is not an invention of capitalism or of Europe. Harold Nicolson imagined early groups pausing a battle to bury their dead. In West Africa, travellers' reports show states regularly sending ambassadors (also called messengers, linguists or heralds) long before the 19th century. The unit shows that people-to-people trade contact came first, then official diplomacy with its own elements, mechanisms, institutions and staff.",
+     "points": [
+      "Trade cities such as Timbuktu (founded about 1100 A.D. by Tuareg nomads, later described by Leo Africanus), Gao, Tagadda (copper) and the Hausa cities (Kano became the leading central Sudan market after Songhai declined in the 16th century) built the contacts that later became official relations.",
+      "Elements. Treaties were sealed symbolically: in 1730 King Agaja of Dahomey sent coral and a daughter to the Alaafin, who sent a daughter back. Alliances: the ruler of Wassa formed a coastal league against Asante; the Fante allied against Asante after Opoku Ware's death (1750); the Ekiti and Ijesa formed the Ekiti Parapo against Ibadan (1878). Boundaries: Oyo extended its reach to Dahomey. Trade: the kola trade linked commerce and diplomacy. Tribute: Oyo ambassadors resided in Dahomey to collect tribute, and the Oba of Benin placed agents in Akure.",
+      "Mechanisms. Negotiation, including through third parties: in 1777 the new Ashantehene Osei Kwame asked the king of Wassa to sound out the Fante. Immunity: Yoruba law protected envoys unless they spied or acted with hostility. Protocol: kings spoke indirectly; in Dahomey the Migan and Mau were intermediaries.",
+      "Communication relied on interpreters, who often became the negotiators. The 19th-century Ashanti court wrote letters in Dutch (to Elmina), English (to Cape Coast) and Arabic (to the north), and even had a Danish bureau. Symbolic messages included the horse's tail the Egba sent the French in 1884 (alliance) and the patterned cowries the Awujale of Ijebu sent Oba Akitoye of Lagos in 1851 (congratulations).",
+      "Intelligence: foreigners were welcomed but watched, and the Ashanti kept an eye on their own agents abroad. Flattery: 'strong names' and obligatory gifts. Dahomey sent 'great presents' to soften Oyo, and Allada kept Oyo's support with a stream of gifts.",
+      "Institutions. In a monarchy the king controlled foreign affairs. In Oyo, if the Alaafin consulted the Oyo Mesi it meant he was uninterested in the matter; the Bashorun led the capital's army. In Ashanti, the aristocracy could veto the king's foreign decisions but only watched domestic matters.",
+      "Staff were close to the ruler, often royals or princes, such as the Congolese envoy to Rome in 1514. The Igbo used priests as envoys. The Alaafin's Ilori ('half-heads', with one side of the head shaved and magical substances inserted) numbered hundreds, paired male and female, and the senior males were bodyguards and messengers. Ife's equivalent were the Ooni's Emese.",
+      "Credentials: envoys carried a whistle, fan, sword or staff. Ashanti and Dahomean staffs were covered in gold or silver leaf. The Ashanti hand-holding-an-egg emblem warned against pressing a matter too hard or treating it too lightly."
+     ],
+     "terms": [
+      [
+       "Ilori",
+       "Alaafin's 'half-head' messengers/bodyguards"
+      ],
+      [
+       "Emese",
+       "Messengers of the Ooni of Ife"
+      ],
+      [
+       "Migan and Mau",
+       "Dahomey officials who spoke between king and people"
+      ]
+     ],
+     "tip": "Expect 'which kingdom' questions: Agaja and the Alaafin (1730), the Egba horse's tail (1884), Ashanti letters in three languages, the egg staff."
+    }
+   ]
+  },
+  {
+   "title": "Module 5: War, Power and African Contributions",
+   "intro": "The final module compares warfare and power in pre-colonial and modern times, profiles African leaders who shaped international practice, and sums up the trends that separate the pre-colonial system from today's state system.",
+   "units": [
+    {
+     "title": "Unit 1: Conduct of War in Pre-colonial African Society",
+     "overview": "War is open hostility between nations, beyond feuding. Battles and raids are incidents within a war, and wars usually end by agreement or armistice. Pre-colonial societies, like all societies, went to war to protect their interests. The unit covers early warfare, how war was declared, its types, its limits and its causes.",
+     "points": [
+      "Prehistoric warfare is debated. Early killings may have been murder or accidents. Some hunter-gatherers are violent, while the Bushmen of the Kalahari have almost no warfare. Clubs and spears were used for hunting from 35,000 BC, and no cave painting shows humans fighting.",
+      "From about 12,000 BC bows, maces and slings changed combat. The bow was the most important weapon because it allowed attacks at lower risk, and cave art then shows organized lines, leaders and flanking. Leather armour made the mace less effective.",
+      "Cemetery 117, on the Nile near the Egypt-Sudan border and at least 7,000 years old, may be the first battle site, with arrowheads in skeletons, though half the bodies are female. Farming surpluses and nomadic herders made societies more warlike. Jericho's walls (about 8000 BC) were probably for floods or animals. Copper weapons were mostly ceremonial until bronze arrived.",
+      "Ancient warfare differs from prehistoric warfare mainly in organization, not technology. Agricultural surpluses in Mesopotamia supported elites and organized armies, and the Sumerians formed the first empire. Egypt and other African states used massed infantry with bows and spears.",
+      "Formal declaration of war gave the enemy time to prepare, to negotiate and to move women, children and the elderly to safety, deliberately giving up surprise. The Ashantehene consulted elders before declaring war. The Fante sent a herald proposing a time and place. In 1743 the Dahomean and Whydah captains held a convention and drank a toast before fighting. In the 16th century the Igbo and Ijaw laid plantain leaves and piles of powder and shot on paths.",
+      "Informal declaration means attack without warning, mainly in Muslim jihads from the 17th century, for example Usman Dan Fodio and his sons (1804 to about 1831), who built an empire on the ruins of the Hausa states and challenged Borno.",
+      "Types. Seasonal: dry season only (October to May in the savannah, November to March on the coast); rain halted the 1765 Ashanti-Fante campaign against Akyem. Ceremonial: a new ruler of Maradi had to campaign within two weeks of accession to retake Katsina. Religious: jihads, beginning in Mauritania and Senegal, and the Moroccan invasion of Songhai. Professional: standing armies with costly weapons that fought year-round, such as the Ijaye war (1860-65, when the Egba marched in the June rains) and the 16-year Ekiti Parapo war (1877-93).",
+      "Limits on war: climate, and especially the need for soldiers to return to plant their farms (for example Idris Aloma's dry-season wars and Oyo's annual marches on Dahomey); Islamic sacred months (largely ignored); and Ashanti holy days.",
+      "Causes: territorial expansion and control of neighbours (Oyo against Dahomey, usually ending in tribute rather than annexation), wealth and scarce resources, tribute, trade routes (Idris Aloma's Kauar expedition, Fante-Ashanti rivalry), plunder and captives (including wives in polygamous societies, and slaves under Islamic rules), ideology (Islamic revolutions in the Sudan) and religion (Dahomey took captives to sacrifice to royal ancestors)."
+     ],
+     "terms": [
+      [
+       "Armistice",
+       "Agreement to stop fighting"
+      ],
+      [
+       "Jihad",
+       "Islamic 'holy war'"
+      ],
+      [
+       "Militia",
+       "Part-time citizen soldiers, replaced by professional armies"
+      ]
+     ],
+     "tip": "Know the four types of war with one example each, and the difference between formal and informal declaration."
+    },
+    {
+     "title": "Unit 2: Wars in Modern Times",
+     "overview": "Nation-states pursue national interests that sometimes clash, and war remains the ultimate resort. Weapons of mass destruction make this deeply worrying. War is described as a continuation of politics by other means. The unit covers theories of war's causes, its categories, its modern types and weapons, and ways of preventing it.",
+     "points": [
+      "People see war as a plague, a crime, an adventure, a useful tool or a condition of life. Narrowly, it is the legal condition that allows hostile groups to fight with armed force: open, declared armed hostility between sovereign states.",
+      "Three explanations. Human nature: man is inherently violent ('the fallen Adam'), including psychological and socio-biological views; this is reductionist or microcosmic. Socio-cultural: regime type matters, for example the liberal 'democracies don't fight each other' claim, criticized as biased. Macrocosmic: state interests clash and no supranational body mediates, so war becomes the way to resolve conflict. Success needs three things: popular animosity, military management and political aims.",
+      "Limited war is small-scale, often between two states over territory, uses conventional weapons and has fewer casualties: Korea (1950s), the Arab-Israeli wars, India-Pakistan over Kashmir, Mau Mau, Algeria.",
+      "Total war involves chains of alliances and 'all against all', with massive casualties: the Thirty Years War (17th century) and World Wars I (1914-18) and II (1939-45).",
+      "Other kinds: imperialist (conquest of the 'savages'); colonial or liberation wars, often guerrilla (Vietnam, Algeria, Angola); revolutionary wars that are internal and transformative, using guerrilla methods (Mao's China); and civil wars, often secessionist (Bosnia, Kosovo, Rwanda and Burundi, Sudan, Biafra 1967-70).",
+      "Guerrilla warfare is waged by irregulars in enemy-held areas using deception and ambush, and needs rugged terrain and local support. Guerrillas who obey the laws of war deserve POW treatment but are often executed. Nuclear warfare was first used at Hiroshima and Nagasaki in 1945. Naval warfare uses carriers, submarines, frigates and destroyers. Air warfare includes the F/A-18 Hornet fighter-bomber, helicopters and the Harrier (VTOL). Electronic warfare covers interception, jamming, radar, hacking and space. The Cold War was psychological and ideological, with no direct fighting, and ended in 1989.",
+      "Weapons: guerrillas rely on rifles (AK-47), RPGs and tactics. National armies use, for example, the US M-16, Beretta M9 and M249; France's FAMAS; Germany's G36; Britain's SA80; Russia's AK-74; and China's Type 95. Anti-tank weapons include the M72 LAW (US) and RPG-27 (Russia).",
+      "Prevention: international organizations (UN peacekeeping and Security Council action) and third-party, often neutral, intervention. Fear of 'overkill' with weapons of mass destruction has itself reduced international wars."
+     ],
+     "terms": [
+      [
+       "Limited war",
+       "Small, conventional, usually two-party war"
+      ],
+      [
+       "Total war",
+       "Large alliance war using all means"
+      ],
+      [
+       "Guerrilla",
+       "Irregular fighter using ambush and deception"
+      ]
+     ],
+     "tip": "Classify examples correctly: Korea = limited, the World Wars = total, Biafra = civil, Mao = revolutionary."
+    },
+    {
+     "title": "Unit 3: Power and Capabilities in Pre-colonial African Societies",
+     "overview": "Power is the means to national ends. The unit first recalls basic facts about Africa, then explains the nature of political power and conflict, the elements of power in pre-colonial states, and how power was used and limited.",
+     "points": [
+      "Africa covers about 30.2 million km². The name comes from the Romans' 'Africa terra' for the area around Carthage (modern Tunisia). Leo Africanus's Greek 'phrike' theory is rejected. Ptolemy first put Egypt in Africa. The Isthmus of Suez is 130 km wide. Africa has a 26,000 km coastline, shorter than Europe's 32,000 km.",
+      "Africa has the oldest inhabited territory. The Ishango bone, about 25,000 years old, shows mathematical tallies. Egypt was one of the first nation-states, and others include Ethiopia, Nubia, Ghana, Mali and Songhai. In the scramble for Africa only Liberia and Ethiopia stayed independent. Today there are over 50 states, almost all with colonial borders.",
+      "Political power is 'the ability to influence the behaviour of others', built through military strength, wealth and knowledge. Too much power in too few hands produces despotism, so societies share and limit it.",
+      "The conflict helix: conflict arises from meanings, values and status. It may stay latent or become manifest, then settles into a balance of interests, capabilities and wills, until a trigger upsets it and a new cycle begins. Behind every dispute lies an authority issue. Elite force and conflict have a curvilinear relationship: as repression rises, conflict first rises, but extensive terror suppresses open opposition.",
+      "Elements of power. Geography: Kanem-Borno's location protected it, while Oyo fell to Fulani jihadist attacks. Technology: the Hausa-Fulani had superior weapons. Leadership: the Ashantehene, the Mai of Kanem-Borno and Dahomey's martial kings. Population: supplies armies and farm output. Psychology: diviners consulted before war, and Qur'anic charms used even by pagan armies such as Gonja and Ashanti. Military: Dahomey's Amazons (female soldiers) raided Egba and Ilaro, and Benin, Oyo and Kanem-Borno rose by force.",
+      "Uses of power: expansion (by the 18th century Oyo controlled Allada, Whydah, Dahomey, Egba, Nupe and parts of Akan); wealth (Oyo took about $32,000 in tribute from Dahomey in 1731); captives and slaves; and negotiating with weaker neighbours. Power is hard to measure and was usually shown by the outcome of wars.",
+      "Limits on power: geography (the Fante's position by the Atlantic left them exposed to Ashanti, while Egba rocks blunted Dahomey), population make-up (too many old people, women and children), and treaty commitments that ruled out arbitrary force."
+     ],
+     "terms": [
+      [
+       "Power",
+       "Ability to influence others' behaviour"
+      ],
+      [
+       "Conflict helix",
+       "Cycle of conflict → balance → disruption → new conflict"
+      ],
+      [
+       "Amazons",
+       "Dahomey's female soldiers"
+      ]
+     ],
+     "tip": "Learn the six elements of power, each with its African example, and the three limits on power."
+    },
+    {
+     "title": "Unit 4: Pre-colonial African Contributions to International Law",
+     "overview": "Ekpebu (1999) criticizes Euro-American writers for dating international relations from the Greek city-states and so 'colonizing scholarship'. This unit honours African monarchs whose statecraft, diplomacy and governance contributed to international practice, even if not consciously.",
+     "points": [
+      "Mansa Musa of Mali (reigned 1312-1337), 'the Black Moses' (mansa = emperor, Musa = Moses), was a grand-nephew of Sundiata. He extended Mali over Timbuktu, Gao and Djenne, from the Atlantic to beyond Gao and from the Taghaza salt mines to the Wangara gold mines. His army policed trade routes.",
+      "Mansa Musa's 1324 Hajj (described by Ibn Khaldun) spent so much gold in Cairo that it lowered gold's value. He accepted Songhai's surrender at Gao and took the king's two sons as hostages. He returned with the Andalusian poet-architect al-Tuwayjin. Timbuktu became a world centre of learning, and the Djenne Friday Mosque dates from about 1320 (rebuilt 1907). He had ties with Egypt, Arabia and the Merinid Sultan of Fez. Bovill says he pierced the 'iron curtain of colour prejudice'. Ibn Battuta visited Mali in 1352.",
+      "Usman Dan Fodio (1754-1817) was a Fulani scholar and reformer in Gobir, taught by Jibril ibn Umar. He founded a model community at Degel. In 1802 the ruler Yunfa, his former student, turned on him. Proclaimed Amir ul Mumineen (Leader of the Faithful), he led a jihad backed by Fulani cavalry and over-taxed Hausa peasants, and created the Fulani (Sokoto) Empire, the largest state in Africa, governed by Islamic law. He retired in 1815 and was succeeded by Muhammed Bello. He followed the Maliki school and the Qadiri order, and inspired Seku Amadu, El Hadj Umar Tall, Samori Ture and Modibo Adama.",
+      "Askia Muhammad I (Muhammad Ture, 1442-1538) was Sunni Ali's general. He seized power from Ali's son Abu Bakr, and Ali's daughter's cry 'Askia' ('forceful one') became his title. Songhai became the largest empire in West African history, from Taghaza to Yatenga and from Air to Futa Toro, as far as Kano. He built a bureaucracy unmatched in the Western Sudan, standardized trade measures and policed trade routes. Timbuktu was called 'The Mecca/Queen of the Sudan', with scholars such as Ahmed Baba and Mahmoud Kati. Blind in old age, he was deposed by his son Askia Musa in 1528.",
+      "Afonso I (Mvemba a Nzinga) of Kongo (1456-1543; reigned 1509-1543) was the son of Nzinga a Nkuwu (João). The monarchy was elective, and he beat his half-brother Mpanzu a Kitima, claiming a vision of St James. His letters to Manuel I and João III of Portugal are among the oldest documents written in a European language by an African. He spread Christianity (over 1,000 pupils by 1516) and his son Henrique became a bishop in 1518. In 1526 he protested Portuguese slave dealing and set up a committee to check whether slaves were held legally.",
+      "Opoku Ware I (about 1700-1750) was the Asantehene and 'empire builder' of the Ashanti Confederacy, ruling from about 1720 to 1750. He defeated Bono (1723), Wassa (1726) and the Akyem, Akwamu and Ga-Adangbe (1741-44), extending Ashanti over the Gold Coast. He was succeeded by Kusi Obodum.",
+      "Conclusion: without global institutions, these leaders acted in ways that encouraged international legal norms. 'What Grotius and Co. published had been practised by Osei Tutu I and Co.'"
+     ],
+     "terms": [
+      [
+       "Mansa",
+       "Emperor/king (Mali)"
+      ],
+      [
+       "Askia",
+       "'Forceful one', title of Muhammad Ture"
+      ],
+      [
+       "Amir ul Mumineen",
+       "'Commander/Leader of the Faithful'"
+      ]
+     ],
+     "tip": "Match leader, kingdom, dates and signature act: Mansa Musa = Hajj 1324; Askia = bureaucracy and trade measures; Afonso = letters and the slave trade; Dan Fodio = Sokoto jihad; Opoku Ware = Ashanti expansion."
+    },
+    {
+     "title": "Unit 5: Comparing Trends in International Law, Relations and Diplomacy",
+     "overview": "The closing unit sums up the course by comparing the pre-colonial and modern systems: who the actors are, how economies relate, and how the European state system grew into today's global system.",
+     "points": [
+      "Africa's history goes back millions of years, while the modern international system is only 400-500 years old, usually dated from the 1648 Treaty of Westphalia that ended the Thirty Years War. Other systems existed earlier (Imperial China, the Holy Roman Empire, Byzantium, India, African kingdoms), but their relations lacked today's defined character.",
+      "In the pre-colonial era, relations were personalized and conducted in the name of the king, emperor or Pope; as Louis XIV put it, the monarch was the state. In the modern era the state itself is the actor, governments simply manage its interests, sovereignty and territory, and all states are formally equal with no overriding authority.",
+      "Pre-colonial economies were agrarian and largely self-sufficient, so cutting off trade did limited harm. Today states are highly interdependent. Africa supplies raw materials and developed states process them into finished goods.",
+      "The European state system expanded: the USA after independence (isolationist until World War I, then 'first among equals' and central to the League of Nations), the former Spanish colonies of Latin America, and then Japan, absorbing other systems into one global system."
+     ],
+     "terms": [
+      [
+       "Personalization",
+       "Relations conducted in the ruler's name, not the state's"
+      ],
+      [
+       "Interdependence",
+       "States relying on one another economically"
+      ]
+     ],
+     "tip": "This unit is good for comparison essays: actors, economy and scope, pre-colonial versus modern."
+    }
+   ]
+  }
+ ]
+}

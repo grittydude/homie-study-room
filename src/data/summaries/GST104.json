@@ -1,0 +1,562 @@
+{
+ "code": "GST104",
+ "modules": [
+  {
+   "title": "Module 1: Types of Library and Services",
+   "intro": "This module explains what a library is, where libraries came from, the five main types of library and their functions, and the general and specialised services libraries offer. Knowing these helps you choose the right library for your needs, for example a special library like IITA's for agricultural research.",
+   "units": [
+    {
+     "title": "Unit 1: Types of Libraries",
+     "overview": "A library is an organised collection of resources made accessible to a defined community, physical, digital or both. Libraries are as old as writing, and today they fall into five main types, each serving a particular community with particular functions.",
+     "points": [
+      "Meaning: 'library' comes from the French 'librairie' and the Latin 'liber' (book). A library is an organised collection made accessible for reference or borrowing. Collections include books, periodicals, newspapers, manuscripts, films, maps, microforms, CDs, DVDs, e-books, audiobooks and databases. 'Bibliotheca' (Latin and Greek, bookcase) gives 'bibliothèque' (French).",
+      "History: the first libraries held clay tablets in cuneiform from Sumer (some from 2600 BC), marking the start of history. There were private archives at Ugarit (Zhang, 2011), a library at Nippur (about 1900 BC) and one at Nineveh (about 700 BC, with a classification system).",
+      "Personal libraries appeared in classical Greece (5th century BC). The great Mediterranean libraries in the 6th century were Constantinople and Alexandria. Humanist libraries grew in Italy from the 15th century. China's oldest is the Tianyi Chamber (1561, Fan Qin, Ming Dynasty, 70,000 volumes). North America's oldest non-personal library is the Jesuit College, Quebec City (1635).",
+      "Academic libraries serve universities, polytechnics and colleges of education and are 'the heart' of these institutions. Functions: research resources for staff and students, materials for academic programmes, recreational and self-development reading, specialised services to the wider community, cooperation with other libraries, and a good reading environment.",
+      "Special/research libraries serve a group with a specific, defined interest and are privately funded by their parent organisation. They emphasise up-to-date primary sources (journal articles, reports, conference proceedings). Examples: IITA, NISER, CRIN, CBAAC. Services: in-house training, bibliographies, CAS (with an exhibition space), literature search, SDI, photocopying and document delivery, inter-library loans, reports and conferences.",
+      "School libraries serve primary and secondary pupils and teachers, with fiction, visual materials, study kits and realia. They build reading habits and vocabulary, support schoolwork, keep users current, act as a subject information centre, and train pupils to use reference materials.",
+      "Public libraries are open to all, tax-funded, run under a board and free for basic services (Rubin, 2010). A public library shows that a community is literate. They meet social, educational and recreational needs, serve children, adults and the illiterate (repackaging information in audiovisual formats and indigenous languages), promote leisure reading and civic culture, build children's reading habits, and support both self-directed and formal education.",
+      "National libraries are set up by government as the country's pre-eminent repository and 'memory of the nation'. They rarely lend and hold rare, valuable works. They are the legal depository receiving all copyright publications, the bibliographic centre, and advisers to government agencies, and they produce the national bibliography. Nigeria's (headquartered in Abuja) issues ISBNs and plays a parental role to other libraries."
+     ],
+     "terms": [
+      [
+       "Library",
+       "Organised collection of resources accessible to a defined community"
+      ],
+      [
+       "Legal depository",
+       "Library legally entitled to receive copies of all publications in a country"
+      ],
+      [
+       "Realia",
+       "Real objects used as teaching materials"
+      ],
+      [
+       "ISBN",
+       "International Standard Book Number"
+      ]
+     ],
+     "tip": "Classic MCQ: which function belongs to which type of library. The legal depository is national, not academic. Know the special library examples (IITA, NISER, CRIN, CBAAC)."
+    },
+    {
+     "title": "Unit 2: Library Services",
+     "overview": "Libraries provide services to ease academic work and research, depending on the parent organisation's objectives. Some are general (found in all libraries) and some are specialised.",
+     "points": [
+      "Reference service (Kadir, 2012) is personal help from reference librarians to users seeking information. It starts with a reference interview to pin down the user's problem.",
+      "Types of query: directional (finding a place in the library); ready/quick reference (a specific fact from an almanac, yearbook, dictionary or biography, often handled at an information desk); search questions (background on a theme needing several sources, such as encyclopaedias, handbooks, indexes and abstracts); and research questions (comprehensive sources for a literature review, and perhaps referral to experts).",
+      "Vertical files are miscellaneous local sources such as travel timetables, holidays, cinema shows, maps, brochures and guides. Reference librarians also keep statistics of queries to prepare for future questions.",
+      "Current Awareness Service (CAS) (Ashikuzzaman, 2013) reviews new publications on receipt and alerts users to items relevant to their work, by phone, email or scan, through preprints, contents pages, bulletins and accession lists. It is a group service in broad subject categories, not a personalised one.",
+      "Inter-library loan is resource sharing: the librarian borrows an item from a partner library for a user and must return it on time.",
+      "Lending (circulation) means charging and discharging. Only registered users can borrow, using a borrower's ticket. Books carry a date-due slip (author, title, date due, accession number, call mark) and are stamped. Loan periods and limits depend on policy, and staff usually get more. Users find books through the catalogue (for example OPAC) and the class mark. They may renew, and overdue books attract fines (e.g. N100 per day) out of consideration for others. The first daily task is reshelving books used the day before, after taking statistics.",
+      "Reservation service keeps heavily used or theft-prone materials in a restricted area for short loans only, including lecturers' personal books for their students.",
+      "User education teaches effective library use through orientation (guided tours plus discussion) or classroom instruction (a credit-earning course that also supports research methodology).",
+      "Specialised services: SDI, a personalised service matching keywords in a user's research profile (from a form and interview) with documents and delivering them by email, fax, post or courier, common in special and academic libraries; referral (with a letter) to other libraries, institutes or experts from a maintained list; translation of materials, using professional translators or bodies like the European Translation Centre in Delft, or in-house; and literature search, a systematic search of library resources on a topic through the catalogue, easy in special libraries whose users are few and have similar needs."
+     ],
+     "terms": [
+      [
+       "CAS",
+       "Current Awareness Service: group alerts about new materials"
+      ],
+      [
+       "SDI",
+       "Selective Dissemination of Information: personalised alerts"
+      ],
+      [
+       "Vertical files",
+       "Miscellaneous local information sources"
+      ],
+      [
+       "Date-due slip",
+       "Slip in a book showing its return date"
+      ]
+     ],
+     "tip": "Know the four reference query types with examples, and the CAS (group) versus SDI (personalised) difference."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: Research Techniques",
+   "intro": "This module prepares you for library-based research: the three kinds of information source, how to review literature step by step, which databases suit which fields, and how to use free Open Educational Resources (OER) when you can't afford books or subscriptions.",
+   "units": [
+    {
+     "title": "Unit 1: Information Sources",
+     "overview": "Information is central to all human activity but hard to define. Dictionary.com calls it knowledge communicated about a fact or circumstance; Oxford calls it facts learned about something, or data processed by a computer. Seekers use three kinds of source: primary, secondary and tertiary. Which one to use depends on the information needed.",
+     "points": [
+      "Primary sources are original materials on which others are based. They report discoveries or new information first-hand, without others' interpretation, and are usually the first formal appearance of research results, in print or electronic form.",
+      "Examples of primary sources: diaries, letters, speeches, patents, photographs, newspaper and journal articles, theses and dissertations, survey research, conference proceedings, original documents (birth certificates, wills, marriage licences, trial transcripts), organisation and government records (treaties, annual reports), emails, interviews, audio and video recordings, websites, artefacts (coins, fossils, tools, clothing), and works of art, architecture, literature and music.",
+      "Secondary sources are created from primary ones by authors without first-hand experience. They describe, analyse, interpret, evaluate or discuss evidence, so they are commentary on evidence, not evidence. Examples: textbooks, biographical works, commentaries, criticisms, dictionaries and histories. Check how recent they are.",
+      "Tertiary sources point to primary and secondary sources: works that list them in an area, or index, organise and compile citations to secondary sources. Examples: chronologies, bibliographies, indexes, encyclopaedias and directories."
+     ],
+     "terms": [
+      [
+       "Primary source",
+       "Original, first-hand material"
+      ],
+      [
+       "Secondary source",
+       "Interpretation/analysis of primary sources"
+      ],
+      [
+       "Tertiary source",
+       "Pointer/index to primary and secondary sources"
+      ]
+     ],
+     "tip": "Be ready to classify any example. Careful: a biography is secondary, while a diary or letter is primary."
+    },
+    {
+     "title": "Unit 2: Literature Review",
+     "overview": "A literature review is both a critical analysis and a summary of all available literature related to your topic. It helps you choose a topic, plan research, set objectives, questions and hypotheses, and design methods and instruments. The steps are: state the topic, identify literature, analyse it, synthesise it and write the review.",
+     "points": [
+      "Guiding questions: What is known? What are the gaps? What further study has been suggested? Who are the key researchers? Is there consensus or debate? What methods and problems did others meet? Which methodology is best? What is the current state of research? Which data sources could help?",
+      "Literature identification: get familiar with relevant print and electronic, primary, secondary and tertiary resources, databases and OER. Scholarly search engines include Academic Info, the National Archives, BASE, CiteULike, ERIC, Google Scholar, INFOMINE, Infotopia, LibGuides, RefSeek and the Virtual LRC.",
+      "Search with well-defined descriptors drawn from past work (titles and abstracts help). You may need to narrow a broad topic, and you may find a theoretical framework along the way.",
+      "Citation managers are digital tools to organise and store references and create bibliographies as you work: import citations, save links or PDFs, format in APA and other styles, and add notes. Examples: BibTeX, EndNote, Mendeley, Zotero and RefWorks.",
+      "Analysing: skim to group articles into topics, then decide a note format; note how key terms are defined; record statistics and quotes with page numbers; evaluate strengths and weaknesses and critique methods (separating assertions from findings); note trends and inconsistencies; identify gaps; note relationships among studies; stay focused on relevance; and check currency (about the last five years, plus landmark studies).",
+      "Synthesising: reorganise disjointed notes around your purpose and view. Build a topic outline, state your own line of argument under each heading, then use notes to justify it. Note differences between studies and areas needing more research, discuss relevant theories, summarise, conclude, state implications and suggest future research.",
+      "Writing: state the broad problem area (avoid global statements) and justify the review. Distinguish research findings from other information. Point readers to other reviews for side issues. Cite inconsistent results separately and cite specific references. Give an overview of what is and isn't covered, state your view early, use subheadings and smooth transitions, review each discipline separately if the topic crosses fields, and end with a conclusion, perhaps a research question."
+     ],
+     "terms": [
+      [
+       "Literature review",
+       "Critical analysis and summary of literature on a topic"
+      ],
+      [
+       "Citation manager",
+       "Software that organises references and formats bibliographies"
+      ],
+      [
+       "Descriptor",
+       "Search term/keyword used in databases"
+      ]
+     ],
+     "tip": "Know the order of steps (identification, analysis, synthesis, writing) and examples of citation managers."
+    },
+    {
+     "title": "Unit 3: Databases",
+     "overview": "A database is a searchable electronic collection or index of published works. Libraries pay for access, though some are free. Databases point researchers to reliable, trusted sources, either in one subject or across many. Choose those that fit your field.",
+     "points": [
+      "Known databases include ABI/Inform, Academic Search, JSTOR, LexisNexis Academic, PsycINFO, PubMed/Medline, ScienceDirect, Scopus, Web of Science, SAGE, Law Pavilion, Project Muse, AGORA, EBSCO, ERIC, HINARI, the National Virtual Library, Ebrary, Questia and OARE.",
+      "Academic Search Premier is multidisciplinary: full text for more than 4,600 journals (about 3,900 peer-reviewed), 8,500 indexed, PDF back files to 1975, updated daily.",
+      "JSTOR (founded 1995) began with digitised journal back issues and now includes books, primary sources and current issues. It searches about 2,000 journals in full text and was used by more than 8,000 institutions in more than 160 countries (2013). Access is mostly by subscription, with some free public-domain content.",
+      "LexisNexis Academic: about 5,000 legal, news, reference and business sources, including US Supreme Court decisions since 1790, and business information on over 80 million companies and 63 million executives.",
+      "PubMed was built by the National Library of Medicine, has been free since 1996 and contains over 27 million references including Medline (more than 5,600 journals). ScienceDirect has more than 12 million references from 3,500 journals and 34,000 e-books in four groups (physical sciences and engineering, life sciences, health sciences, social sciences and humanities). Abstracts are free and full text needs subscription; more than 250,000 articles are open access.",
+      "Scopus (launched 2004) is the largest abstract and citation database of peer-reviewed literature, with about 36,377 titles from about 11,678 publishers. SAGE supports gold open access (free immediately, often funded by an author's article processing charge) and green open access (archived after a temporary restriction).",
+      "AGORA covers food, agriculture, environmental science and related social sciences, with about 918 journals for the developing world. EBSCO is the largest multidisciplinary full-text database, hosting about 375 databases. ERIC is the most widely used education database (more than 1.5 million items). HINARI (WHO and publishers) gives developing countries free biomedical and health access, with about 58,000 resources."
+     ],
+     "terms": [
+      [
+       "Database",
+       "Searchable electronic collection/index of published works"
+      ],
+      [
+       "Gold open access",
+       "Free immediately, often paid by author's APC"
+      ],
+      [
+       "Green open access",
+       "Archived, free after a temporary restriction"
+      ]
+     ],
+     "tip": "Match each database to its field: ERIC (education), HINARI (health), AGORA (agriculture), LexisNexis (law and business), PubMed (medicine), Scopus (largest citation database), EBSCO (largest full-text database)."
+    },
+    {
+     "title": "Unit 4: Open Educational Resources (OER)",
+     "overview": "Lack of funds is a major research challenge. OER are digitised materials offered freely and openly for educators, students and self-learners to use and reuse for teaching, learning and research.",
+     "points": [
+      "Johnstone (2005): OER are the open provision of educational resources, enabled by ICT, for consultation, use and adaptation by a community of users for non-commercial purposes.",
+      "OER include three things. Learning content: courses, courseware, modules, learning objects, collections and journals, which is what most researchers use. Tools: software for developing, using and delivering content, including content and learning management systems and online communities. Implementation resources: open licences, best-practice design principles and localised content.",
+      "Kinds of journal access: full open access; delayed open access (a subscription journal that becomes free after an embargo); hybrid (a subscription journal with some open articles). The course lists open journals by field, for example Royal Society Open Science, Open Biology, the Journal of Machine Learning Research and Ecology and Society.",
+      "Repositories are either subject-specific (research outputs of one discipline) or institutional (an institution's output made public). Examples: Eprints, DSpace, NARCIS, FAIR and OpenDOAR.",
+      "DOAJ (started 2003) lists more than 10,000 open access journals. OAPEN is a quality-controlled collection of open access books.",
+      "STEM sources: ArXiv (about 850,000 e-prints in physics, maths, computer science, quantitative biology, quantitative finance and statistics), the New England Journal of Medicine (free six months after publication), Open Biology, BioMed Central and PLoS (fully open), PubMed, Index Medicus, PubMed Central and OVID.",
+      "Social sciences and humanities: SSRN, RePEc, BEPress and JSTOR. In law, the Open Access Law Movement gives access to nearly 1,200 databases.",
+      "Conclusion: free access doesn't mean free production. Institutions, research bodies and authors paid for it, so government and institutions should fund more research."
+     ],
+     "terms": [
+      [
+       "OER",
+       "Free, openly licensed educational materials"
+      ],
+      [
+       "Institutional repository",
+       "Archive of an institution's research output"
+      ],
+      [
+       "Hybrid journal",
+       "Subscription journal with some open-access articles"
+      ]
+     ],
+     "tip": "Know Johnstone's definition, the two repository types, DOAJ (2003, more than 10,000 journals) and ArXiv's coverage."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Organization of Library Materials",
+   "intro": "Finding a book is frustrating without a catalogue, or with one whose codes you can't read. This module explains library catalogues (what they are, their access points and physical forms, including OPAC) and the main classification schemes used to arrange books on shelves.",
+   "units": [
+    {
+     "title": "Unit 1: Library Catalogues",
+     "overview": "A library catalogue is a complete, organised record of a library's contents, a list of all bibliographic items in a library or group of libraries. Like a book's index, it takes you straight to an item's location instead of searching every shelf.",
+     "points": [
+      "When processing materials, librarians give each item several access points so users can find it in different ways.",
+      "Access points are the headings users search by. The three main ones are title, author and subject. Ideally a library has all three catalogues, and every document has a main entry (its main access point).",
+      "There are four physical forms: book, card, microform and online (OPAC).",
+      "Book catalogue: entries listed alphabetically on the pages of a book. It is the oldest type, replaced by cards. Advantages: easy to use and portable, compact, and cheap to duplicate once the first copy exists. Disadvantages: one user at a time unless many costly copies are made, and new records can't be inserted, so it goes out of date and needs a reprint or supplement.",
+      "Card catalogue: alphabetically filed cards in trays and cabinets. Advantages: flexible and current (add or remove cards easily), easy to use, usable by several people at once, cheap. Disadvantages: needs ever more cabinets and space, misfiling can hide a book forever, only one card visible at a time, filing is time-consuming (more so across locations), and corrections need reprinted cards.",
+      "Microform catalogue: photographed cards or screen images on microfiche or microfilm, now mainly backup. Advantages: many records visible at once with indexes, tiny storage, cheap copies. Disadvantages: unfamiliar and needs costly readers, can't insert or delete records, and the first copy and equipment are expensive.",
+      "OPAC (Online Public Access Catalogue) is the most modern and efficient: records stored on computer, very flexible, instantly updated, searchable from many access points. Many (for example the Library of Congress) are online. Advantages: search by almost any data, varied retrieval, speed, remote access to local, national and international databases, no card filing, easy updates, links to other catalogues and circulation, printable. Disadvantages: sensitive to spelling, can return too much, needs user training, and suffers from unstable power and computer breakdowns."
+     ],
+     "terms": [
+      [
+       "Library catalogue",
+       "Organised list of all items in a library"
+      ],
+      [
+       "Access point",
+       "Heading (title/author/subject) used to find an item"
+      ],
+      [
+       "Main entry",
+       "An item's principal catalogue record"
+      ],
+      [
+       "OPAC",
+       "Online Public Access Catalogue"
+      ]
+     ],
+     "tip": "Compare the advantages and disadvantages of each catalogue form. Remote access is OPAC's unique advantage, and the book catalogue is the oldest."
+    },
+    {
+     "title": "Unit 2: Classification Schemes",
+     "overview": "Classification groups like documents together by subject so they can be found. Without it, users and staff waste time, shelf guides are useless and reference service fails. Classification makes a collection usable and satisfies Ranganathan's laws.",
+     "points": [
+      "S.R. Ranganathan's laws: (1) books are for use; (2) every reader his book; (3) every book its reader; (4) save the time of the reader, with the corollary save the time of the staff; (5) the library is a growing organism. Librarianship aims to connect the user with a specific document, and classification is a key technique.",
+      "The schemes: Library of Congress (LC), Dewey Decimal (DDC), Universal Decimal (UDC), Bliss, Colon and Moys.",
+      "Library of Congress: used by most academic libraries, including NOUN. It has 21 classes (A-Z) based on the US Library of Congress collection. Its notation is mixed (letters and numbers), with Cutter numbers for authors. Notation plus Cutter number plus date form the call number, shown on the spine or upper left. Example: Magstadt, Understanding Politics, JA M33 2011.",
+      "Key LC classes: A General works; B-BJ Philosophy, Psychology; BL-BX Religion; C Auxiliary Sciences of History; D World history; E-F American history; G Geography, Anthropology, Recreation; H Social Sciences; J Political Science; K Law (KD UK and Ireland, KF US); L Education; M Music; N Fine Arts; P Language and Literature; Q Science; R Medicine; S Agriculture; T Technology; U Military; V Naval; Z Bibliography and Library Science.",
+      "Dewey Decimal: the oldest modern scheme, widely used in school libraries and few academic ones. Its notation is pure (numbers only), with decimals for detail. Main classes: 000 Generalities; 100 Philosophy and Psychology; 200 Religion; 300 Social Sciences; 400 Language; 500 Natural Sciences and Mathematics; 600 Technology; 700 Arts; 800 Literature; 900 Geography and History. Each class has 10 divisions and each division 10 sections (e.g. 610-619 Medicine, 612 Human Physiology, 612.1 Blood and Circulation).",
+      "UDC is based on Dewey's 5th edition. It is used in French-speaking North Africa, Spain, Latin America and Eastern Europe, and by technology-focused special libraries in the English-speaking world. It keeps DDC's ten classes but merges class 4 (Language) into class 8 (Literature). Example notation: 903 Prehistory.",
+      "Bliss (Bibliographic Classification): devised by Henry Evelyn Bliss in 1935 and used most in British libraries. It has 35 main classes (9 numerical, 26 alphabetical), upper and lower case letters with Arabic numerals, and is fully faceted (for example J Education, S Law, R Politics).",
+      "Colon Classification divides main classes into facets based on fundamental categories (the course lists Space, Energy, Matter and Personality).",
+      "Moys Classification is used by academic libraries for law materials, fixing weaknesses in LC class K. Examples: KA Jurisprudence, KC International Law, KP Nigerian Legal System, KR Africa, KZ Non-legal subjects."
+     ],
+     "terms": [
+      [
+       "Classification",
+       "Grouping documents by subject for shelf arrangement"
+      ],
+      [
+       "Call number/class mark",
+       "Code showing a book's shelf location"
+      ],
+      [
+       "Cutter number",
+       "Code representing an author in LC"
+      ],
+      [
+       "Mixed vs pure notation",
+       "Letters+numbers (LC) vs numbers only (Dewey)"
+      ]
+     ],
+     "tip": "Know Ranganathan's five laws in order, LC (NOUN, 21 classes, mixed) versus Dewey (schools, 10 classes, pure), the Dewey hundreds, and which scheme is for law (Moys)."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: ICT Use in the Library",
+   "intro": "Manual library methods are slow and inefficient, and electronic systems are replacing them. This module introduces digital libraries (their benefits and challenges) and shows how to build a computer-based search strategy so you retrieve the most relevant material efficiently.",
+   "units": [
+    {
+     "title": "Unit 1: Digital Libraries",
+     "overview": "A digital library is an information service or collection in which all resources are in computer form, and acquisition, storage, preservation and retrieval are all done with digital technology such as computers and networks. Students who stick to the old system limit themselves.",
+     "points": [
+      "Why the change from the traditional system: holdings keep growing fast (journals come in volumes and issues) while space is limited; the information explosion brings multifaceted information that is hard to store and organise; manual operations take many hours; and accuracy is lost in manual work.",
+      "Benefits: global reach through networks like the internet, so you can search many libraries' OPACs and use online resources; access anytime and anywhere (given the right resources); several users can use one electronic copy at once from different places; and speedy delivery on demand removes the barrier of distance.",
+      "Electronic information can be reformatted to users' specifications, loss through theft is eliminated, and costs fall while access is instant. The overall result is great user satisfaction.",
+      "Challenge 1, technological obsolescence: new hardware and software must keep being bought.",
+      "Challenge 2, funding: equipment and resources are expensive to buy and maintain.",
+      "Challenge 3, copyright: electronic resources can be copied with impunity (see Module 6).",
+      "Challenge 4, skills: staff and users need new skills, such as advanced search features, to collate, organise and retrieve content.",
+      "Interface design should be human-centred (user-friendly) for universal access: easy to understand and learn, tolerant of input errors, flexible, appropriate and effective, powerful and efficient, secure, reliable, information-centred and pleasant.",
+      "Conclusion: without digital libraries you can't use databases, OER or OPAC, and your searches stay manual, tedious and less productive."
+     ],
+     "terms": [
+      [
+       "Digital library",
+       "Collection/service where all resources are electronic"
+      ],
+      [
+       "Information explosion",
+       "Rapid growth in the volume of information"
+      ],
+      [
+       "Technological obsolescence",
+       "Hardware/software becoming outdated"
+      ]
+     ],
+     "tip": "An exam favourite: 'Easy access anytime and anywhere' is NOT a disadvantage of traditional libraries. It is a benefit of digital ones."
+    },
+    {
+     "title": "Unit 2: Computer-Based Literature Search",
+     "overview": "Don't search blindly. A search strategy is a structured organisation of terms used to search a database, showing how you combine terms for the best results, so you capture all relevant information on your topic.",
+     "points": [
+      "The six steps: (1) define your topic; (2) choose keywords; (3) identify alternative terminology; (4) combine keywords; (5) limit; (6) choose databases.",
+      "Step 1, define the topic clearly. Example: 'What are the impacts of policies to tackle water pollution in the United Kingdom?'",
+      "Step 2, pick out the keywords: policies, pollution, United Kingdom.",
+      "Step 3, find alternative terms (synonyms) to broaden the search: policies (legislation, law), water pollution (water contamination, water impurity), United Kingdom (UK, Great Britain).",
+      "Step 4, combine terms with search techniques. OR joins synonyms and broadens the search (UK OR United Kingdom OR Great Britain). AND joins concepts so all must appear: (water pollution OR water contamination OR water impurity) AND (policies OR law OR legislation) AND (UK OR United Kingdom OR Great Britain).",
+      "Other techniques: truncation (*); the wild card ? for alternative spellings (colo? finds colour and color); # for a definite but variable character (organi#ation finds organisation and organization).",
+      "Conclusion: not everything retrieved is useful. Remove junk, and use viable sites so results are comprehensive and relevant."
+     ],
+     "terms": [
+      [
+       "Search strategy",
+       "Structured organisation of terms used to search a database"
+      ],
+      [
+       "Boolean operators",
+       "AND/OR used to combine terms"
+      ],
+      [
+       "Truncation",
+       "Using * to search word stems"
+      ],
+      [
+       "Wild card",
+       "? or # standing in for characters"
+      ]
+     ],
+     "tip": "Memorise the six steps in order, and what AND (narrows) and OR (broadens) do, plus the ?, # and * examples."
+    }
+   ]
+  },
+  {
+   "title": "Module 5: Good Reading Habit and Study Skills",
+   "intro": "Many students want to excel but face challenges: family duties, years out of school, or combining work and study. This module gives practical study methods (including SQ3R), ways to build a lasting reading habit, and step-by-step exam preparation and exam-room tactics.",
+   "units": [
+    {
+     "title": "Unit 1: Basic Study Techniques and Methods",
+     "overview": "Effective study is planned, not left to chance. Students who use tested methods learn more easily, remember longer and save hours of study time.",
+     "points": [
+      "Make and keep a study schedule: set specific hours each day and keep to them. Needs vary, but about four hours a day is recommended.",
+      "Study in an appropriate setting: same time, same place, every day, in a quiet, cool, well-equipped place like a library or study room.",
+      "Equip your study area with everything you need (textbooks, e-resources on your laptop, pens, pencils, erasers) so you aren't interrupted. Silence your phone and take only emergency calls.",
+      "Don't rely on inspiration. Keep to your schedule whether or not you feel motivated. Motivate yourself by moving from the known to the unknown, or start with pleasure reading. Like an athlete in training, prepare daily through assignments and review.",
+      "Keep a well-kept notebook. Researchers link orderliness with high grades. Keep a section for each subject and a semester calendar with assignment deadlines from your portal. This is part of time management.",
+      "Take good notes as insurance against forgetting: note the points your instructors stress and the main points as you study. Notes let you review quickly before exams instead of rereading everything.",
+      "Over-learn material: after you can say 'I know this', keep studying for another quarter of the original time, using many senses (writing, reading, touching, hearing, saying). Over-learners retained four times as much after a month.",
+      "SQ3R. Survey (skim): titles, headings, captions, study guides, introductions and summaries for purpose and main ideas. Question: turn headings into questions, use chapter questions, and ask what the instructor said and what you already know.",
+      "SQ3R continued. Read: look for answers, read captions and bold or italic words, study graphics, slow down for hard parts, reread unclear parts, and do one section at a time. Recite: put it into your own words orally or in notes, and underline key points, which moves it into long-term memory. Triple-strength learning is seeing, saying and hearing; quadruple adds writing. Review: check you answered your questions and understood, which removes the need to cram."
+     ],
+     "terms": [
+      [
+       "SQ3R",
+       "Survey, Question, Read, Recite, Review"
+      ],
+      [
+       "Over-learning",
+       "Studying beyond mastery (+25% time) to improve retention"
+      ],
+      [
+       "Skimming",
+       "Quick survey of a text for main ideas"
+      ]
+     ],
+     "tip": "Know what each SQ3R letter stands for and what you do at each step, plus the '4 hours a day' and 'extra one-fourth' figures."
+    },
+    {
+     "title": "Unit 2: Developing a Good Reading Habit",
+     "overview": "Reading is both a professional skill and a lifelong source of enjoyment. Like any worthwhile skill, it takes time and dedication to build.",
+     "points": [
+      "Improve your reading skills. Read for content by finding each paragraph's main idea and supporting reasons, underlining key ideas in pencil. Look up unfamiliar words: list them, check a dictionary at a good stopping point, then reread to see them in context.",
+      "Appreciate contextual meanings by using the literary, historical or social context to understand unfamiliar words or ideas. Learn common literary devices (metaphor, hyperbole, parallel structure, personification, alliteration) to enrich your reading.",
+      "Don't rush: skills develop at your own pace through daily reading.",
+      "Keep reading materials handy (textbooks, magazines, novels, devotional books) in a reading corner, and use the library and online OER.",
+      "Connect reading to everyday life: join a book club; use a news aggregator to follow blogs, newspapers and magazines in folders; find a favourite time and place; and set realistic daily or weekly goals, such as a chapter a day or a novel a week.",
+      "Decide what to read. Academic reading is compulsory, but also read for enjoyment about your hobbies and interests, with help from friends, Goodreads.com, bookshops and libraries. Reading reviews teaches literary criticism, helps you state your own taste and starts conversations.",
+      "Create a reading list or timetable so you always know what to read next. Reading 15-20 minutes every day can lead to great success."
+     ],
+     "terms": [
+      [
+       "Reading for content",
+       "Reading to identify main ideas and supporting reasons"
+      ],
+      [
+       "Literary devices",
+       "Techniques like metaphor and hyperbole"
+      ],
+      [
+       "News aggregator",
+       "App that gathers online news and blogs"
+      ]
+     ],
+     "tip": "Know the five reading skills (content, vocabulary, context, literary devices, not rushing) and the '15-20 minutes daily' advice."
+    },
+    {
+     "title": "Unit 3: Handling Examinations",
+     "overview": "Exam stress usually comes from not knowing and practising the steps of preparation. Early, organised preparation builds confidence and prevents panic and burnout.",
+     "points": [
+      "Start studying early. There's no magic to good grades. Let the volume and difficulty of the course and your own rate of absorbing material decide how early you begin. Sleep fully before the exam so your brain can digest what you've studied. Avoid cramming and all-nighters.",
+      "Sort out your materials: gather handouts and course materials, put notes in order, check the course outline, and add textbook summaries. Fill gaps in your notes, for example by borrowing someone else's, because lecturers explain and stress key points in lectures. Read your notes over and over.",
+      "Find out about the exam: ask lecturers which areas to cover, listen for clues during revision, and learn the format (multiple choice or essay) and grading. See a student counsellor if very stressed.",
+      "Review past papers to learn the structure and format, and practise answering within the time limit.",
+      "Know the venue and time from the timetable, check travel time, don't arrive late, and set an alarm.",
+      "Don't panic: early preparation brings confidence. Avoid too much talk with other students beforehand and eat a light, decent breakfast.",
+      "Use reading time wisely: read all instructions, scan the whole paper and count pages, check marks per question and give more time to heavier ones, start with questions you can answer best, and budget time per question.",
+      "Interpret questions carefully, noting every component. Finish early to review answers, starting with the ones you're least sure of, and make sure every question and every part is answered."
+     ],
+     "terms": [
+      [
+       "Cramming",
+       "Last-minute intensive memorisation (to avoid)"
+      ],
+      [
+       "Past papers",
+       "Previous exam questions used for practice"
+      ],
+      [
+       "Reading time",
+       "Period to study the paper before writing"
+      ]
+     ],
+     "tip": "Be ready to list any five ways of preparing for exams, and the exam-room order: instructions, scan, marks, best question first, time plan, review."
+    }
+   ]
+  },
+  {
+   "title": "Module 6: Copyright, Plagiarism and Referencing",
+   "intro": "Researchers must respect copyright laws, which carry grievous penalties, and acknowledge every work they use. This module explains intellectual property and copyright (with its history and 'fair use'), how plagiarism differs from copyright infringement, and how to cite and reference properly in Harvard and APA styles.",
+   "units": [
+    {
+     "title": "Unit 1: Copyright Laws",
+     "overview": "Intellectual property rights are legal rights over creations of the mind. They let creators exclusively exploit and benefit from their work, which encourages creativity and gives investors in research a fair return. Copyright is the form of intellectual property most relevant to students and researchers.",
+     "points": [
+      "Intellectual property lets creators exclude others from using their creations. It covers industrial and literary or artistic works.",
+      "Eight types of protection: patents (new, non-obvious, industrially applicable inventions); trademarks (signs or symbols identifying goods and services); industrial designs (ornamental designs); topography of semiconductor products (micro-electronics layout designs); copyright (original works of authorship); neighbouring rights (authorship in performance and broadcasting); trade secrets (secret business information); and protection against unfair competition (covering all of these).",
+      "Copyright gives the creator a monopoly over distribution of the work for a period, after which the public can access it freely. Only the holder may publish, broadcast or perform the work, and others need permission to use any part. The course lists patents, books, artwork and trademarks as covered works.",
+      "History: the Statute of Anne (England, 1710) was the first copyright law. It gave copyright to the original owner for fixed terms and required registration at Stationers' Hall and deposit of copies in copyright libraries. The US Copyright Act followed in 1790.",
+      "The Berne Convention (1886) provided mutual recognition of copyright between nations and international standards. It removed the need to register in each state, later extended protection to unpublished works, and remains the basis of international copyright law. Under it, you own copyright as soon as your work is recorded in any form.",
+      "Purposes. Economic: protection rewards authors and so encourages creativity, preventing piracy. Moral: protects the work's integrity, letting authors object to distortion or mutilation that harms their honour. Copyright balances author and user interests so the public still gains access for self and national development.",
+      "Fair use: the Copyright Act of 1976 allows some copying without permission or payment. Its four factors are the purpose and character of the use; the nature of the work; the amount and substantiality used; and the effect on the work's potential market. Short quotations for criticism, teaching, scholarship or research are not infringement, but the author and source must be acknowledged."
+     ],
+     "terms": [
+      [
+       "Intellectual property",
+       "Legal rights over creations of the mind"
+      ],
+      [
+       "Copyright",
+       "Creator's exclusive right to control use and distribution of a work"
+      ],
+      [
+       "Fair use",
+       "Limited permitted use without permission (e.g. short quotes for research)"
+      ],
+      [
+       "Berne Convention",
+       "1886 treaty underpinning international copyright"
+      ]
+     ],
+     "tip": "Key dates: 1710 (Statute of Anne), 1790 (US Act), 1886 (Berne), 1976 (fair use). Know the four fair-use factors and what each type of intellectual property protects."
+    },
+    {
+     "title": "Unit 2: Plagiarism and Its Implications",
+     "overview": "Copyright infringement and plagiarism overlap but are not the same. Infringement is a legal wrong; plagiarism is an ethical one. Knowing the difference helps you avoid both.",
+     "points": [
+      "Copyright infringement is any violation of a copyright holder's exclusive rights (apart from exceptions like fair use): to reproduce (copy) the work, create derivative works, distribute copies to the public, and publicly display or perform it.",
+      "Infringing acts include performing a copyrighted play without permission, writing an unauthorised sequel, or simply making copies. It is a broad legal term.",
+      "Plagiarism is taking another's original work (ideas, words, images and so on) and presenting it as your own: any unethical, unattributed use of another's creation. Infringement is a construct of law; plagiarism is a construct of ethics.",
+      "Similarities: plagiarised works are often copyrighted, since new creative and academic works qualify for protection, so many plagiarisms are also infringements. Examples: copying a blog post to a new site, copying an encyclopaedia article into a book without attribution, or submitting someone else's photo to a magazine as yours. These are handled legally through takedown notices or lawsuits.",
+      "Differences: public-domain works can be plagiarised but not infringed. Ideas, facts and general plot elements can be plagiarised but generally aren't protected by copyright. A purchased essay used with permission is not infringement but is still plagiarism. Copying a play without permission is infringement even if you credit the author, because attribution generally doesn't make infringement legal.",
+      "Conclusion: acknowledging sources costs nothing. Protect your reputation and your institution's by never infringing morally or legally."
+     ],
+     "terms": [
+      [
+       "Copyright infringement",
+       "Legal violation of a holder's exclusive rights"
+      ],
+      [
+       "Plagiarism",
+       "Presenting another's work as your own (ethical violation)"
+      ],
+      [
+       "Public domain",
+       "Works no longer/never protected by copyright"
+      ],
+      [
+       "Derivative work",
+       "New work based on an existing one (e.g. a sequel)"
+      ]
+     ],
+     "tip": "The key idea: 'Not all plagiarisms are infringements and not all infringements are plagiarisms.' Have one example of each."
+    },
+    {
+     "title": "Unit 3: Harvard In-text Citing and Referencing",
+     "overview": "A referencing style is a set of rules for acknowledging others' ideas and words. Failing to reference correctly can be unintentional plagiarism. There is no single standard: styles include AMS, APA, Chicago, Harvard, MHRA, OSCOLA, Oxford and Vancouver (numeric). Harvard and APA are the most common.",
+     "points": [
+      "Harvard has two parts: in-text citations (in the body, when quoting or paraphrasing) and a reference list (all sources with full details at the end).",
+      "Information needed: author(s), year, title, city, publisher and pages. General format: Last name, First initial. (Year). Title. City: Publisher, Page(s). The list is alphabetical by last name, with an author's multiple works ordered by date.",
+      "Books: one author, e.g. Dixon, M. (2014). Modern land law. 9th ed. New York: Routledge. (Don't state the first edition.) Two or more authors in the order on the book, joined with 'and'. Chapter in an edited book: Chapter author. (Year). Chapter title. In: Editors, ed., Book Title, edition. City: Publisher, pages.",
+      "eBooks always include the edition (even the 1st), the format [ebook], 'Available at: URL' and [Accessed Day Mo. Year].",
+      "Print journal: Last name, Initial. (Year). Article title. Journal, Volume(Issue), Page(s), e.g. Bimber, B. (2000)... Social Science Quarterly, 81(3), pp.868-876. Online articles add [online], the URL and the access date. With no author, use: Website name, (Year). Page title. [online] Available at: URL [Accessed...].",
+      "Conference proceedings (papers presented at conferences, not yet published): Author. (Conference Year). Paper title. In: Conference name. [online if applicable] City: Publisher, pages, plus URL and access date if online.",
+      "Dissertation (for a doctoral degree): Author. (Year). Title. Academic level. Institution, e.g. Morakinyo, A. (2003)... PhD. University of Ibadan. DVD, video or film: Title. (Year). [Format] Place: Maker. Government publication: Agency or author, (Year). Title. City: Publisher, page. Interview: Interviewer and Interviewee. (Year). Description.",
+      "In-text: author surname(s) and year at the end of the paraphrase or quote, e.g. (Fitzgerald, 2004) or (Lazzari and Schleiser, 2011). For more than three authors, use the first author plus 'et al', e.g. Potter et al. (2013). Organisations can be authors, e.g. (Dermatology Foundation, 2014)."
+     ],
+     "terms": [
+      [
+       "Referencing style",
+       "Rules for acknowledging sources"
+      ],
+      [
+       "In-text citation",
+       "Brief source note in the body of the work"
+      ],
+      [
+       "Reference list",
+       "Full details of all cited sources at the end"
+      ],
+      [
+       "et al",
+       "'And others', used for many authors"
+      ]
+     ],
+     "tip": "Memorise the general Harvard book format and the print journal format, plus the 'more than three authors means et al' rule."
+    },
+    {
+     "title": "Unit 4: APA In-text Citing and Referencing",
+     "overview": "APA (American Psychological Association) is an author-date style developed for psychology and now widely used, especially in the social sciences. It has two parts: author-date citations in the text and a detailed reference list at the end, and each must match the other.",
+     "points": [
+      "General rules: every reference listed must be cited in the text, and every in-text citation must be listed; the list is alphabetical by surname; give organisation names in full unless the abbreviation is obvious; capitalise only the first word of article and chapter titles and subtitles; italicise journal and book titles; and be consistent throughout.",
+      "Use in-text citations when you quote directly or paraphrase.",
+      "Format: surname, comma, year in brackets: (Okpala, 2016); two authors (Okpala & Igbeka, 2009); more than two (Okpala et al., 2017); add page numbers for direct quotes, e.g. (Okpala et al., 2017, p.45).",
+      "Placement: usually immediately after the cited information. Emphasise the author ('Okpala (2014) opined that...') or the information ('...lowest ebb (Okpala, 2008).'). When a citation ends a sentence, the full stop goes after it.",
+      "Secondary citation: (Smith, 2008, as cited in Jones, 2010). Only Jones goes in the reference list.",
+      "Journal rules: no 'p' before page numbers; italicise the volume and don't write 'vol'; put the issue in brackets with no space after the volume, but omit issues for journals with continuous pagination. Example: Okpala, A.E. & Igbeka, J.U. (2005). Analysis of users searches of CD-Rom databases in Kenneth Dike Library. The Electronic Library, 23(3), 362-368.",
+      "Note the comma and & before the last author, the year in brackets followed by a full stop, sentence-case article titles ending with a full stop, journal titles italicised with main words capitalised followed by a comma, and the page range ending with a full stop.",
+      "E-resources: Author, Initials. (Year). Title. Journal, Volume, pages. DOI or URL. DOI (Digital Object Identifier) is a permanent link, e.g. doi:10.1079/BJN20051370. URLs (web addresses) can change, so prefer the DOI and use the URL only if there is no DOI ('Retrieved from...')."
+     ],
+     "terms": [
+      [
+       "APA",
+       "American Psychological Association author-date style"
+      ],
+      [
+       "DOI",
+       "Digital Object Identifier: permanent link to an online item"
+      ],
+      [
+       "URL",
+       "Web address (may change)"
+      ],
+      [
+       "Secondary citation",
+       "Citing a source quoted within another source"
+      ]
+     ],
+     "tip": "APA uses '&' between authors (Harvard uses 'and'). Know the seven general rules, journal punctuation, and why DOI beats URL."
+    }
+   ]
+  }
+ ]
+}
