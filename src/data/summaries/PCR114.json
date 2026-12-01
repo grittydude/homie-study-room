@@ -1,0 +1,843 @@
+{
+ "code": "PCR114",
+ "modules": [
+  {
+   "title": "Module 1: Foundations of Conflict Resolution",
+   "intro": "This module shows how conflict resolution grew into a field of study, defines conflict and its causes and types, explains the main conflict-handling styles, and sets out the step-by-step process for resolving conflict.",
+   "units": [
+    {
+     "title": "Unit 1: Conflict Resolution as a Field of Study",
+     "overview": "Michael E. Salla (2000) shows conflict resolution is both ancient (humans always settled conflicts by law, agreements, religion and force) and new (a social science building theory about how to resolve conflict). The field developed in stages, each digging deeper into the sources of conflict.",
+     "points": [
+      "The breakthrough: cooperative conflict behaviour tends to elicit favourable responses, while competitive behaviour perpetuates itself and can turn destructive. The idea is old (e.g. Jesus telling his disciple to put away his sword).",
+      "Morton Deutsch first studied it academically in 'A theory of cooperation and competition' (1949) and The Resolution of Conflict (1973). His 'crude law of social relations': a given type of relationship (cooperative or competitive) tends to elicit more of that type.",
+      "This broke with the old belief that cooperation is morally good but politically naive, as in Churchill criticising Chamberlain for cooperating with Hitler at Munich in 1938. Game theory showed mathematically that all sides optimise outcomes by cooperating, and was applied to the Cold War arms race. Psychology, such as negative stereotypes and enemy images, explained why parties still compete.",
+      "Fisher and Ury, Getting to Yes (1981): soft positional bargaining yields too much to the stronger side; hard positional bargaining is adversarial and harms the weaker side; principled negotiation focuses on underlying interests. Critics say it treats cooperation as the only value and could serve immoral ends.",
+      "John Burton's needs-based model: basic human needs (food, shelter, safety, identity, love) differ from interests. 'Disputes' involve negotiable interests; 'conflicts' involve non-negotiable ontological needs. Needs-based resolution gives variable-sum (win-win) outcomes, while interest-based gives fixed-sum (win-lose) compromise.",
+      "Burton applied John Dollard's frustration-aggression theory: frustrated needs cause aggression and violence, while unmet interests need not.",
+      "Conflict transformation (Bush and Folger) moves from problem-solving to empowering parties and changing their attitudes and perceptions, because win-win deals leave hostile attitudes that may resurface. Janice Gross Stein: embedded enemy images resist change and keep conflict going.",
+      "Empathy: Marshall Rosenberg's nonviolent communication acknowledges feelings and needs without judgement. In his story from the Deheisha refugee camp, a man who shouted 'Murderer!' ended up inviting him to Ramadan dinner. Limits: empathy depends on interaction and doesn't reach ingrained behaviour from parenting and socialisation.",
+      "The models go progressively deeper: cooperative (communication tactics), interest-based (interests behind positions), needs-based (basic needs), transformative (perceptions and feelings from frustrated needs), and Salla's 'conflict transmutation', which uses principles from alchemy to transform deeply held feelings.",
+      "Violent conflict as a problem: fatalistic thinking sees violence as inevitable, parties as intransigent and issues as intractable. The problem-solving view (Mitchell and Banks) says parties create the problem through incompatible goals and hard stances: 'The parties make the problem, they can unmake it.'"
+     ],
+     "terms": [
+      [
+       "Cooperative conflict behaviour",
+       "Behaviour that elicits cooperation from others"
+      ],
+      [
+       "Needs vs interests",
+       "Non-negotiable basic needs versus negotiable interests (Burton)"
+      ],
+      [
+       "Conflict transformation",
+       "Changing parties' attitudes and perceptions"
+      ],
+      [
+       "Empathy",
+       "Acknowledging feelings and needs without judgement (Rosenberg)"
+      ]
+     ],
+     "tip": "Match each scholar to his idea (Salla, Deutsch, Fisher and Ury, Burton, Dollard, Stein, Rosenberg, Mitchell and Banks) and know the order of the models from shallow to deep."
+    },
+    {
+     "title": "Unit 2: Meaning, Causes and Types of Conflict",
+     "overview": "Conflict has no single accepted definition, and no single cause. But all conflicts share an incompatibility between two or more parties. The unit defines conflict, groups its causes and describes eight types.",
+     "points": [
+      "General definition: non-compatibility or disagreement between actors (individuals, groups, organisations, nations) over interests, values, beliefs, emotions, goals, space, positions or scarce resources.",
+      "Fink (1968): a situation where social entities are linked by at least one antagonistic psychological relation (incompatible goals, mutually exclusive interests, hostility) or antagonistic interaction.",
+      "Mack and Snyder's features: at least two parties with contact and visibility; mutually exclusive values based on resource or position scarcity; behaviour to destroy, injure or thwart, where one gains only at the other's expense; mutually opposed actions; and attempts to acquire or exercise power.",
+      "Conflict is also a struggle or clash of opposing forces or ideas, felt as shock, betrayal, confusion, anger and uncertainty. Scholars favour multidisciplinary or generalist approaches, since no single discipline explains it.",
+      "Causes include communication failure, value and goal differences, lack of cooperation, disputes over responsibility and authority, rule breaking, personality clashes, poor performance and competition for resources. They group into communication (semantic difficulties; 'noise', both physical and distorted signals), organisational structure (more interdependence means more communication problems and shared scarce resources) and personal variables (personality types, differing values, e.g. Mr A buying a car instead of repaying Mr B).",
+      "Relationship conflicts come from misperceptions, stereotypes, poor communication and repeated negative behaviour. Manage them by letting each side express its view and feelings for acknowledgement.",
+      "Data conflicts come from missing, wrong or differently interpreted information, and usually have 'data solutions'. Interest conflicts come from perceived competition where one side's needs must be sacrificed, over substantive, procedural or psychological issues, and are best solved by integrating interests.",
+      "Structural conflicts come from external forces (resources, authority, geography, time, organisational change). Value conflicts come from incompatible belief systems, but only when one side forces its values or claims exclusivity. Don't try to change values in short mediations.",
+      "Pseudo conflict is a perceived conflict when there is none (listen mindfully, check perceptions). Ego conflict: we feel rejected when others disagree (apologise, take responsibility). Simple conflict: an acknowledged difference of opinion (compromise on minor issues, collaborate on major ones)."
+     ],
+     "terms": [
+      [
+       "Conflict",
+       "Incompatibility between parties over interests, values, goals or resources"
+      ],
+      [
+       "Data conflict",
+       "Conflict from missing or misread information"
+      ],
+      [
+       "Structural conflict",
+       "Conflict from external constraints"
+      ],
+      [
+       "Pseudo conflict",
+       "Perceived conflict where none exists"
+      ]
+     ],
+     "tip": "Learn the eight types with their causes and solutions, and the three cause categories (communication, organisational, personal)."
+    },
+    {
+     "title": "Unit 3: Conflict Handling Styles",
+     "overview": "Conflict is inevitable at home and at work, so we need ways to handle it. There is no 'one-size-fits-all' style. People who can use all the styles, and choose the right one for each situation, resolve conflict best.",
+     "points": [
+      "Five core styles: accommodate (I lose, you win); avoid (I lose, you lose, the conflict stays unresolved); compromise (we both win and both lose); compete (I win, you lose); collaborate (I win, you win).",
+      "Psychology: conflicts come from approach (moving toward something pleasant) and avoidance (resisting the unpleasant). This gives approach-approach (two desirable but incompatible goals), approach-avoidance (wanting and not wanting) and avoidance-avoidance (two unpleasant options).",
+      "Duffy Robbins's causes: poor communication and understanding, unclear authority, conflicts of interest, disagreement on issues, generational and theological differences, 'majoring in minors', environment and lack of relationships.",
+      "Myths: (1) conflict is never positive; in fact it can be a learning experience. (2) Personalities clash; in fact behaviours conflict, not personalities. (3) Conflict always means anger; in fact many emotions appear.",
+      "Leas and Kittlaus (Church Fights): intrapersonal, interpersonal and substantive conflict. Robbins's four levels of substantive conflict: facts or data (easiest, share information); processes or methods (compromise is realistic); goals or purpose (needs patience and skill); values (deepest, almost impossible). Surface levels often hide deeper ones.",
+      "McSwain and Treadwell's five styles: the problem solver presses for negotiation (best when goals are shared and the problem is miscommunication); the super helper or 'Messiah' helps others but is passive in his or her own conflicts (avoid this); the power broker puts solutions over relationships; the facilitator adapts to reach compromise (good when differences are emotional); the fearful loser runs from conflict, which causes hostility.",
+      "Speed Leas's six styles: persuading (use when trust is high); compelling (force or authority, used rarely, e.g. when rights are violated or all else fails); avoiding (avoidance, ignoring, fleeing, accommodation); collaborating (joint problem-solving, needs time and moderate trust); negotiating ('sorta-win/sorta-lose' bargaining when something can be divided and power is equal); supporting (empowering the person who has the conflict).",
+      "The goals-versus-relationships model: withdrawing (gives up both); forcing (goals high, relationship low, win at all costs); smoothing (relationship high, goals low); compromising (moderate on both); confronting (both high, seeks solutions satisfying everyone and resolving all tension).",
+      "Handling has two dimensions: prevention (good management and quality relationships) and management (treat conflict as an opportunity for growth, not an enemy)."
+     ],
+     "terms": [
+      [
+       "Accommodate",
+       "I lose, you win"
+      ],
+      [
+       "Collaborate",
+       "I win, you win"
+      ],
+      [
+       "Approach-avoidance",
+       "Wanting and not wanting the same thing"
+      ],
+      [
+       "Smoothing",
+       "Giving up goals to preserve a relationship"
+      ]
+     ],
+     "tip": "Expect matching questions on win/lose labels, the four levels of conflict and which style suits which situation."
+    },
+    {
+     "title": "Unit 4: The Conflict Resolution Process",
+     "overview": "Resolving conflict is painstaking and must be done carefully so as not to make it worse. Parties first reflect on past conflicts and styles, then clarify goals, reconcile differences and resolve the conflict through orderly steps.",
+     "points": [
+      "Preparation: ask the parties about recent disagreements (issues, who was involved, how they were handled, what worked) to see their conflict styles.",
+      "Clarify goals: parties usually share goals (a mutually agreeable, beneficial outcome and better future communication). Discourage bargaining over positions; remind them of shared goals first, then discuss differences.",
+      "Reconcile differences: (1) go to the person in private, with humility, willing to listen and forgive; (2) if that fails, return with one or two witnesses to establish the facts and arbitrate; (3) if they still refuse, take it to the organisation, which may expel them.",
+      "Parties may choose to avoid, maintain, escalate or reduce conflict, and some don't want resolution. Leaders should be careful about intervening, since they may be pushed to take sides, decide quickly or keep communication open. If they do intervene, they should restate positions often and refer the parties for more help if needed.",
+      "The four-step negotiation method: (1) separate the people from the problem (respect, no name-calling; partners in a side-by-side search); (2) focus on issues, not positions; (3) brainstorm options without judging, then evaluate them; (4) insist on objective criteria agreed beforehand (coin toss, judge, appraiser).",
+      "Willimon (early stages): get as much information as possible (much conflict comes from misinformation); buy time (delay as creative avoidance); assess the individuals and their motives; take the emotional temperature (humour can lower anger).",
+      "Diffusing public conflict: inform the whole group of the facts, learn the conflict's history, link the parties with people who can help, and delay action until management has been tried. Solving the problem: weigh facts, feelings and opinions; list options with their consequences; prioritise them; de-personalise the options; build consensus on the best one."
+     ],
+     "terms": [
+      [
+       "Positional bargaining",
+       "Arguing fixed positions rather than interests"
+      ],
+      [
+       "Objective criteria",
+       "Agreed fair standards for deciding outcomes"
+      ],
+      [
+       "Creative avoidance",
+       "Using delay to gain time to act wisely"
+      ]
+     ],
+     "tip": "Know the four-step method in order, the three steps for reconciling differences, and Willimon's four early-stage guidelines."
+    }
+   ]
+  },
+  {
+   "title": "Module 2: Escalation, Peacemaking, IR Conflict, Analysis and Anger",
+   "intro": "This module explains how conflicts escalate and de-escalate, what major scholars say about negotiation, mediation and adjudication, the social-psychological and religious sides of international conflict, methods for analysing conflict, and how to manage anger.",
+   "units": [
+    {
+     "title": "Unit 1: Conflict Escalation",
+     "overview": "Escalation is dangerous because conflicts can spiral out of control. Understanding how they escalate, and where they can be turned around, helps limit or prevent violence.",
+     "points": [
+      "Security dilemma: each side tries to pre-empt the other's aggression. With poor information, defensive actions look offensive, so leaders match or exceed each other and the cycle spins out of control (Posen). Kriesberg blames the logic of contentious interaction.",
+      "Why escalation is dangerous: conflicts get out of control; fewer alternatives remain; violence becomes an option; victory or defeat replaces common solutions; the conflict becomes personal; emotions take over; and destruction becomes the goal.",
+      "Friedrich Glasl's nine stages: (1) calcification, where standpoints harden but parties still think talks can help; (2) debate, with polarisation and black-and-white thinking; (3) action, where 'talking no longer helps', facts are created on the ground and empathy fades; (4) images and coalitions, with rumours, stereotypes and a search for supporters; (5) loss of face, with open aggression to humiliate the opponent.",
+      "(6) threat as a strategy, with threats, counter-threats and ultimatums; (7) limited attempts to overthrow the opponent, who is no longer seen as a person, so slight damage to oneself counts as victory; (8) dissipation, aiming to destroy the hostile system; (9) together into the abyss, total confrontation, accepting one's own destruction.",
+      "Constructive handling means matching each escalation stage with de-escalation options and keeping a realistic view of events.",
+      "Classroom 'conflict staircase': a minor cause, then accusation, defence or counter-accusation, verbal argument, then physical conflict. Escalators make the problem worse: fear, pressure, weapons, pride, tone of voice, facial expressions, drugs, alcohol, peers, self-esteem, bad communication, body language, proximity.",
+      "De-escalators lower the conflict at any step: compromise, letting the other person speak, relaxing, seeing the other's point of view, respect, and not telling them they're 'wrong'. Role plays (e.g. a cafeteria seat dispute) show how adding escalators changes the dynamics."
+     ],
+     "terms": [
+      [
+       "Security dilemma",
+       "Mutual pre-emption spiral driven by fear"
+      ],
+      [
+       "Escalator",
+       "Anything that intensifies a conflict"
+      ],
+      [
+       "De-escalator",
+       "Anything that reduces a conflict"
+      ]
+     ],
+     "tip": "Memorise Glasl's nine stages in order. Expect 'which stage is described' questions."
+    },
+    {
+     "title": "Unit 2: Perspectives and Approaches to Peacemaking",
+     "overview": "Good decisions in conflict need knowledge of how negotiation, mediation and adjudication work. Three scholars, Druckman, Bercovitch and Bilder, summarise these approaches.",
+     "points": [
+      "Daniel Druckman ('Negotiating in the International Context') names four frameworks: game and decision theory (puzzle-solving, the Prisoner's Dilemma, decisions under uncertainty); bargaining (when and why concessions are made); organisational (managing complex communication among many parties); and international relations (diplomatic politics, with emphasis on pre-negotiation).",
+      "Combined, they show negotiation proceeds in stages with turning points. Negotiators can suffer boundary role conflict, caught between advocating for constituents and reaching agreement. Framing (how parties see the conflict) matters, and 'non-negotiable' values affect bargaining.",
+      "Druckman's advice for practitioner-relevant research: include variables policymakers control, avoid overly abstract concepts, and seek conditional generalisations. Content analysis, decision analysis and computer support tools help.",
+      "Jacob Bercovitch: mediation can be studied and taught. It is conflict management in which parties accept help from an outsider (individual, group, organisation or state) to change perceptions or behaviour without force or law. The rate is about 60% (45-82%), and he calls it 'the closest thing we have to an effective technique' for 21st-century conflict.",
+      "When to mediate: protracted conflicts at an impasse where parties will compromise. Mediators' motives include humanitarian concern, influence and national interest. Parties' motives include limiting escalation, influencing the opponent, having a scapegoat, or getting a guarantor.",
+      "Strategies: communication (contact, messages, trust, information); formulation (setting, agenda, timing, proposals); manipulation (keeping parties talking, changing costs and benefits). Mediators may be individuals (scholars, Quakers), small impartial states (Sweden), powerful states, or organisations (UN, NGOs).",
+      "Effective mediation needs motivated parties, a ripe conflict (a hurting stalemate, after they've tried and failed alone) and an appropriate mediator (intelligent, tactful, able to draft proposals, with humour and knowledge; high rank and directive strategies help). Evaluation uses subjective criteria (satisfaction, fairness, relationship) and objective ones (less violence, agreement, durable settlement).",
+      "Richard Bilder on adjudication: referral to an impartial tribunal for a binding decision under international law. States are bound only by consent. Arbitration uses ad hoc tribunals (usually three: one chosen by each side plus a neutral, always an odd number) and gives parties the most control, but needs agreement on everything. Courts are permanent and available, but parties fear losing publicly.",
+      "The ICJ (UN Charter, 1945) has 15 judges on nine-year terms and special chambers of five. It applies treaties, custom and general principles, has no criminal jurisdiction, gives UN advisory opinions, binds only the parties (no precedent), and the Security Council may enforce its rulings. The ICC has jurisdiction over certain crimes.",
+      "Adjudication's pros: final, upholds the rule of law, impartial and authoritative, 'depoliticises' issues. Cons: risk of losing, possible bias, unpredictability, imposed narrow legal outcomes that freeze the dispute and miss win-win options. Best for minor emotional border disputes, technical disputes or buying time. Bilder's six reforms include specialised courts, more compromissory clauses in treaties, more bodies able to seek advisory opinions, access for non-state actors, user-friendly courts and wider compulsory jurisdiction."
+     ],
+     "terms": [
+      [
+       "Boundary role conflict",
+       "Negotiator torn between constituents and the deal"
+      ],
+      [
+       "Hurting stalemate",
+       "Deadlock that makes negotiation attractive"
+      ],
+      [
+       "Adjudication",
+       "Binding decision by an impartial tribunal"
+      ],
+      [
+       "Arbitration",
+       "Ad hoc tribunal chosen by the parties"
+      ]
+     ],
+     "tip": "Match the scholar to the topic: Druckman (negotiation frameworks), Bercovitch (mediation, 60%, three strategies, three factors) and Bilder (adjudication, the ICJ facts)."
+    },
+    {
+     "title": "Unit 3: Conflict in International Relations",
+     "overview": "International conflict has social, psychological and religious dimensions. Kelman explains the psychology of escalation, Fisher describes Interactive Conflict Resolution, and Sampson shows how religion builds peace.",
+     "points": [
+      "Kelman's four theses: (1) conflict is driven by collective fears and needs (identity, security, survival), not just rational interest, and existential fear blocks concessions; (2) it is inter-societal, not only between states, since extremists block and moderates enable resolution; (3) it involves mutual influence, where responsiveness and positive incentives work better than threats; (4) it is self-perpetuating, with escalation creating biases that fuel more escalation.",
+      "Normative processes: existential fear justifies violence in 'self-defence'; leaders mobilise group loyalty so conciliation looks disloyal; decision-makers fear being ousted by hardliners and fall into groupthink; negotiators are pushed toward zero-sum views; and some people develop vested interests in the conflict.",
+      "Perceptual processes: self-centred views and mirror images (we are good and defensive, they are evil and aggressive, and each assumes the other knows this). Selective exposure, perception and recall protect these images. Social psychology offers new insights but not a complete theory.",
+      "Ronald Fisher's ICR: problem-solving discussions between unofficial representatives of groups in protracted conflict, facilitated by a skilled third party. The goals are deep understanding, recognition, respect, sustainable solutions and a better relationship. It is used before, alongside or after official talks.",
+      "ICR history: Burton (mid-1960s) with Malaysia, Singapore and Indonesia, leading to the 1966 Manila Peace Agreement; workshops on Cyprus, Northern Ireland and the Horn of Africa; Kelman's 30+ Israeli-Palestinian workshops (action research); Edward Azar on the Falklands/Malvinas, Lebanon and Sri Lanka. Theory includes Burton's 'controlled communication' and basic human needs, Mitchell's subjective approach, Azar's pre-negotiation model, Saunders's relational model, and McDonald and Diamond's multitrack diplomacy.",
+      "ICR challenges: research is the weakest link (mostly case studies) while practice is the strongest. It needs to transfer gains to official processes, rigorous evaluation, more training, reliable funding, institutional support and professionalisation.",
+      "Cynthia Sampson on religion: religions have national and international networks, ethical visions, popular trust and moral authority, and long-term presence. As Lederach notes, spiritual and relational well-being lies at the heart of modern conflict. Adam Curle (Quaker) stresses a balance of power and empowering the weak; John Paul Lederach (Mennonite) stresses transforming destructive conflict into constructive relationships.",
+      "Sampson's four roles: advocates (empower the disenfranchised; activists and truth-tellers are subsets); intermediaries (fact-finding, good offices, mediation, e.g. church leaders in Sudan in 1972 and again after 1983, and the Jain monk Acharya Sushil Kumar at the Golden Temple in Punjab); observers (a physical presence to deter violence, e.g. Zambian churches monitoring the 1991 elections); and educators (training in nonviolence, e.g. the Gandhi Peace Foundation; Northern Ireland ecumenical communities; Mozambique's Christian Council).",
+      "Key religious peacebuilders: the Catholic Church, Quakers, Mennonites, Moral Re-Armament, engaged Buddhists and the Nairobi Peace Initiative. In South Africa more than 20 religious actors opposed apartheid; Dutch Reformed dissenters were defrocked; Archbishop Desmond Tutu won the Nobel Peace Prize; and churches and mosques became the only safe meeting places."
+     ],
+     "terms": [
+      [
+       "Groupthink",
+       "Avoiding dissent to keep group consensus"
+      ],
+      [
+       "Mirror images",
+       "Each side sees itself as good, the other as evil"
+      ],
+      [
+       "ICR",
+       "Unofficial, facilitated problem-solving between conflicting groups"
+      ],
+      [
+       "Hurting stalemate",
+       "Mutually painful deadlock"
+      ]
+     ],
+     "tip": "Know Kelman's four theses and two process types, ICR's definition and first use (Burton, 1966 Manila), and Sampson's four roles with examples."
+    },
+    {
+     "title": "Unit 4: Methods of Conflict Analysis, Progression and Attitude",
+     "overview": "To handle a conflict constructively you must first understand it: its dynamics, the parties' behaviour, interests and needs. No single correct method exists; the right tool depends on the situation.",
+     "points": [
+      "Grammes and Tandler's levels of reality: documentary evidence (speeches, minutes, pamphlets); media evidence (news reports, commentaries, letters); reflective evidence (analyses, studies); didactic evidence (school books, teaching materials).",
+      "Analysis means interpreting, appraising and evaluating information, not just collecting it. Communication (verbal, symbolic, non-verbal) is key, and we can only grasp what we have words for.",
+      "Methods covering the whole conflict: initial mapping; systematic questioning (Ulrike Wasmuth's analytical raster, the Media Peace Centre raster); circular questions and changes of perspective; mapping or visualising conflicts. Methods for individual aspects: frozen pictures, energy field analysis, recognising and stating one's own position, and 'me in conflict', a picture of oneself.",
+      "Conflict progression: most theories show orderly stages from peace through escalation, de-escalation and termination, but real conflicts rarely follow a set path. Kriesberg and Thorson's two-dimensional Conflict Progression Cycle runs from emergence and manifestation to escalation, de-escalation, termination and an outcome that can start a new cycle.",
+      "I. William Zartman's Ripe Moment Theory: intervention rarely succeeds except at a mutually hurting stalemate, when violence is deadlocked and parties see negotiation as better than fighting and an 'impending catastrophe'.",
+      "Donald Rothchild's five phases, each with problems for third parties to target using coercive and non-coercive incentives: potential conflict, gestation, triggering and escalation, post-conflict, and military/security. Michael Lund (Preventing Violent Conflicts): 'The Life History of a Conflict' matches strategies to the intensity and stage of a conflict.",
+      "Conflict attitude (Richard W. Scholl): an attitude is a mental predisposition to act, evaluating something with some degree of favour or disfavour. Attitudes toward concepts are values. Four components: cognitions (beliefs, expectations, perceptions); affect (feelings such as fear, liking or anger); behavioural intentions (goals and expected responses); evaluation (the central component, the degree of goodness or badness, often stored in memory without the reasons).",
+      "Implications for groups: a group's stage of development affects cohesiveness, conformity and production; interventions must suit the stage; diagnosing the stage matters. Groups, like relationships, need work and support, and management must allocate time and resources to the group process."
+     ],
+     "terms": [
+      [
+       "Ripe moment",
+       "Point of mutually hurting stalemate when intervention can succeed"
+      ],
+      [
+       "Attitude",
+       "Predisposition to act, evaluating something favourably or not"
+      ],
+      [
+       "Evaluation",
+       "Central attitude component: judged goodness or badness"
+      ]
+     ],
+     "tip": "Know Zartman (ripe moment), Rothchild (five phases), Lund (life history), Kriesberg and Thorson (progression cycle) and Scholl's four attitude components."
+    },
+    {
+     "title": "Unit 5: Anger Management",
+     "overview": "Anger is a normal, usually healthy emotion, but out of control it damages work, relationships and health. Managing anger is vital for resolving conflict.",
+     "points": [
+      "Susan Kramer: anger invades our natural peacefulness, raises blood pressure and is a response to frustration. A suggested meditation: count breaths (1-2 in, 3-4 out) for a minute, then think how to resolve the situation for everyone's good, and journal it.",
+      "Charles Spielberger: anger is 'an emotional state that varies in intensity from mild irritation to intense fury and rage', with rising heart rate, blood pressure, adrenaline and noradrenaline. It can be caused by external events (a person, a traffic jam) or internal ones (worry, memories).",
+      "The instinctive response is aggression, an adaptive survival response to threat, but laws, norms and common sense limit it.",
+      "Three approaches: expressing (assertively, not aggressively, which is the healthiest: clear needs, respect for self and others); suppressing (holding it in and redirecting it; turned inward it can cause hypertension and depression, or passive-aggressive and cynical, hostile behaviour); calming (controlling internal responses and lowering heart rate). When none works, someone gets hurt.",
+      "Anger management aims to reduce emotional feelings and physical arousal. You can't remove what angers you, but you can control your reactions.",
+      "Jerry Deffenbacher: some people are more 'hotheaded', with low tolerance for frustration. Causes: genetic or physiological (irritable from birth), sociocultural (we aren't taught to handle anger) and family background (disruptive, chaotic families). 'Letting it all hang out' is a dangerous myth, since venting escalates anger.",
+      "Strategies: relaxation (deep diaphragm breathing, a calm word like 'relax', imagery, slow yoga); cognitive restructuring (replace dramatic thoughts with rational ones, avoid 'never' and 'always', use logic, turn demands into desires); problem solving (focus on facing the problem, plan, don't punish yourself); better communication (slow down, listen to the hurt underneath, don't get defensive).",
+      "More strategies: humour (picture names literally, imagine yourself as a 'god' getting your way; avoid harsh sarcasm); changing your environment (personal time, like the mother's 15 quiet minutes; better timing; avoidance, like shutting the messy room's door; alternatives, like a new commute route); counselling if anger is out of control; and assertiveness training (useful but often aimed at passive people).",
+      "Anger is the most poorly handled emotion. Suppressed anger may underlie anxiety and depression, and cause high blood pressure, heart problems, headaches, skin and digestive problems. Coping steps (Williams): keep a 'hostility log', acknowledge the problem, seek support, use deep breathing and positive self-talk, put yourself in others' shoes, laugh at yourself, and forgive.",
+      "Q and A: anger can be at oneself or others. The most productive way is to take it to the source (or tell a friend or counsellor if it's at yourself). 'Sandbagging' means bottling it up, avoiding the person and being sarcastic. Signs of hidden anger: short temper, honking, poor concentration, headaches. Choose the right time and place. Trust yourself most. Steps: notice the agitation, locate the source, then express it; their response is their responsibility."
+     ],
+     "terms": [
+      [
+       "Assertive",
+       "Stating needs firmly but respectfully"
+      ],
+      [
+       "Passive-aggressive",
+       "Getting back at people indirectly"
+      ],
+      [
+       "Cognitive restructuring",
+       "Replacing exaggerated thoughts with rational ones"
+      ],
+      [
+       "Sandbagging",
+       "Bottling up anger and avoiding the person"
+      ]
+     ],
+     "tip": "Know Spielberger's definition, the three approaches (express, suppress, calm), why venting is a myth, and the strategies (relaxation, cognitive restructuring, problem solving, communication, humour, environment)."
+    }
+   ]
+  },
+  {
+   "title": "Module 3: Mind Control, Mapping, Groups and Decision-Making",
+   "intro": "This module examines what mind control really is (and isn't), how governments and stories illustrate it, how to map a conflict, how groups form and develop, and the approaches and styles of decision-making that support conflict resolution.",
+   "units": [
+    {
+     "title": "Unit 1: Technique of Mind Control",
+     "overview": "Mind control (brainwashing) is the successful control of another person's thoughts and actions without their consent, so that they give up basic beliefs and accept contrasting ideas. The word is used loosely, so the unit separates what mind control is from what it isn't.",
+     "points": [
+      "Misconceptions: people wrongly call parenting, self-improvement, advertising, seduction, drugging, cult recruiting, the Stockholm syndrome (kidnap victims sympathising with captors), abusive relationships, subliminal messages, and electronic or hypnotic programming 'mind control'.",
+      "Narrowing the term: exclude anything a person freely chooses, like self-discipline or clinics. Exclude force and fear too, since inquisitions don't capture minds and extorted beliefs vanish once the threat lifts.",
+      "Disabling isn't controlling: drugging someone or disorienting them with a frequency generator removes control but doesn't take it over. Better names are behaviour modification, thought disruption, brain disabling, mind-coercion and electronic harassment. Neuroscience is too crude for real mind control.",
+      "What's left: cult and New Age recruiters, controlling husbands, the Stockholm syndrome, Chinese 'brainwashing' of American POWs in Korea, and 'zombies' (dismissed as fraud or drugs).",
+      "Battered women: victims of fear, violence, dependency and bad choices, not mind control. Unless she is mentally ill, the abuser exploits the situation but doesn't create it.",
+      "Recruiters: they don't kidnap or torture. Many recruits are willing members, and odd beliefs aren't proof of mind control. They target vulnerable people, or make people vulnerable. Cults seek strong, intelligent, idealistic people and the rich, and use love, isolation from family, fear and guilt.",
+      "The test: mind control requires depriving someone of free will through an irresistible causal agent. Irrational acts (giving away property, suicide, attacks) may still be free choices, or the result of insanity.",
+      "Kidnappers and inquisitors: not every captive loves their captor. Korea: only 22 of about 4,500 (0.5%) American POWs defected (Sutherland, 1979). The myth came from Edward Hunter's 'Brainwashing in Red China', and was spread by those wanting to inspire hatred of communism.",
+      "Fiction ('The Manchurian Candidate', 'The Control of Candy Jones') fuels myths of hypnosis, drugs and implants. Strictly defined, mind control exists only in fantasy for now. The unit says its positive uses in conflict resolution should be explored once misconceptions are cleared."
+     ],
+     "terms": [
+      [
+       "Mind control",
+       "Controlling another's thoughts and actions without consent"
+      ],
+      [
+       "Stockholm syndrome",
+       "Captive sympathising with captor's ideology"
+      ],
+      [
+       "Free will",
+       "Capacity to choose, which mind control must override"
+      ]
+     ],
+     "tip": "Know the strict definition, why force, drugs and free choice are excluded, and the Korea statistic (22 of 4,500)."
+    },
+    {
+     "title": "Unit 2: The Government and Mind Control",
+     "overview": "The unit looks at claims about government mind control and subliminal advertising, then tells the 'mind control story' of a boy whose changed viewpoint made him a super salesman.",
+     "points": [
+      "Claims: there is a belief that the US government (military, CIA) uses brain-disrupting devices such as lasers, infrasound, electromagnetic pulses and microwaves. Agencies have experimented on humans with and without consent (Scheflin, 1978). But disrupting or disabling isn't controlling.",
+      "Implausible claims: radio waves or microwaves 'transmitting voices' to people. Waves pass through us constantly, but we need receivers like radios and TVs to translate them. Believers in CIA implants resemble people who believe in alien abduction (cf. John Mack) and complain that therapists won't take them seriously.",
+      "Subliminal advertising is a lesser myth. Evidence for hidden messages like 'do not steal' working is anecdotal and unscientific.",
+      "The story: 13-year-old Shawn sold curb-number painting for $1. After 1.5 hours he had made $6 from about 50-60 calls, about 10%, but felt crushed by 'rejection', which he took to mean people didn't like him.",
+      "His father Roger, a salesman, offered a 'spell': drawing a five-pointed star in the air, he said 45 of every 50 people would say no and the next 5 would buy, and told Shawn to keep score.",
+      "Result: each 'no' became progress toward the five buyers. Shawn's enthusiasm and courage raised his sales. He asked to keep working, later made $200 a week, hired two friends, and had to be persuaded back to school.",
+      "The lesson: like a placebo, belief changed his viewpoint from negative (hate) to positive (love). The unit says you can apply 'self mind control' to drop self-limiting beliefs ('I think, therefore I am'), and mind control is psychology-based."
+     ],
+     "terms": [
+      [
+       "Subliminal message",
+       "Hidden message below conscious awareness"
+      ],
+      [
+       "Placebo effect",
+       "Change caused by belief rather than real treatment"
+      ],
+      [
+       "Viewpoint",
+       "How one interprets events (negative or positive)"
+      ]
+     ],
+     "tip": "Know the story's numbers (13 years old, $1 service, 60 calls for $6 = 10%, 45 no then 5 yes, $200 a week) and the placebo lesson."
+    },
+    {
+     "title": "Unit 3: Conflict Mapping",
+     "overview": "Don't intervene in a conflict without understanding it. Conflict mapping systematically determines a conflict's scope: its parties, issues and context, its processes, and the options for managing it.",
+     "points": [
+      "Paul Wehr: emerging conflict creates confusion, unpredictability and emotion, which lead to unwise, costly decisions. How a conflict emerges largely decides how costly it will be, so clear understanding is vital. Theorists differ: Boulding gives general principles, Deutsch is micro-analytical, Blalock does both.",
+      "Start with history and setting (physical and organisational). Conflicts can be nested, e.g. a department conflict shaped by a wider president-faculty conflict.",
+      "Parties: primary (opposed, fighting, with a direct stake); secondary (indirect stake, often allies); third parties (mediators, peacekeepers).",
+      "Causes and consequences blend, since hostility can be the result of one phase and the cause of the next. Causes include incompatible goals and interests (the most basic), identity defence, cultural and language differences, values, factual disagreement (easiest to resolve), conflict as an end in itself, and low capacity for cooperative resolution.",
+      "Goals versus interests: goals or positions are stated demands; interests are true needs such as security, recognition, respect and justice (Burton, 1990). Mapping helps parties tell them apart and bring them together.",
+      "Dynamics: conflict is always changing. Coleman's runaway responses (escalation, polarisation) are reinforced by stereotypes and mirror images. Functions: conflicts serve purposes, e.g. a tenure dispute gave minority faculty visibility, solidarity and alliances. Regulation potential: internal limits (wish to keep the relationship), external limits (law, higher authority) and possible third parties.",
+      "Using the map: each party alone, jointly, or a mediator interviewing parties, drafting, revising and presenting a joint map as a first cooperative step. Examples: Chufrin and Saunders's Dartmouth Conferences (US-USSR track-two workshops, 'mapping the relationship together'); Estrada-Hollenbeck on narratives and forgiveness; Chester Crocker on intervention needing good information; Saunders on pre-negotiation and circum-negotiation.",
+      "Strategic options and costing: analyse similar past conflicts, identify all current and hidden potential parties, understand the historical context, recognise linked disputes, and use assisted scoping by outside consultants or mediators."
+     ],
+     "terms": [
+      [
+       "Conflict mapping",
+       "Systematically charting a conflict's parties, issues and context"
+      ],
+      [
+       "Primary/secondary/third parties",
+       "Direct, indirect and intervening actors"
+      ],
+      [
+       "Goals vs interests",
+       "Stated positions versus underlying needs"
+      ]
+     ],
+     "tip": "Know the three types of party, goals versus interests, the elements of a map (parties, causes, beliefs, goals and interests, dynamics, functions, regulation potential) and the strategic-option steps."
+    },
+    {
+     "title": "Unit 4: Group Conflict Formation",
+     "overview": "Groups are a basic unit of work, yet the group process is poorly managed. Gerald M. Blair (University of Edinburgh) explains how groups develop and how to speed that up, joking that ever since Cain 'there has been trouble with groups'.",
+     "points": [
+      "Two separate issues in group work: the task (getting the job done) and the process (how the group works as a unit, not a 'loose rabble'). Managing the process multiplies the group's value, so the group should manage it as a resource.",
+      "A group process means cooperation, coordination and shared procedures and norms, not just people in one room. Autocracy or factions can prevent it.",
+      "Why groups: they combine talents for innovative solutions to unfamiliar problems; use the workforce more fully; act as self-managing units able to take delegated responsibility; and involvement improves motivation and brings implementers' knowledge (e.g. Japanese car workers' right to stop the line). Individuals achieve beyond their own potential, with higher self-esteem and lower stress.",
+      "Development stages: forming (polite, dull, guarded, deferring to emerging leaders); storming (factions, clashes, leaders attacked, little communication); norming (cooperation, people listen, methods are established); performing (free, frank exchange and strong mutual support). Performance dips during storming, then rises above the starting level.",
+      "Skills: managerial (meetings, budgets, planning, goals, monitoring) and interpersonal (manners, managing difficult members). A trained 'group facilitator' helps, but only briefly; every member should eventually facilitate.",
+      "Accelerating development: keep the focus on the group and the task; clarify the task (with 8 members at 0.8 understanding each, only 0.17 chance all aim at the same task) and record a visible mission statement; draw out 'the mouse' (quiet member); ask 'the loud-mouth' to summarise; keep a written record of decisions.",
+      "More tips: neutral, task-focused negative feedback with a positive suggestion; praise good work; explore failure without blame and delegate the fix to whoever erred; for deadlock, swap viewpoints, find common ground, limit debate time, toss a coin if the issue isn't critical; signpost progress; avoid single solutions (generate options, monitor, review); active communication, where both speaker and listener take responsibility, perhaps by summarising.",
+      "As a conflict becomes defined, allies, adversaries and goals become clearer. Managing group processes well is an untapped resource for handling conflict."
+     ],
+     "terms": [
+      [
+       "Group process",
+       "How members function together as a unit"
+      ],
+      [
+       "Forming/storming/norming/performing",
+       "Four stages of group development"
+      ],
+      [
+       "Facilitator",
+       "Person guiding the group's process"
+      ]
+     ],
+     "tip": "Memorise the four stages in order with their features, and Blair's tips (the mouse, the loud-mouth, written record, feedback, failure, deadlock)."
+    },
+    {
+     "title": "Unit 5: Approaches to Decision-Making",
+     "overview": "In conflict resolution, decisions must be taken carefully. This unit covers how attitudes shape choices, team decision-making approaches, factors influencing decisions, and practical decision models.",
+     "points": [
+      "Choice approaches (example: choosing between three job candidates). Cognitive: rank by weighted attributes against criteria, a utility function, suited to a strong Thinking style. Affective: rank by how each candidate makes you feel, including how they affirm your self-concept. Evaluation: rank by stored overall favourability, without the original reasons. Mixed models: cognitive/affective types prefer the thinking ranking; affective/cognitive types prefer the feeling ranking when the two conflict.",
+      "Team decision approaches, which need transparency: consensus (everyone supports it even if they disagree; for important decisions when there's time); majority vote (over 50%; quick, for minor issues, but weak commitment); minority or subcommittee (a sub-group with authority; for complex or routine matters, but may weaken commitment).",
+      "More team approaches: expert (a designated expert decides; for technical issues, though agreeing on the expert is hard and members may feel excluded); authority with discussion (the leader decides after hearing the team; when accountable, holding private information, or in a hurry, but may feel tokenistic); authority without discussion (for simple, expert or urgent decisions, but low commitment).",
+      "Transparency: choose the approach before the discussion. Teams can accept any method if they know it in advance, but not 'consensus' that turns into a leader's decision. Identify decision types, assign an approach to each, use it routinely, and agree in advance for unusual decisions.",
+      "Factors influencing decisions: information (research options, gain experience); decision-making experience (confidence from past successes); personal factors (family and friends, values, interests, abilities, e.g. a student teacher choosing teaching for family time).",
+      "Styles: no single right style. For important or complex decisions, use a planned style balancing logic and intuition. For minor or rushed decisions, other styles (emotion, others' influence, fate) may do.",
+      "Models: the pros and cons list (write the decision as if made, list pros and cons, research uncertain outcomes, ask others; note that some outcomes weigh more than others, so don't just count them); an analytical worksheet comparing up to three options by values; and an imaginative visualisation exercise for intuitive deciders."
+     ],
+     "terms": [
+      [
+       "Consensus",
+       "Decision all will support even if they disagree"
+      ],
+      [
+       "Majority vote",
+       "Decision by more than 50% of votes"
+      ],
+      [
+       "Expert decision",
+       "Decision delegated to a subject expert"
+      ],
+      [
+       "Planned style",
+       "Deliberate, balanced approach for important decisions"
+      ]
+     ],
+     "tip": "Know the cognitive, affective and evaluation approaches, and each team approach with when to use it and its drawback. Transparency is the key."
+    }
+   ]
+  },
+  {
+   "title": "Module 4: Persuasion, Preparedness, Trust and Peace from Below",
+   "intro": "This module covers how attitudes are changed through persuasion, how to prepare mentally and emotionally (including school crisis teams), how to build trust, and how indigenous African approaches build peace 'from below'.",
+   "units": [
+    {
+     "title": "Unit 1: Attitude Change and Persuasion",
+     "overview": "Mediators and negotiators must influence decisions through writing and speaking, which means understanding how attitudes form and change and how to analyse an audience.",
+     "points": [
+      "An attitude is a psychological tendency expressing like or dislike for an entity, formed by evaluation through the ABC model (affect, behavioural change, cognition). The attitude-behaviour link depends on specificity, relevance, personality, social constraints and timing: a positive attitude to blood donation doesn't guarantee donating.",
+      "Persuasion is a source trying to change a target's attitude. Factors: the source (expertise, trustworthiness, attractiveness); the message (presenting both sides can help); the target (higher self-esteem means harder to persuade, plus mood and mindset); and cognition (the central route evaluates the data; the peripheral route relies on the source).",
+      "To influence decisions, influence criteria, alternatives or cause-and-effect beliefs. People want consistency. Inconsistency creates cognitive dissonance, so the persuader creates dissonance between the new and the old belief. The target then either changes the belief or discredits the communicator, depending on credibility.",
+      "Credibility means expertise (credentials and experience, best set out by whoever introduces the speaker, since self-promotion can backfire) and trustworthiness (deeds, trusted sources, self-interest). Arguing for your own interest gets low trust; neutrality gets moderate trust; arguing against your own interest gets high trust.",
+      "Planning a presentation: be clear on what you want to influence and set objectives. Understand the audience's criteria, alternatives, problem definition and likely resistance: value conflict ('saving money isn't important to me') or theory conflict ('I don't see how this saves money').",
+      "Audience analysis: present attitudes (cognitive or affective roots, strength, interests behind positions); motivation (instrumental, interpersonal, personal standards, or group goals); cognitive style (extravert or introvert; intuitive or sensing, which decides inductive or deductive and figurative or literal; thinking or feeling, which decides cognitive or affective; judging or perceiving, which decides openness); and stage of change.",
+      "Speaker analysis and strategy: build credibility and audience identification, choose evidence, make the requested action clear, and choose a cognitive, affective or mixed approach.",
+      "Categorisation: categories are mental representations, broad or narrow, formed effortlessly and unconsciously. Models: exemplar (remembered specific examples); prototype (an averaged representation); classical or rule (necessary and jointly sufficient properties); mixed (people use all three).",
+      "Attitudes attach to categories. A change agent can change the category's attitude (hard) or use differentiation: move the object to a better category or create a subcategory."
+     ],
+     "terms": [
+      [
+       "Attitude",
+       "Tendency to like or dislike an entity"
+      ],
+      [
+       "Cognitive dissonance",
+       "Discomfort from inconsistent beliefs or actions"
+      ],
+      [
+       "Credibility",
+       "Expertise plus trustworthiness"
+      ],
+      [
+       "Differentiation",
+       "Moving an object out of a negatively viewed category"
+      ]
+     ],
+     "tip": "Know the four persuasion factors, central versus peripheral routes, the three trust scenarios, and the four categorisation models."
+    },
+    {
+     "title": "Unit 2: Mental and Emotional Preparedness",
+     "overview": "Emotional reactions to disasters and traumatic events are normal. Preparedness means knowing those reactions, coping in healthy ways, organising crisis teams (in schools, for example) and conditioning mind and body for stress.",
+     "points": [
+      "Normal reactions: feeling helpless, frustrated or angry, anxious, overwhelmed, or unable to concentrate. Disasters can bring back earlier trauma (e.g. 9/11). Most people are resilient with information, time and support. Seek help if reactions last too long, get worse or interfere with daily life.",
+      "Healthy coping: talk with family, friends and community when ready; support each other; look after your physical health (rest, exercise, good food, deep breathing, enjoyable activities); appreciate joy; keep medical appointments.",
+      "School crises: schools run efficiently normally, but in a crisis staff and students are personally affected, making it hard to respond while keeping a long-range view, so planning is essential.",
+      "Team crisis categories: death of a student, staff or community member affecting many; major environmental crisis (flood, fire); threats to physical safety (e.g. a bus accident even without injuries); threats to emotional well-being (hate graffiti, bomb threats). Small, private cases go to counsellors or student assistance teams.",
+      "The plan covers team membership and roles, service protocols, notification protocols, and special guidelines for large disasters or crimes, in three areas: safety and security, dissemination of information, and support services. No one plan fits all, so adapt it.",
+      "Three organisations: a school-based crisis intervention team (most direct services); a district-level team (district office, school team reps, police, fire, mental health; sets policy, trains, links agencies, backs schools); and a regional resource group (district reps and community professionals; shares experience, oversees resources, advocates services). Example: the National Center for Children Exposed to Violence with the East, New, North and West Haven districts of Connecticut from 1991.",
+      "Tim Birmingham: real stress can't be duplicated, but understanding it gives some control. Steps: knowledge, experiencing, understanding, mental skills conditioning, and physical training and conditioning.",
+      "Knowledge of stress chemistry: endorphins reduce pain perception like morphine; adrenal hormones (cortisol is the key fight-or-flight hormone) raise metabolism, blood pressure, mental activity, muscle blood flow and heart rate; the fight-or-flight reaction releases epinephrine and norepinephrine for strength and alertness.",
+      "Then experience stress through scenario training, understand your own response as normal, condition the mind (breathing, relaxation, imagery, like exercise for the mind), and train the body, since physical fitness builds self-belief and survival ability."
+     ],
+     "terms": [
+      [
+       "Fight or flight",
+       "Sudden stress response preparing to fight or flee"
+      ],
+      [
+       "Cortisol",
+       "Key stress hormone from the adrenal glands"
+      ],
+      [
+       "Crisis intervention team",
+       "Group organised to respond to crises"
+      ]
+     ],
+     "tip": "Know the normal reactions, the four school crisis categories, the three-level team model, and Birmingham's steps (knowledge first)."
+    },
+    {
+     "title": "Unit 3: Building Trust",
+     "overview": "Trust is essential to conflict resolution: without it, little works. The unit defines trust, explains why people struggle to trust, and gives traits and exercises for building it.",
+     "points": [
+      "Trust means sharing feelings with confidence that others won't exploit them; believing confidences will be kept; letting down your 'strong mask'; assuming others won't hurt you for mistakes; feeling the bond is secure; mutual respect and growth; the 'glue or cement' of relationships; and making yourself vulnerable to fair treatment.",
+      "Formal definitions: a shared belief in each other for a common purpose; the willingness of a trustor to rely on a trustee, expecting reciprocity regardless of the ability to monitor or control them. It is built through integrity and relationships.",
+      "Why people struggle to trust: abuse or neglect; being put down for feelings or beliefs; past hurt; belittling relationships; unresolved grief; bitter divorce; unpredictable, volatile homes; pain caused by another; low self-esteem; repeated victimisation.",
+      "Distrustful beliefs: 'I refuse to be hurt again', 'no one is to be trusted', 'you always get hurt by the ones you love', 'everyone is out to get me', 'there's no such thing as a healthy relationship'.",
+      "Traits that build trust: hope in the goodness of mankind; faith in the fairness of life (the 'boomerang belief'); belief in a higher power, letting go of over-responsibility; a healing environment with forgiveness; reduced competition and jealousy; self-disclosure of negative self-scripts; taking the risk to be open; becoming vulnerable; letting go of fear (of rejection, failure, intimacy); self-acceptance.",
+      "Exercises: letter writing (list reasons for distrust, blocking feelings, what you will and won't do, then send, save or destroy it); the trust walk (90 minutes, 30-minute turns blindfolded, guided by clear words only, holding the guide's arm).",
+      "Assessing trust: the 'emotional bank account' of goodwill. Credibility is intellectual; trust is visceral. Builders: sharing information, being open to influence, not abusing others' vulnerability, fairness, keeping promises, and consistency (we trust strangers only after a consistent pattern).",
+      "Trust as competitive advantage: valuable, rare, costly to imitate (causally ambiguous and socially complex) and non-substitutable. Managers: keep promises, never ask others to do what you wouldn't, show respect and loyalty.",
+      "Manager-employee trust rests on the trustee's ability (skills to influence outcomes), benevolence (intent to do good for the trustor) and integrity (acceptable principles, plus a reputation for honesty and fairness)."
+     ],
+     "terms": [
+      [
+       "Trust",
+       "Willingness to rely on another, expecting reciprocity"
+      ],
+      [
+       "Boomerang belief",
+       "What you give out comes back to you"
+      ],
+      [
+       "Ability/benevolence/integrity",
+       "Three bases of perceived trustworthiness"
+      ]
+     ],
+     "tip": "Know the reasons for distrust, the ten trust-building traits, the two exercises, and 'credibility is intellectual, trust is visceral'."
+    },
+    {
+     "title": "Unit 4: Building and Transforming Peace from Below",
+     "overview": "Peace doesn't have to come only from governments. Josiah Osamba (Egerton University, Kenya), studying pastoral communities in the borderlands of Eastern Africa, argues that indigenous approaches build peace from below, and critiques the western legal framework.",
+     "points": [
+      "Context: raids among pastoralists are age-old, but the last two decades have brought unprecedented violence and anarchy. Governments using security forces fail because they treat symptoms, not root causes. The study looks for traditional customs that can promote peace.",
+      "Definitions: pastoralism is herding livestock extensively, sometimes with farming (Turkana, Pokot, Samburu, Somali and Boran of Kenya; Toposa and Merille of Ethiopia and Sudan; Karamojong of Uganda). Rustling or raids are armed attacks to steal livestock, not to take territory (Markakis). Conflict is a dispute where the threat of violence is introduced (Amoo). Conflict resolution means ending a conflict by removing its underlying causes (Burton and Dukes).",
+      "The thesis: marginalising African indigenous conflict-resolution practices contributes to today's violence.",
+      "Theories of ethnic conflict: a natural urge for self-realisation, identity and supremacy; or a quest for denied identity, made worse when cultural values are at stake.",
+      "Culture matters (Burton and Dukes, Kozan, Bryne and Irvin). Burton: culture is a 'satisfier', and indigenous societies preferred rituals for cooperative problem-solving over power bargaining. Lederach and others agree. Indigenous cultures saw conflict as communal, owned by society; the western approach stresses individual ownership and is often win-lose. Grassroots peacemaking involves ordinary people, since they are the main actors.",
+      "Pastoral systems depend on climate and environment and are now under severe stress. Ethnicity plays a part as groups compete for resources, and pastoralists clash with each other and with farmers.",
+      "Traditional limits: Salih notes conflicts followed predictable patterns with pressure for truce, and killing was limited by the weapons used and costly livestock compensation. Fukui and Turton: social organisation can heighten or lessen conflict, and raiding differs from European pitched battles. Mazrui plays down the raid/war distinction, stressing the warrior tradition.",
+      "Three traditional aims of raiding: socio-economic (without livestock you can't take part in society); competition for grazing and water; survival (restocking after losses, or insurance against calamity). Transhumance created rivalry, and Dyson-Hudson calls aggressive confrontation part of pastoral strategy.",
+      "Pre-colonial societies used migration to manage conflict and calamity, kept mostly friendly relations including intermarriage, and elders (gerontocracy) regulated raids. Colonial fixed borders ignored seasonal needs, limited access to pasture and water, and increased conflict. Today conflicts are larger and cause misery, poverty and insecurity."
+     ],
+     "terms": [
+      [
+       "Pastoralism",
+       "Livelihood based on extensive livestock herding"
+      ],
+      [
+       "Rustling/raid",
+       "Armed livestock theft"
+      ],
+      [
+       "Peace from below",
+       "Grassroots, community-led peacebuilding"
+      ],
+      [
+       "Transhumance",
+       "Seasonal movement of herds"
+      ]
+     ],
+     "tip": "Know Osamba's argument, the definitions with their authors, the three aims of traditional raiding, and how colonial borders worsened conflict."
+    },
+    {
+     "title": "Unit 5: Conflict Resolution: An Indigenous Approach",
+     "overview": "Drawing on Osamba's research in East Africa, this unit shows how indigenous communities resolved conflict through elders, rituals and whole-community reconciliation, how this is breaking down, and what lessons apply today.",
+     "points": [
+      "Anthropology sees war as universal but culturally specific, ranging from arranged duels inflicting non-fatal injury to rare 'mother of all wars' battles, all controlled by social norms. Cattle raiding is only one aspect.",
+      "Economy, lineage and ritual built solidarity. Neighbouring clans might arrange a feud between age-sets, and a third group would step in as arbiter if it turned bloody.",
+      "Elders (the senior generation) were political and spiritual leaders. They initiated warriors, settled disputes, sanctioned raids and allocated grazing. They gave everyone a hearing and had authority to judge and suggest settlements, though without coercive power. Reconciliation restored relationships among people and with God and the spirits, a holistic, community-wide process (Kiplagat).",
+      "Cross-cutting ties (kinship, marriage, friendship, cattle loans) divided loyalties and pushed for quick settlement. Luo proverb: 'kinship is strengthened through friendship'. Gordon and Gordon: cross-cutting ties and fear of feud maintain social order. War came only after reconciliation failed. Afterwards, parties met before a neutral arbitrator, and treaties were sealed with sacred oaths.",
+      "Turkana peace conference: the whole community gathered to restore relationships in an open-ended, 'carnival' atmosphere of stories, songs, dance and proverbs, invoking God and spirits.",
+      "Luo-Maasai ritual: the whole community met at the border; warriors laid spears on a barrier of branches; a dog was slain, halved and its blood sprinkled along the border; mothers exchanged and suckled the other side's babies; warriors exchanged spears; elders prayed and cursed anyone who broke the peace. This created 'blood brotherhood' and made renewed fighting almost impossible.",
+      "Community as the setting for resolution (William Ury): wounds heal within community unity, interests within community interest, rights within community norms, and power within community power. Elders' settlements reflected custom, virtue and fairness, so flouting them defied the moral order. Malan: aim for genuine reconciliation and restitution. Lederach: reconciliation is a focus and a locus where truth and forgiveness are joined.",
+      "Breakdown today: westernisation weakens respect for elders; raids now serve individual accumulation, not community survival; the market economy created 'cattle warlords'; raids are commercialised and internationalised, using sophisticated firearms; violence verges on ethnocide, sparing neither women nor children.",
+      "Women were excluded from councils (supposedly because they couldn't keep secrets) but had parallel courts and authorities. As major victims of conflict, they should now have a bigger role in peacemaking.",
+      "Lessons: foster peace and mutual respect through elders and age-sets; treat conflict as communal and holistic, with a spiritual dimension; heal through public reconciliation; there is no 'private dispute' (Mbiti: 'I am because we are'); a war ethic protected women, children and the old; use dialogue, mediation and consensus; revitalise customary law, which has 'passed the test of time'; and seek justice-based reconciliation, or revenge becomes normal (e.g. Somalia)."
+     ],
+     "terms": [
+      [
+       "Council of elders",
+       "Traditional body that arbitrated disputes"
+      ],
+      [
+       "Blood brotherhood",
+       "Ritual bond making renewed fighting unthinkable"
+      ],
+      [
+       "Cross-cutting ties",
+       "Links across groups that push for peace"
+      ],
+      [
+       "Customary law",
+       "Traditional rules that adapt and endure"
+      ]
+     ],
+     "tip": "Know the elders' role, the Turkana and Luo-Maasai rituals, why modern raiding is more violent, and Mbiti's 'I am because we are'."
+    }
+   ]
+  },
+  {
+   "title": "Module 5: African Approaches and Mediation",
+   "intro": "This module contrasts western and African approaches to conflict resolution through case studies from Kenya, Uganda, Rwanda and Tanzania, sets out recommendations and African-feminist peace education, and then explains mediation in depth: its styles, multi-track diplomacy, and the mediator's job and steps.",
+   "units": [
+    {
+     "title": "Unit 1: Differences between Western and African Approaches",
+     "overview": "Conflict is universal, but how it is understood and resolved differs by culture. Western theory treats conflict as between individuals and assumes it can be fully resolved; African traditions treat it as communal and stress elders, healing and reconciliation.",
+     "points": [
+      "Western assumptions: in North American and Northern European contexts, conflict arises between individuals acting as free agents pursuing their own interests, and is seen as a natural part of social life. The key western assumption is that conflict can and should be fully resolved. Many cultures, including African and Arab-Islamic ones, think many conflicts are intractable, moving through phases of escalation and calm.",
+      "US scholars: conflict arises from different interpretations of data, issues, values, interests and relationships, or from unmet human needs. It has positive sides (a catharsis for tension, redefining relationships, easing settlement) as well as negative ones.",
+      "Research on Uganda, Kenya, Tanzania and Rwanda's Banyarwanda shows a culture of amicable resolution through elders, traditional leaders, healing and reconciliation.",
+      "Kenya, Maasai and Pokot (Dr Somjee Sultan, Peace Museums Kenya): Nilotic groups in conflict for over a decade. Reconciliation is a series of rituals, not one peace accord. Osotua (Maasai for peace, 'a gift out of relationship') is also the umbilical cord, cut reluctantly with three mock cuts because relationships are sacred.",
+      "More symbols: grass stops fighting among the Maasai (one womb, one mother), and to the Kalenjin it means pasture, milk and life. The Pokot Leketio pregnancy belt symbolises peace, and Pichio means both peace and beauty. Mount Kenya ('Ol Donyio Keri') is a mountain of peace and beauty, whose glaciers and valleys mean harmony amid difference: 'In disorder, there is order.' 150 ornament types follow six aesthetic systems. Oloip is the shade of a tree where peace talks happen after weapons are dropped; for grave matters like murder, they meet under a dead tree.",
+      "Uganda (Freda Nkuttu): the Acholi of Gulu and Kitgum are among Uganda's greatest peace lovers. Mato-oput is a detailed reconciliation: elders hear and cross-examine parties to find root causes and guilt, then an animal is sacrificed and the blood sprinkled, leading to harmony. The Karamojong raid cattle to replace lost herds or complete bride price, perform atonement ceremonies afterwards, and resolve disputes through elders who hear each person in turn. Government should engage those elders.",
+      "Rwanda (Dr Ephraim Kamuhangire): Agacaca, from 'urucaca' grass, is grassroots dialogue under custom and tradition. Resolve conflicts early within the family or clan, because outsiders may misread or inflame them.",
+      "Tanzania (A.M. Hokororo): the Wamakua, Wamwera, Wamakonde and Wayao crossed the River Ruvuma after Shaka Zulu's incursions. They believe God comes first and the Mahoka (spirits of the dead) second, both able to punish. Conflicts with God and the Mahoka are handled by accepting offence, fasting and ritual. Elders settle disputes over boundaries or children, and parties sip from a calabash of water promising to abide by the decision. Taboos also guide behaviour.",
+      "Workshop questions covered traditional media (song, dance, drama), government acceptance, African views of human nature compared with the western 'man is evil', African counselling, constructive conflict, the role of food and brew, women's role, fit with modern law, and fit with Christian beliefs.",
+      "Key issues: traditional methods are indispensable; they bring total reconciliation and healing; they raise self-esteem; youth have lost respect for elders, so the youth should be sensitised; poverty sidelines elders; the methods are not primitive. Significant players: religious leaders, police and armed forces, policy makers and law makers, youth (especially rustlers) and the community."
+     ],
+     "terms": [
+      [
+       "Osotua",
+       "Maasai peace: a gift out of relationship"
+      ],
+      [
+       "Mato-oput",
+       "Acholi reconciliation ceremony"
+      ],
+      [
+       "Agacaca",
+       "Banyarwanda grassroots dialogue mechanism"
+      ],
+      [
+       "Mahoka",
+       "Spirits of the dead (Tanzanian tribes)"
+      ]
+     ],
+     "tip": "Match each symbol or ceremony to its people: Osotua, grass and oloip (Maasai), Leketio and Pichio (Pokot), Mato-oput (Acholi), Agacaca (Banyarwanda), Mahoka and the calabash (Tanzania)."
+    },
+    {
+     "title": "Unit 2: Recommendations on African Traditional Methods",
+     "overview": "The workshop made recommendations for reviving African traditional methods, and Alison Lazarus shows where African and feminist ways of knowing meet to offer new methods for peace education.",
+     "points": [
+      "Recommendations: incorporate traditional approaches into the legal system to restore confidence; research and record elders' knowledge before it dies with them; use authentic African arts (music, dance, song, folklore) for peacebuilding; add positive traditional approaches to school curricula and restore ethics in schools; lobby for these methods, which are simple, flexible, easy and inexpensive; educate youth about traditional methods and the importance of elders.",
+      "Alison Lazarus (University of Natal, Durban), 'African and Feminist Approaches to Peace Education: Meeting on the Margins', is exchanged between the Conflict Prevention Newsletter and ACCORD's Conflict Trends magazine.",
+      "Both perspectives challenge realpolitik's world of states, people and systems in constant competition. Betty Reardon's 'intentionally imaging peace' articulates steps and policies to realise a vision, through transition scenarios or 'histories of the future'.",
+      "Feminist epistemology is openly value-laden and reflexive, makes no false claim to objectivity, and starts from subjectivity, recognising the researcher as a subject. It favours a familial or kinship model of conflict resolution seeking fairness and reconciliation, not victory or retribution.",
+      "Knowledge forms in dialogue between people and, for eco-feminists, with nature, which needs intuition as well as reason and an ethic of deep caring born of interdependence.",
+      "Ptika Ntuli: African philosophy stresses interconnectedness and simultaneous states of being, ending western dualism (he uses quantum physics, such as wave-particle duality, as an analogy). Resolution must meet the needs of the other and of nature. The hyena totem ('Sompisi', father of the hyena) shows the human-nature link. The movements meet in eco-feminism, which defends the planet, challenges militarisation and believes in non-violent change (e.g. Third World women opposing nuclear dumping, dams and logging).",
+      "Methods: interactive small groups, role plays, simulations, reflection, interfaith meditation, team building, art workshops, body sculpture, song, storytelling, journals, drum circles, ritual, music, dance and healing processes. Values such as sharing, respect, affirmation, tolerance and connection become both aim and process.",
+      "Belenky et al.: educators help women by stressing connection over separation, understanding over assessment, and collaboration over debate, building on first-hand experience (e.g. the stone ritual, where stories are listened to, not debated). For women, confirmation and community are prerequisites of development, not its results.",
+      "The challenge is bringing these 'heart and spirit' methods (intuition, visioning) into male-dominated peacekeeping and international negotiation, so men learn in new ways."
+     ],
+     "terms": [
+      [
+       "Realpolitik",
+       "View of the world as constant competition for power"
+      ],
+      [
+       "Intentionally imaging peace",
+       "Planning concrete steps toward a vision of peace"
+      ],
+      [
+       "Epistemology",
+       "Theory of how we know"
+      ],
+      [
+       "Eco-feminism",
+       "Feminism stressing human-nature interconnection"
+      ]
+     ],
+     "tip": "Know the six recommendations, Lazarus's argument, Reardon's 'imaging peace', and how feminist epistemology differs from realpolitik."
+    },
+    {
+     "title": "Unit 3: Facilitative Mediation Process",
+     "overview": "Mediation is now an established informal way to settle disputes. This unit defines it, compares it with other processes, explains the three styles and the debate around them, introduces multi-track diplomacy, and covers workplace mediation.",
+     "points": [
+      "Definition: an informal, voluntary, confidential process in which a trained dispute resolver facilitates understanding, communication and negotiation, helping parties reach their own resolution. In litigation, parties' lawyers assist them.",
+      "How it differs. From negotiation: parties hand over the process, not the dispute. From arbitration: the mediator makes no decision. From case evaluation: no valuation of claims and no penalty if it fails. From litigation: quicker, cheaper, private, and the parties craft their own solution rather than having one imposed.",
+      "Built on voluntariness, privacy, confidentiality, economy, promptness, informality, control of dates, lack of risk, no fear of appeal, a chance to tell the whole story without rules of evidence, and a high likelihood the agreement is kept.",
+      "Problem-solving approach: learn each other's interests and BATNAs (Best Alternative To a Negotiated Agreement), brainstorm options, and shape a solution meeting interests and objective standards, without sacrificing clients' interests.",
+      "Zena Zumeta's three styles. Facilitative (the only style in the 1960s and 70s): the mediator structures the process, asks questions, validates views, seeks interests and helps analyse options, but gives no recommendations. Mostly joint sessions, with parties more influential than lawyers. It grew in volunteer community centres where mediators needn't be subject experts.",
+      "Evaluative: modelled on judges' settlement conferences. It points out weaknesses, predicts court outcomes, may recommend, focuses on legal rights rather than needs, and arose in court-mandated mediation with lawyers choosing a mediator assumed to have legal or subject expertise.",
+      "Transformative (Folger and Bush, The Promise of Mediation, 1994): based on empowerment and recognition. Parties and relationships may be transformed, parties meet together and set the process, and it echoes early facilitative ideals of changing society.",
+      "Pros and cons: facilitative and transformative empower parties but may take long, fail to agree, and not protect the weaker side. Transformative supporters say the others pressure clients. Evaluative supporters say clients want fair answers, and critics say lawyers choose it from familiarity. Facilitative is widely accepted; evaluative is called coercive and heavy-handed; transformative too idealistic.",
+      "Standards vary: Illinois requires attention to children's best interests; Florida (1997) bars mediators from offering unqualified information or predicting court outcomes; Michigan (August 2000) lets courts order facilitative but not evaluative processes. Imperati and Riskin see a continuum from least to most interventionist; Folger and Bush see distinct styles. Mediators should disclose their style.",
+      "Multi-track diplomacy: the Treaty of Portsmouth (Russia and Japan) mixed formal talks with local social events. Joseph Montville coined 'Track Two' in 1981 (unofficial contact), versus Track One (government). In 1991 Louise Diamond and John McDonald coined multi-track diplomacy with nine tracks: government, business, private citizens, educators, peace activists, religion, funders, media and coordination. Unofficial contacts build trust and humanise the 'enemy' before formal talks.",
+      "Jocelyn Wurzburg (Memphis): employment relations are complex (contracts, unions, at-will employment except breach or unlawful discrimination). Mediation is quicker, cheaper, gives parties control, may save the job, avoids publicity and keeps rights. Suitable disputes include management, departmental, labour, termination, hours, wages, conditions, discrimination and especially sexual harassment, where confidentiality matters and not everyone has to be fired."
+     ],
+     "terms": [
+      [
+       "Mediation",
+       "Voluntary, confidential, facilitated negotiation"
+      ],
+      [
+       "BATNA",
+       "Best Alternative To a Negotiated Agreement"
+      ],
+      [
+       "Evaluative mediation",
+       "Mediator assesses case merits and predicts outcomes"
+      ],
+      [
+       "Multi-track diplomacy",
+       "Nine tracks of official and unofficial peacemaking"
+      ]
+     ],
+     "tip": "Know how mediation differs from negotiation, arbitration and litigation; the three styles with their origins; Montville (Track Two, 1981); and Diamond and McDonald's nine tracks."
+    },
+    {
+     "title": "Unit 4: The Mediator's Job",
+     "overview": "This practical unit explains what mediation achieves, the mediator's role, and Diana Santa Maria and Marc A. Greg's seven steps to effective mediation.",
+     "points": [
+      "Mediation uses negotiation to reach a mutually agreed, legally enforceable contract that the mediator doesn't impose. It follows a win-win model, closer to settlement talks than arbitration, and serves family, business and employment conflicts too, which are often about personality and miscommunication rather than law.",
+      "Cheaper and faster: it focuses on solutions immediately, with no lengthy discovery, no evidence objections (hearsay etc.), no appeal, no filing or expert fees, and shared mediator fees. Years in court can become days.",
+      "Confidential at two levels: the process itself, and private sessions with the mediator. Flexible about who attends (consultants, accountants, lawyers), all bound by confidentiality.",
+      "The parties decide the outcome, which is why it satisfies. The mediator is an expert facilitator, negotiator and listener who breaks communication deadlocks, uncovers needs, and 'translates' so neither side feels attacked. If there's no agreement, there is little downside, since failing mediations end quickly. It is appropriate at any stage, even proactively, through mediation clauses.",
+      "Santa Maria and Greg: mediation is a neutral, non-adversarial facilitation where the parties hold authority, mixing 'show-and-tell and poker'. Even if it fails, it reveals the opponent's style and trial issues. Ask to be excused if settlement is clearly impossible.",
+      "Step 1, choose a mediator carefully, as carefully as jurors. The four personality types are directors (want quick results; a director mediator with director parties gives a fast but possibly premature deal), influencers (social, popular; good at keeping directors talking), steady types (patient, fact-focused; good with influencer parties) and compliant types (detail- and rule-focused; act as messengers between directors and influencers).",
+      "Step 2, prepare and know the client's bottom line: prepare as for trial, confirm the bottom line and be ready to walk away unless new information changes it, brief the client (attire, attitude, arrive 2-3 hours early), give realistic odds, and make counteroffers without regard to how long it has taken. Step 3, negotiate at an advantageous time and place: avoid odd hours and clashing events, arrive early, bring key documents and working visual aids.",
+      "Step 4, share information strategically: drive home your strengths, address weaknesses, perhaps use a short video, but don't over-disclose and keep some information for later. Step 5, prepare the mediator: a confidential written overview (work product) delivered just before, with future losses and insurance limits. Mediators must be impartial (Florida has qualification and disciplinary rules), and caucus statements stay confidential.",
+      "Step 6, use the mediator as a messenger for delicate or non-negotiable points, to avoid triggering the other side's non-negotiables. Let the mediator understand gradually and let the process run, since you may be undervaluing the case. Step 7, seal the deal in writing: a clear agreement signed by all parties and counsel, with payment timelines and release terms, drafted by one person with everyone's input."
+     ],
+     "terms": [
+      [
+       "Caucus",
+       "Private meeting between the mediator and one party"
+      ],
+      [
+       "Bottom line",
+       "Least acceptable outcome for a client"
+      ],
+      [
+       "Work product",
+       "Lawyer's confidential case preparation"
+      ]
+     ],
+     "tip": "Memorise the seven steps in order and the four personality types with their mediator matches."
+    }
+   ]
+  },
+  {
+   "title": "Module 6: Conflict and Social Change; Practical Challenges",
+   "intro": "The final module shows that conflict can be a deliberate strategy for social change, and how to manage it constructively. It then looks at practical workplace challenges, especially bullying, and the principles for building a constructive conflict culture.",
+   "units": [
+    {
+     "title": "Unit 1: Understanding Conflict as a Strategy in Social Change",
+     "overview": "Conflict isn't only negative. It can be used deliberately to change society when reason fails, and it can even heal. Understanding how groups use it helps us handle it when it arises.",
+     "points": [
+      "Conflict as a strategy is an attempt to coerce power after understanding and reason fail. Groups may instigate conflict to gain recognition and draw attention, so that those higher in the power structure address their issues.",
+      "Saul Alinsky organised communities to 'establish a creative tension within the establishment' (Robinson and Clifford, 1974). Tactics range from non-violent protest (boycotts, sit-ins) to violence.",
+      "Community development professionals are divided. Steuart (1974): conflict is a major driver of change and may even be worth stimulating. Schaller: there are benefits, but risks too: non-violence can turn violent, results can be unexpected, and the wrong 'enemy' may be targeted. Conflict has sometimes damaged communities and sometimes brought real progress.",
+      "Managing conflict: Robinson and Clifford advise managing it toward constructive action, since it can seldom be fully resolved. Parker (1974): unmanaged conflict brings delays, disinterest, inaction and breakdown, with members withdrawing.",
+      "Boulding (1962): conflicts end by avoidance (often intensifies hostility, so choose it only after recognising the conflict and examining alternatives), conquest (eliminating other views, rarely suitable for communities) or procedural resolution (reconciliation, compromise or award, usually best). 'The biggest problem... is catching conflicts young.'",
+      "Managed risks produce stronger, more cohesive groups, while ignoring or fighting opponents weakens them. Compromise adjusts territories, values, goals or policies, e.g. reaching an agreed goal by new means like a bond issue.",
+      "Steps: (1) recognise and acknowledge the conflict (is it about values, goals, means or territory; how do parties behave; are they using a conflict strategy; how were similar conflicts resolved?); (2) analyse the situation; (3) facilitate communication (open discussion, accurate feedback, listening, free expression, facts, objectivity, issues not people, face-saving tact).",
+      "(4) Negotiate: labour-dispute techniques help (Schilit). Nierenberg (1968): negotiating happens whenever people exchange ideas to change relationships. Turn divergent interests into common desires and stress agreement. (5) Make adjustments, reinforce and confirm. (6) Live with conflict, since some parties won't compromise or capitulate.",
+      "The Western middle-class anti-conflict, consensus orientation makes leaders find conflict embarrassing, which helps those using conflict strategies. Seeing conflict as a possible healer gives a balanced view."
+     ],
+     "terms": [
+      [
+       "Conflict strategy",
+       "Deliberately using conflict to force change"
+      ],
+      [
+       "Creative tension",
+       "Alinsky's pressure on the establishment"
+      ],
+      [
+       "Procedural resolution",
+       "Ending conflict through reconciliation, compromise or award"
+      ]
+     ],
+     "tip": "Know Alinsky, Boulding's three methods with 'catch conflicts young', and the six management steps in order."
+    },
+    {
+     "title": "Unit 2: Practical Insights and Challenges to Conflict Resolution",
+     "overview": "Workplace conflict ranges from simple clashes of needs to destructive dysfunctions such as bullying. A constructive conflict culture rests on three principles and practical systems.",
+     "points": [
+      "Hadyn Olsen: conflict sources run from opposing needs, goals and values (easy to manage through communication and negotiation) to human dysfunctions such as prejudice, misplaced aggression and power plays (hard, damaging people and productivity). One study: 30-50% of work stress comes from harmful relationships.",
+      "Bullying: the original disagreement often becomes 'virtually irrelevant' once the bullying cycle starts. Some bullying is psycho-pathological, deeply ingrained and needing long-term treatment. It is little recognised in New Zealand, though adult bullying is as common and more complex than in schools. Griffith University: one in four affected, up to 80% in some workplaces.",
+      "Andrea Needham (Taranaki HR consultant) studies subtle management-level bullying: impossible deadlines, isolation, then poor appraisals, which make organisations toxic and costly.",
+      "Raynor and Hoel's five forms: threats to professional status (belittling, humiliation, accusations of low effort); threats to personal standing (name-calling, insults, teasing); isolation (blocking training and opportunities); overwork (undue pressure, impossible deadlines); destabilisation (no credit, meaningless tasks, removed responsibility, shifting goalposts). Bullying at the top sets the culture.",
+      "Scale: the ILO estimates bullying is four times more common than sexual harassment. In New Zealand, one in three women and one in six men are sexually harassed. The State Services Commission (April 2002) called bullying significant and growing; it isn't covered by Human Rights law, so employers must manage it, with Health and Safety amendments adding duties.",
+      "Costs: Learning Organisations value conflict for continuous improvement, while conflict-avoidant workplaces breed destructive conflict. Griffith estimated bullying costs Australia $13-36 billion a year through absenteeism, turnover, stress illness, time on complaints (30-50% of a manager's time goes on conflict), low morale, poor communication, sabotage and litigation (e.g. $250,000 to a Whangamata policeman). One bullying manager's department had four times the turnover, and turnover costs 50-150% of salary.",
+      "Principle 1, a positive conflict mentality, supported from the top: value diverse opinions and treat conflict as an improvement tool, with safeguards. Principle 2, open communication: real open doors where managers welcome ideas and complaints. Many managers lack people skills and become avoidant or aggressive, so leadership means inspiring, modelling values and facilitating.",
+      "Principle 3, conflict management systems: most firms handle customer complaints well but not staff complaints, which staff see as biased or unsafe. Levi-Strauss leads with conflict training for all, special training for managers (responsible for 80% of bullying), contact persons, in-house mediators and neutral mediation. The National Bank of Canada cut disputes 50%, legal costs 85% and dispute calls 55%. A 1998 survey of 100 US HR executives: 86% had written policies, 63% trained managers, 57% had grievance procedures.",
+      "Practical steps: values upholding dignity, diversity and openness; a leadership model with people and facilitation skills; regular communication and conflict training; a harassment prevention programme protecting complainants; contact people linked to an Employee Assistance Programme; external mediation for formal complaints; train contact people in mediation (if schools use peer mediation, why not workplaces?). Alvin Toffler: the real weakness is the lack of conflict resolution methods 'other than litigation and guns'."
+     ],
+     "terms": [
+      [
+       "Workplace bullying",
+       "Repeated harmful behaviour at work, often subtle"
+      ],
+      [
+       "Constructive conflict culture",
+       "Organisation that handles conflict as improvement"
+      ],
+      [
+       "Conflict management system",
+       "Policies, training and mediation for handling disputes"
+      ],
+      [
+       "EAP",
+       "Employment Assistance Programme"
+      ]
+     ],
+     "tip": "Know Raynor and Hoel's five forms of bullying, the three principles, and the key figures (one in four, four times sexual harassment, $13-36bn, National Bank of Canada 50/85/55%)."
+    }
+   ]
+  }
+ ]
+}

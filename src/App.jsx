@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { courses, summaries } from "./data/index.js";
+import { EXAM, formatMinutes } from "./data/exam-config.js";
 import Splash, { SITE_NAME } from "./Splash.jsx";
 import { startAmbient, stopAmbient, setAmbientVolume } from "./ambient.js";
 
@@ -130,12 +131,18 @@ export default function App() {
     setPaused(null);
   }
 
+  // Official settings for this course, if configured; otherwise defaults.
+  const exam = EXAM[course];
+  const testSize = Math.min(pool.length, exam ? exam.perTest : level === "mixed" ? MIXED_COUNT : pool.length);
+  const testMinutes = exam ? exam.minutes : minutes;
+
   function start() {
     const questions = prepare(pool);
-    setQuiz(level === "mixed" ? questions.slice(0, MIXED_COUNT) : questions);
+    setMinutes(testMinutes);
+    setQuiz(questions.slice(0, testSize));
     setAnswers({});
     setCurrent(0);
-    setTimeLeft(minutes * 60);
+    setTimeLeft(testMinutes * 60);
     setScreen("quiz");
   }
 
@@ -240,11 +247,18 @@ export default function App() {
               <button key={l} className={`chip ${level === l ? "active" : ""}`} onClick={() => setLevel(l)}>{l}</button>
             ))}
           </div>
+          {exam ? (
+            <div className="exam-info">
+              <span><b>{exam.units}</b> credit units</span>
+              <span><b>{formatMinutes(exam.minutes)}</b> time limit</span>
+            </div>
+          ) : (
           <label>Time limit in minutes (0 = no timer)
             <input type="number" min="0" value={minutes} onChange={(e) => setMinutes(+e.target.value)} />
           </label>
+          )}
           <p className="muted">
-            {level === "mixed" ? Math.min(MIXED_COUNT, pool.length) : pool.length} questions in this test.
+            {testSize} questions in this test.
           </p>
           <div className="nav">
             {notes ? <button onClick={() => { window.scrollTo(0, 0); setScreen("notes"); }}>Read study notes (optional)</button> : <span />}

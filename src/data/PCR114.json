@@ -1,0 +1,3606 @@
+{
+ "code": "PCR114",
+ "title": "Introduction to Conflict Resolution",
+ "questions": [
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Conflict Resolution, Genetics and Alchemy: The Evolution of Conflict Transmutation' (2000)?",
+   "options": [
+    "Michael E. Salla",
+    "Morton Deutsch",
+    "John Burton",
+    "Marshall Rosenberg"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Salla traced the evolution of conflict resolution as a field."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Conflict resolution is described as both:",
+   "options": [
+    "An ancient and a new field of study",
+    "A purely modern invention",
+    "A branch of law only",
+    "A military science"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Ancient because humans always settled conflicts; new as a social science."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote the 1949 article 'A theory of cooperation and competition'?",
+   "options": [
+    "Morton Deutsch",
+    "John Dollard",
+    "Roger Fisher",
+    "John Burton"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: He later wrote The Resolution of Conflict (1973)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Getting to Yes' (1981) was written by:",
+   "options": [
+    "Roger Fisher and William Ury",
+    "Mitchell and Banks",
+    "Mack and Snyder",
+    "Leas and Kittlaus"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It identified soft, hard and principled forms of bargaining."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who pioneered the 'needs-based' approach to conflict resolution?",
+   "options": [
+    "John Burton",
+    "Roger Fisher",
+    "Morton Deutsch",
+    "Janice Gross Stein"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: He distinguished basic needs from interests."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who developed 'nonviolent' or 'empathic' communication?",
+   "options": [
+    "Marshall Rosenberg",
+    "Michael Salla",
+    "John Dollard",
+    "William Ury"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Empathy acknowledges feelings and needs without judgement."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which theorist proposed the frustration-aggression theory that Burton applied?",
+   "options": [
+    "John Dollard",
+    "Morton Deutsch",
+    "Lewis Coser",
+    "Fink"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Frustrated needs lead to aggression."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Conflict is generally defined as the existence of:",
+   "options": [
+    "Non-compatibility or disagreement between two or more actors",
+    "Agreement between parties",
+    "A legal judgement",
+    "A peace treaty"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Over interests, values, beliefs, goals, resources, etc."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Conflicts caused by people lacking or misinterpreting information are:",
+   "options": [
+    "Data conflicts",
+    "Value conflicts",
+    "Structural conflicts",
+    "Ego conflicts"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Most have 'data solutions'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Conflicts caused by forces external to the people in dispute (e.g. resources, geography, time) are:",
+   "options": [
+    "Structural conflicts",
+    "Relationship conflicts",
+    "Data conflicts",
+    "Pseudo conflicts"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Help parties appreciate these external constraints."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A misunderstanding where we perceive a conflict when there is none is a:",
+   "options": [
+    "Pseudo conflict",
+    "Simple conflict",
+    "Ego conflict",
+    "Interest conflict"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: The solution is mindful listening and checking perceptions."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which conflict-handling style is described as 'I win, you win'?",
+   "options": [
+    "Collaborate",
+    "Compromise",
+    "Accommodate",
+    "Compete"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Both parties get a mutually satisfying outcome."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which style is 'I lose, you win'?",
+   "options": [
+    "Accommodate",
+    "Avoid",
+    "Compete",
+    "Collaborate"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: You set aside your needs to meet the other's demands."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which style is 'I lose, you lose'?",
+   "options": [
+    "Avoid",
+    "Compromise",
+    "Accommodate",
+    "Compete"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: The conflict stays unresolved."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The two tendencies psychology books say conflict comes from are:",
+   "options": [
+    "Approach and avoidance",
+    "Love and hate",
+    "Win and lose",
+    "Fight and flight"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: These produce three kinds of conflict."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which is the easiest level of substantive conflict to resolve (Duffy Robbins)?",
+   "options": [
+    "Facts or data",
+    "Values",
+    "Goals or purpose",
+    "Processes or methods"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Give both parties the same information."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the four-step negotiation method, the first step is to:",
+   "options": [
+    "Separate the people from the problem",
+    "Insist on objective criteria",
+    "Think of options",
+    "Focus on positions"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Treat one another with respect and focus on issues."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Salla, the theoretical breakthrough that ushered in modern conflict resolution was the insight that:",
+   "options": [
+    "Cooperative conflict behaviour elicits favourable responses from other parties",
+    "Military force ends all conflict",
+    "Law alone settles disputes",
+    "Competition always wins"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Competitive behaviour perpetuates itself and can turn destructive."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Deutsch's 'crude law of social relations' states that:",
+   "options": [
+    "The processes elicited by a type of relationship (cooperative or competitive) tend to elicit that same type",
+    "Power decides every conflict",
+    "Relations are always competitive",
+    "Conflict cannot be resolved"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Cooperation breeds cooperation; competition breeds competition."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Churchill's criticism of Chamberlain for cooperating with Hitler at Munich (1938) illustrates the ancient belief that:",
+   "options": [
+    "Cooperation with tyrants is politically naive",
+    "Cooperation always works",
+    "War is always avoidable",
+    "Negotiation is illegal"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: WWII became a reminder of that belief."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which mathematical field supported the idea that cooperation optimises outcomes?",
+   "options": [
+    "Game theory",
+    "Calculus",
+    "Statistics",
+    "Geometry"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: During the Cold War it was applied to the nuclear arms race."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Fisher and Ury's third form of conflict behaviour, beyond soft and hard positional bargaining, focuses on:",
+   "options": [
+    "Underlying interests (principled negotiation)",
+    "Military force",
+    "Avoidance",
+    "Legal judgement"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Hard bargaining harms the weak; soft bargaining yields too much."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Burton said 'disputes' involve negotiable interests, while 'conflicts' concern:",
+   "options": [
+    "Non-negotiable ontological human needs",
+    "Money only",
+    "Legal rights only",
+    "Territory only"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Needs-based resolution leads to win-win outcomes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "An interest-based approach to conflict resolution tends to produce:",
+   "options": [
+    "Fixed-sum (win-lose) outcomes with compromise",
+    "Variable-sum outcomes always",
+    "No outcome",
+    "Military victory"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Needs-based approaches produce variable-sum, win-win outcomes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Conflict transformation is concerned primarily with:",
+   "options": [
+    "Changing the attitudes and perceptions of the parties toward one another",
+    "Signing contracts",
+    "Dividing resources",
+    "Punishing offenders"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Win-win solutions alone don't change underlying attitudes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Who described 'embedded enemy images' as a serious obstacle to conflict management?",
+   "options": [
+    "Janice Gross Stein",
+    "Marshall Rosenberg",
+    "Roger Fisher",
+    "Duffy Robbins"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: Enemy images become deeply rooted and perpetuate conflict."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Fink defined conflict as a situation in which two or more social entities are linked by at least one form of:",
+   "options": [
+    "Antagonistic psychological relation or antagonistic interaction",
+    "Friendship",
+    "Trade agreement",
+    "Legal contract"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Fink, 1968."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which scholars listed characteristics of conflict, including at least two parties with 'contact' and 'visibility'?",
+   "options": [
+    "Mack and Snyder",
+    "Fisher and Ury",
+    "Mitchell and Banks",
+    "Leas and Kittlaus"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: They also noted resource or position scarcity."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The three general categories for analysing causes of conflict are:",
+   "options": [
+    "Communication, organisational structure and personal variables",
+    "Money, land and power",
+    "Religion, ethnicity and politics",
+    "Data, values and ego"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Each has sub-causes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Physical 'noise' and distorted signals like an unreadable fax are causes of conflict under:",
+   "options": [
+    "Communication",
+    "Organisational structure",
+    "Personal variables",
+    "Values"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Semantic difficulties are another communication cause."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, greater group interdependence leads to:",
+   "options": [
+    "Greater likelihood of communication difficulties and conflict over shared resources",
+    "Less conflict",
+    "No change",
+    "Total harmony"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Scarce shared resources raise the probability of conflict."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A conflict where we become stubborn because we feel others' disagreement rejects us is an:",
+   "options": [
+    "Ego conflict",
+    "Pseudo conflict",
+    "Simple conflict",
+    "Data conflict"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: The solution is to apologise and take responsibility."
+  },
+  {
+   "difficulty": "medium",
+   "question": "An 'approach-avoidance' conflict is when:",
+   "options": [
+    "There is a desire both to do something and not to do it",
+    "Both alternatives are unpleasant",
+    "Both goals are desirable but incompatible",
+    "There is no desire at all"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Approach-approach and avoidance-avoidance are the other two."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which myth about conflict does the course correct by saying 'Personalities do not conflict, behaviours do'?",
+   "options": [
+    "Conflicts are the result of clashing personalities",
+    "Conflict can never lead to anything positive",
+    "Conflict and anger go together",
+    "Conflict is always violent"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Separating personality from behaviour makes conflict manageable."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Leas and Kittlaus (Church Fights) distinguish three ways conflict is experienced:",
+   "options": [
+    "Intrapersonal, interpersonal and substantive",
+    "Local, national and international",
+    "Verbal, physical and legal",
+    "Data, value and ego"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Substantive conflict involves facts, values, goals and beliefs."
+  },
+  {
+   "difficulty": "hard",
+   "question": "At which level of conflict does the course say resolution is 'almost impossible'?",
+   "options": [
+    "Values",
+    "Facts or data",
+    "Processes or methods",
+    "Goals or purpose"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Values concern basic meanings."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is compromise usually realistic at the 'processes or methods' level?",
+   "options": [
+    "The issue is 'how do we get there?', not 'where should we go?'",
+    "There are no goals",
+    "Values are shared",
+    "Data is missing"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Goal-level conflicts need more patience and skill."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In McSwain and Treadwell's model, which style should be AVOIDED because one must handle one's own conflicts to help others?",
+   "options": [
+    "The super helper",
+    "The problem solver",
+    "The facilitator",
+    "The power broker"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: The 'Messiah' is passive in his or her own conflicts."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The 'power broker' style is appropriate when:",
+   "options": [
+    "Substantive differences are so contradictory that mutually inclusive goals are impossible",
+    "Groups share common goals",
+    "Differences are emotional",
+    "Trust is very high"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: For them solutions matter more than relationships."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Speed Leas, 'negotiating' differs from 'collaborating' because negotiating is:",
+   "options": [
+    "A 'sorta-win/sorta-lose' strategy with lower expectations",
+    "A win/win strategy",
+    "Using force",
+    "Avoiding the conflict"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: It works when something can be divided or traded."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Speed Leas advises using 'compelling' only:",
+   "options": [
+    "Infrequently, e.g. when rights are violated or all other means have failed",
+    "As the first option",
+    "In every conflict",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: Compelling uses physical or emotional force or authority."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the goals-versus-relationships model, the person who values the relationship highly but their own goals little is:",
+   "options": [
+    "Smoothing",
+    "Forcing",
+    "Withdrawing",
+    "Confronting"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: They give up goals to keep harmony."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the goals-versus-relationships model, 'confronting' means:",
+   "options": [
+    "Valuing both goals and relationships highly and seeking a solution satisfying both",
+    "Overpowering opponents",
+    "Withdrawing",
+    "Giving up goals"
+   ],
+   "answer": 0,
+   "explanation": "M1U3: They believe conflict improves relationships by reducing tension."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Mitchell and Banks argue that violent conflict is created by:",
+   "options": [
+    "The parties' ambitions and actions, not fate or history",
+    "Fate",
+    "Immutable features of society",
+    "Climate"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: 'The parties make the problem, they can unmake it.'"
+  },
+  {
+   "difficulty": "hard",
+   "question": "Viewing violence as inevitable, parties as intransigent and issues as intractable is described as:",
+   "options": [
+    "A fatalistic trap the problem-solving approach tries to escape",
+    "The best approach to peace",
+    "The needs-based model",
+    "Conflict transmutation"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: The problem-solving logic treats violent conflict as a solvable problem."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Salla's 'conflict transmutation' model draws on principles from:",
+   "options": [
+    "Alchemy, as contemplative practices transforming deep feelings",
+    "Game theory",
+    "Military strategy",
+    "Contract law"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It goes deeper than transformation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A limitation of empathy in conflict transformation, according to the course, is that it:",
+   "options": [
+    "Does not address ingrained conflict behaviour from parenting and socialisation",
+    "Always fails",
+    "Is too expensive",
+    "Ignores feelings"
+   ],
+   "answer": 0,
+   "explanation": "M1U1: It may only reach the surface feelings of the current conflict."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Value conflicts arise, according to the course, only when:",
+   "options": [
+    "People try to force one set of values on others or claim exclusive value systems",
+    "People have different values at all",
+    "Data is missing",
+    "Resources are scarce"
+   ],
+   "answer": 0,
+   "explanation": "M1U2: Differing values need not cause conflict."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the four-step method, insisting on 'objective criteria' means:",
+   "options": [
+    "Agreeing beforehand on a fair method like a judge's ruling or an appraiser's evaluation",
+    "Always splitting 50-50",
+    "Letting the stronger party decide",
+    "Avoiding a decision"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Everyone accepts results from mutually agreed methods."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT among Willimon's guidelines for the early stages of resolving conflict?",
+   "options": [
+    "Decide immediately without delay",
+    "Obtain as much information as possible",
+    "Buy as much time as possible",
+    "Take the emotional temperature"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Delay is used as 'creative avoidance'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The three-step guide to reconciling differences ends, if the person still refuses, with:",
+   "options": [
+    "Telling it to the organisation you belong to",
+    "Going to court",
+    "Fighting",
+    "Ignoring the issue"
+   ],
+   "answer": 0,
+   "explanation": "M1U4: Step 1 is going in private; step 2 is taking witnesses."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Escalation of violence where both sides try to pre-empt aggression by the other is often described as a:",
+   "options": [
+    "Security dilemma",
+    "Hurting stalemate",
+    "Ripe moment",
+    "Groupthink"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Information failures make defensive actions look offensive."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who defined nine stages of conflict escalation?",
+   "options": [
+    "Friedrich Glasl",
+    "I. William Zartman",
+    "Herbert Kelman",
+    "Jacob Bercovitch"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Glasl's model runs from calcification to 'together into the abyss'."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The first stage of Glasl's escalation model is:",
+   "options": [
+    "Calcification (hardening)",
+    "Debate",
+    "Loss of face",
+    "Together into the abyss"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Standpoints harden but parties still believe talks can help."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The final (ninth) stage in Glasl's model is:",
+   "options": [
+    "Together into the abyss",
+    "Dissipation",
+    "Threat as a strategy",
+    "Images and coalitions"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Total confrontation, even at the price of self-destruction."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Something that makes a conflict more intense, more quickly, is a conflict:",
+   "options": [
+    "Escalator",
+    "De-escalator",
+    "Mediator",
+    "Arbitrator"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Examples include fear, pride, alcohol and bad communication."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a de-escalator?",
+   "options": [
+    "Letting the other person speak",
+    "Name-calling",
+    "Yelling",
+    "Weapons"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Others include compromise, respect and relaxing."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Negotiating in the International Context', describing four negotiation frameworks?",
+   "options": [
+    "Daniel Druckman",
+    "Jacob Bercovitch",
+    "Richard Bilder",
+    "Ronald Fisher"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Game and decision theory, bargaining, organisational and IR frameworks."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Mediation in International Conflict: An Overview of Theory, A Review of Practice'?",
+   "options": [
+    "Jacob Bercovitch",
+    "Daniel Druckman",
+    "Cynthia Sampson",
+    "Herbert Kelman"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: He says mediation is not a mysterious art."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The International Court of Justice was established in 1945 by the:",
+   "options": [
+    "UN Charter",
+    "Treaty of Versailles",
+    "League of Nations",
+    "Hague Convention"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: It has fifteen judges."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many judges sit on the ICJ, and for how long?",
+   "options": [
+    "Fifteen, for nine-year terms",
+    "Nine, for fifteen-year terms",
+    "Twelve, for life",
+    "Five, for five years"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: A special chamber may have five judges."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Social-Psychological Dimensions of International Conflict'?",
+   "options": [
+    "Herbert C. Kelman",
+    "Ronald Fisher",
+    "John Burton",
+    "Edward Azar"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Social psychology is a necessary part of IR theory."
+  },
+  {
+   "difficulty": "easy",
+   "question": "ICR stands for:",
+   "options": [
+    "Interactive Conflict Resolution",
+    "International Conflict Review",
+    "Institutional Conflict Regulation",
+    "Integrated Crisis Response"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Unofficial problem-solving discussions between groups in conflict."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which Anglican Archbishop won the Nobel Peace Prize for nonviolent opposition to apartheid?",
+   "options": [
+    "Desmond Tutu",
+    "Nelson Mandela",
+    "Adam Curle",
+    "John Paul Lederach"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Churches and mosques became meeting places for activists."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Whose 'Ripe Moment Theory' says intervention succeeds best at a mutually hurting stalemate?",
+   "options": [
+    "I. William Zartman",
+    "Donald Rothchild",
+    "Michael Lund",
+    "Friedrich Glasl"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Parties then see negotiation as better than fighting."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to Spielberger, anger ranges in intensity from:",
+   "options": [
+    "Mild irritation to intense fury and rage",
+    "Joy to sadness",
+    "Fear to calm",
+    "Love to hate"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Heart rate, blood pressure and adrenaline rise."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The healthiest way to express anger is to be:",
+   "options": [
+    "Assertive, not aggressive",
+    "Aggressive",
+    "Silent",
+    "Sarcastic"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Make your needs clear without hurting others."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which simple relaxation tool can help calm anger?",
+   "options": [
+    "Deep breathing from the diaphragm",
+    "Shouting",
+    "Breathing from the chest",
+    "Clenching fists"
+   ],
+   "answer": 0,
+   "explanation": "M2U5: Also repeating a calm word and using imagery."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Kriesberg attributes the spiral of violence to the logic of:",
+   "options": [
+    "Contentious interaction",
+    "Cooperative interaction",
+    "Rational choice",
+    "Balance of power"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Mutual expectations of hostility feed escalation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is a reason escalating conflicts are dangerous?",
+   "options": [
+    "Fewer alternatives remain and the conflict becomes personal",
+    "More options become available",
+    "Emotions cool down",
+    "Parties seek common solutions"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Victory or defeat replaces the search for solutions."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In Glasl's model, the stage where black-and-white thinking and polarisation develop is:",
+   "options": [
+    "Debate",
+    "Calcification",
+    "Action",
+    "Dissipation"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Stage 2."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In Glasl's model, 'talking no longer helps' and fait accompli strategies appear at the stage of:",
+   "options": [
+    "Action",
+    "Debate",
+    "Images/coalitions",
+    "Loss of face"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Stage 3, when empathy diminishes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In Glasl's model, rumours, stereotypes and a search for supporters mark the stage of:",
+   "options": [
+    "Images/coalitions",
+    "Threat as a strategy",
+    "Calcification",
+    "Dissipation"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Stage 4."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In Glasl's stage 6, escalation accelerates because of:",
+   "options": [
+    "Threats, counter-threats and ultimatums",
+    "Peace talks",
+    "Mediation",
+    "Humour"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: 'Threat as a strategy'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Druckman's game and decision theory framework uses scenarios such as:",
+   "options": [
+    "The Prisoner's Dilemma",
+    "The ripe moment",
+    "The conflict staircase",
+    "Glasl's stages"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: It treats negotiation as puzzle solving."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When negotiators face opposed demands from their constituents and from the negotiation itself, this is:",
+   "options": [
+    "Boundary role conflict",
+    "Groupthink",
+    "Security dilemma",
+    "Ego conflict"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: International negotiators are often caught in it."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Bercovitch says the rate of international mediation generally falls around:",
+   "options": [
+    "60 percent",
+    "10 percent",
+    "95 percent",
+    "30 percent"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Surveys range from 45 to 82 percent."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Bercovitch's three main mediator strategies are:",
+   "options": [
+    "Communication, formulation and manipulation",
+    "Force, sanctions and war",
+    "Litigation, arbitration and appeal",
+    "Avoidance, smoothing and forcing"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Manipulative strategies include changing costs and benefits."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Bercovitch, the best benchmark for deciding when to start mediation is a:",
+   "options": [
+    "Hurting stalemate",
+    "Military victory",
+    "Ceasefire",
+    "Election"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: E.g. a military setback or failure to impose an outcome."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Richard Bilder defines international adjudication as referring a dispute to:",
+   "options": [
+    "An impartial third-party tribunal for a binding decision, usually under international law",
+    "A mediator for advice",
+    "The UN General Assembly",
+    "A national court"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Either an arbitral tribunal or an international court."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Arbitral tribunals usually have:",
+   "options": [
+    "Three members: one chosen by each side and a neutral third",
+    "One judge",
+    "Fifteen judges",
+    "Two members"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Always an odd number."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Kelman, international conflict is driven by:",
+   "options": [
+    "Collective fears and needs, not solely rational calculation of interest",
+    "Economics only",
+    "Leaders' personalities only",
+    "Geography only"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Identity and security needs often feel like survival."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Kelman's two types of social-psychological processes that escalate conflict are:",
+   "options": [
+    "Normative and perceptual",
+    "Legal and political",
+    "Economic and military",
+    "Rational and irrational"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Normative processes include groupthink."
+  },
+  {
+   "difficulty": "medium",
+   "question": "When group members avoid questioning a consensus to keep cohesion, this is:",
+   "options": [
+    "Groupthink",
+    "Mirror imaging",
+    "Selective recall",
+    "Boundary role conflict"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Decision-makers may succumb to it in conflicts."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Parties in conflict viewing themselves as good and the other as evil and aggressive is called:",
+   "options": [
+    "Mirror images",
+    "Groupthink",
+    "Hurting stalemate",
+    "Transformation"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Each assumes the other sees them as they see themselves."
+  },
+  {
+   "difficulty": "medium",
+   "question": "ICR workshops were first used by John Burton in the mid-1960s to address conflicts between:",
+   "options": [
+    "Malaysia, Singapore and Indonesia",
+    "Israel and Palestine",
+    "Argentina and the UK",
+    "Cyprus and Turkey"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: They paved the way for the 1966 Manila Peace Agreement."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Sampson classes religious intervention into four roles. Which is one of them?",
+   "options": [
+    "Observer",
+    "Prosecutor",
+    "Soldier",
+    "Judge"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: The roles are advocates, intermediaries, observers and educators."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which of Glasl's stages involves open aggression aimed at making the opponent lose face?",
+   "options": [
+    "Stage 5",
+    "Stage 2",
+    "Stage 7",
+    "Stage 9"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Stage 7 is limited attempts to overthrow the opponent."
+  },
+  {
+   "difficulty": "hard",
+   "question": "At Glasl's stage 7, slight damage to oneself is seen as victory because:",
+   "options": [
+    "The opponent is no longer seen as a person",
+    "Peace is near",
+    "Parties trust each other",
+    "A mediator intervenes"
+   ],
+   "answer": 0,
+   "explanation": "M2U1: Values are reversed."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Druckman's three suggestions for making research relevant to practitioners include:",
+   "options": [
+    "Including variables policymakers control and seeking conditional generalisations",
+    "Using only abstract concepts",
+    "Ignoring emotion",
+    "Avoiding case studies"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also don't define concepts too abstractly."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of Bercovitch's three factors for effective mediation?",
+   "options": [
+    "The mediator must be from a superpower",
+    "Parties are motivated and committed",
+    "The conflict is ripe for intervention",
+    "An appropriate mediator is available"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Smaller states like Sweden are respected for impartiality."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Bercovitch uses subjective criteria to evaluate mediation. Which is one?",
+   "options": [
+    "Party satisfaction and perceived fairness",
+    "Reduction in violent behaviour",
+    "Reaching an agreement",
+    "Endurance of settlements"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: The other three options are objective criteria."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The main advantage of arbitration over courts, according to Bilder, is that it:",
+   "options": [
+    "Gives parties the most control over arbitrators, procedures and issues",
+    "Is always cheaper",
+    "Sets binding precedent",
+    "Is permanent"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Its drawback is that parties must agree on all of these."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which statement about ICJ decisions is correct?",
+   "options": [
+    "They bind only the parties and have no force as precedent",
+    "They bind all states",
+    "They include criminal sentences",
+    "They are advisory only"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: The UN Security Council may enforce compliance."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Bilder argues adjudication is most appropriate for:",
+   "options": [
+    "Emotionally volatile disputes without major national interests, like minor border disputes",
+    "All major wars",
+    "Value conflicts",
+    "Personal disputes"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Also complex technical disputes or buying time."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is a drawback of adjudication compared with other techniques?",
+   "options": [
+    "It tends to freeze the dispute and overlook win-win solutions",
+    "It is never final",
+    "It is always biased",
+    "It ignores law"
+   ],
+   "answer": 0,
+   "explanation": "M2U2: Outcomes can also be unpredictable."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Kelman says positive incentives in international conflict include:",
+   "options": [
+    "Economic benefits, shared resources and regional integration",
+    "Threats and coercion",
+    "Sanctions only",
+    "War"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Threats tend to prompt retaliation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Through which processes do parties avoid information that contradicts their conflict images?",
+   "options": [
+    "Selective exposure, perception and recall",
+    "Groupthink only",
+    "Mediation",
+    "Adjudication"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Conflict images resist disconfirmation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Fisher, the weakest link in the ICR theory-research-practice loop is:",
+   "options": [
+    "Research",
+    "Practice",
+    "Funding",
+    "Training"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Case studies predominate; controlled studies are needed."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Adam Curle, a Quaker conciliator, emphasised:",
+   "options": [
+    "A balance of power and empowering the weaker party",
+    "Military victory",
+    "Neutrality only",
+    "Adjudication"
+   ],
+   "answer": 0,
+   "explanation": "M2U3: Lederach, a Mennonite, focuses on transformation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Kriesberg and Thorson's Conflict Progression Cycle shows that a conflict's outcome:",
+   "options": [
+    "Can become the starting point for another cycle of conflict",
+    "Always ends conflict permanently",
+    "Is predetermined",
+    "Follows a straight line"
+   ],
+   "answer": 0,
+   "explanation": "M2U4: Emergence, escalation, de-escalation, termination, outcome."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Mind control (brainwashing) is defined as the successful control of another's thoughts and actions:",
+   "options": [
+    "Without his or her consent",
+    "With full consent",
+    "Through education",
+    "Through advertising only"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The victim gives up basic beliefs and accepts contrasting ideas."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When kidnap victims come to sympathise with their kidnappers' ideology, this is called:",
+   "options": [
+    "The Stockholm syndrome",
+    "Groupthink",
+    "The placebo effect",
+    "Mirror imaging"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Many believe it is mind control."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which film is cited as a source of popular misconceptions about mind control?",
+   "options": [
+    "The Manchurian Candidate",
+    "Casablanca",
+    "Gandhi",
+    "Hotel Rwanda"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: An assassin programmed by a post-hypnotic trigger."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Brainwashing in Red China', which created the myth of Chinese brainwashing success?",
+   "options": [
+    "Edward Hunter",
+    "Sutherland",
+    "Scheflin",
+    "John Mack"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Evidence of success is nonexistent."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the mind control story, the 13-year-old salesman was:",
+   "options": [
+    "Shawn",
+    "Roger",
+    "David",
+    "Mark"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: His father Roger was a salesman."
+  },
+  {
+   "difficulty": "easy",
+   "question": "What service was Shawn selling?",
+   "options": [
+    "Painting house numbers on curbs",
+    "Washing cars",
+    "Selling newspapers",
+    "Mowing lawns"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: He charged one dollar."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the 'spell', Roger told Shawn that of 50 people, how many would say no first?",
+   "options": [
+    "45",
+    "25",
+    "10",
+    "49"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: The next five would buy."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A technique that helps parties systematically determine a conflict's scope, parties, issues and context is:",
+   "options": [
+    "Conflict mapping",
+    "Brainstorming",
+    "Adjudication",
+    "Mind control"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: It provides basic information for a constructive response."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Parties that oppose one another and have a direct stake in the outcome are:",
+   "options": [
+    "Primary parties",
+    "Secondary parties",
+    "Third parties",
+    "Observers"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Secondary parties have an indirect stake."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Mediators and peacekeeping forces are examples of:",
+   "options": [
+    "Third parties",
+    "Primary parties",
+    "Secondary parties",
+    "Adversaries"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: They intervene to facilitate resolution."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote about group work from the University of Edinburgh?",
+   "options": [
+    "Gerald M. Blair",
+    "Paul Wehr",
+    "Kenneth Boulding",
+    "Richard Scholl"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: He says the group process is poorly managed."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The four stages of group development are:",
+   "options": [
+    "Forming, storming, norming and performing",
+    "Starting, fighting, resting and ending",
+    "Meeting, talking, voting and acting",
+    "Planning, doing, checking and acting"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: A common model of group development."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The stage when the group first comes together and everyone is polite and guarded is:",
+   "options": [
+    "Forming",
+    "Storming",
+    "Norming",
+    "Performing"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Conflict is seldom voiced directly."
+  },
+  {
+   "difficulty": "easy",
+   "question": "A decision that everyone is willing to support, even if they disagree, is a:",
+   "options": [
+    "Consensus decision",
+    "Majority decision",
+    "Expert decision",
+    "Authority decision"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Use it for very important decisions when there's time."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Decisions made by voting where the side with over 50% wins are:",
+   "options": [
+    "Majority decisions",
+    "Consensus decisions",
+    "Minority decisions",
+    "Expert decisions"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Quick but rarely bring full commitment."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The key to successful team decision-making, according to the course, is:",
+   "options": [
+    "Transparency",
+    "Speed",
+    "Secrecy",
+    "Majority rule"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Choose the approach before the discussion."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In the pros and cons decision model, you first write down the decision:",
+   "options": [
+    "As if you had already made it",
+    "As a question",
+    "In the cons column",
+    "After researching"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: E.g. 'Accept the XYZ Company job offer'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which of these does the course say should NOT be considered mind control?",
+   "options": [
+    "Using fear or force to coerce people",
+    "Successfully controlling thoughts without consent",
+    "Programming someone by hypnosis to obey",
+    "Implanting new thought patterns without consent"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Coerced beliefs vanish once the threat is lifted."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why does the course say drugging a woman to rape her is not mind control?",
+   "options": [
+    "It renders her helpless rather than controlling her thoughts and actions",
+    "It is legal",
+    "She consents",
+    "It is advertising"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Mind control means controlling, not just disabling, a person."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What better terms does the course suggest for many things called mind control?",
+   "options": [
+    "Behaviour modification, thought disruption, brain disabling, electronic harassment",
+    "Love and care",
+    "Education and training",
+    "Advertising and marketing"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: People are not being turned into robots."
+  },
+  {
+   "difficulty": "medium",
+   "question": "After narrowing the definition, the course leaves which as possible cases of mind control?",
+   "options": [
+    "New Age recruiters, controlling husbands, the Stockholm syndrome, Chinese inquisitors, and zombies",
+    "Parents raising children",
+    "Self-discipline",
+    "Subliminal adverts"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Zombies are dismissed as fraud or drugs."
+  },
+  {
+   "difficulty": "medium",
+   "question": "How many of about 4,500 American POWs captured by the Chinese in Korea went over to the other side?",
+   "options": [
+    "22 (about 0.5%)",
+    "450 (10%)",
+    "2,000 (44%)",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Sutherland, 1979."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to a cult recruiter quoted in the course, cults seek out:",
+   "options": [
+    "Strong, intelligent, idealistic people and the rich",
+    "Only the mentally ill",
+    "Children only",
+    "Criminals"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Recruiters look for people they can make vulnerable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What does the course say about subliminal advertising?",
+   "options": [
+    "Claims of its effectiveness rest on anecdotes and unscientific studies",
+    "It is proven to control behaviour",
+    "It is illegal everywhere",
+    "It cures disease"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: It is one of the lesser myths."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Roger's 'spell' on Shawn is likened to:",
+   "options": [
+    "The placebo effect",
+    "Hypnosis",
+    "Electronic implants",
+    "Brainwashing by torture"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Shawn's belief changed his viewpoint and results."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Who said that as conflict emerges it produces considerable confusion and unwise, costly decisions?",
+   "options": [
+    "Paul Wehr",
+    "Gerald Blair",
+    "Chester Crocker",
+    "Harold Saunders"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: So mapping must start early."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, perhaps the most basic cause of social conflict is:",
+   "options": [
+    "Perceived incompatibility of goals and interests",
+    "Language",
+    "Weather",
+    "Religion only"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Identity defence is also common."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In conflict mapping, 'goals' (positions) differ from 'interests' because interests are:",
+   "options": [
+    "What really motivates parties: security, recognition, respect, justice",
+    "Specific demands",
+    "Written laws",
+    "Public statements"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Mapping helps bring goals and interests together (Burton, 1990)."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which describes the Dartmouth Conferences, cited as an example of conflict mapping?",
+   "options": [
+    "Track-two workshops between US and USSR citizens",
+    "UN Security Council meetings",
+    "Church conferences",
+    "Trade summits"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Described by Chufrin and Saunders."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The stage of group development where factions form and no one listens is:",
+   "options": [
+    "Storming",
+    "Forming",
+    "Norming",
+    "Performing"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Personalities clash and leaders are attacked."
+  },
+  {
+   "difficulty": "medium",
+   "question": "At which stage do people start to listen to each other and work methods become established?",
+   "options": [
+    "Norming",
+    "Storming",
+    "Forming",
+    "Performing"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Infighting subsides."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The two main sets of skills a group must acquire are:",
+   "options": [
+    "Managerial and interpersonal skills",
+    "Technical and physical skills",
+    "Reading and writing",
+    "Selling and buying"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Accelerating group development means acquiring these faster."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the cognitive approach to decision-making, candidates are ranked by:",
+   "options": [
+    "Assessing attributes against weighted criteria",
+    "How they make the decision maker feel",
+    "Overall stored evaluation",
+    "Random choice"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: It fits a strong Thinking style."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Decisions made by a sub-group given authority by the team are:",
+   "options": [
+    "Minority decisions",
+    "Majority decisions",
+    "Consensus decisions",
+    "Expert decisions"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: They may weaken commitment."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course reject parents raising children or self-discipline as mind control?",
+   "options": [
+    "The person freely chooses to engage in the behaviour",
+    "They use force",
+    "They use drugs",
+    "They are illegal"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Mind control requires the absence of consent."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is a battered woman who stays with her abuser NOT a victim of mind control, according to the course?",
+   "options": [
+    "She is a victim of fear, dependency and bad choices, not controlled thoughts",
+    "Her husband hypnotised her",
+    "She consented to mind control",
+    "Nature controls her"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: The abuser exploits the situation but does not create it."
+  },
+  {
+   "difficulty": "hard",
+   "question": "For recruiters to be using mind control, the course says they must:",
+   "options": [
+    "Deprive victims of free will through an irresistible causal agent",
+    "Use any persuasion",
+    "Offer love",
+    "Recruit many members"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Irrational behaviour alone doesn't prove loss of free will."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which techniques do recruiters use to make people vulnerable, according to the course?",
+   "options": [
+    "Giving love, isolating them from family, and instilling fear and guilt",
+    "Paying salaries",
+    "Teaching science",
+    "Offering free travel"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: They aim to make members feel like passengers on a rudderless ship."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course concludes that mind control, defined strictly as control without consent:",
+   "options": [
+    "Exists only in fantasy, though that may not always be so",
+    "Is common everywhere",
+    "Is practised by all governments",
+    "Is proven by the Korean War"
+   ],
+   "answer": 0,
+   "explanation": "M3U1: Today's neuroscience is too crude."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course doubt claims that microwaves can make people hear transmitted voices?",
+   "options": [
+    "Humans lack built-in receivers to translate such waves into sound",
+    "Microwaves don't exist",
+    "The CIA denies it",
+    "Radios are banned"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: We need radios and TVs to decode signals."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Before the 'spell', Shawn called on about 60 people and earned $6. His father pointed out this was:",
+   "options": [
+    "A 10 percent success rate",
+    "A failure",
+    "A 50 percent rate",
+    "A 1 percent rate"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: Shawn saw each 'no' as rejection."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How did the 'spell' change Shawn's viewpoint?",
+   "options": [
+    "Each 'no' became a step toward the five buyers, not a rejection",
+    "He stopped knocking on doors",
+    "He charged more",
+    "He sold only to friends"
+   ],
+   "answer": 0,
+   "explanation": "M3U2: From negative (hate) to positive (love)."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Coleman's 'runaway responses' in conflict mapping refer to:",
+   "options": [
+    "Dynamics like unrestrained escalation and polarisation",
+    "Parties fleeing the conflict",
+    "Mediators withdrawing",
+    "Ceasefires"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Stereotypes and mirror images reinforce them."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the university tenure conflict example, what positive 'function' did the conflict serve?",
+   "options": [
+    "Minority faculty gained visibility, solidarity and alliances",
+    "It ended all disputes",
+    "It closed the department",
+    "It had no function"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Every conflict serves some purpose for those involved."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is an internal conflict-limiting element in conflict mapping?",
+   "options": [
+    "The parties' wish to maintain their relationship",
+    "Law",
+    "Higher authority",
+    "Courts"
+   ],
+   "answer": 0,
+   "explanation": "M3U3: Law and higher authority are external limiting factors."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Blair shows that if each of 8 members has a 0.8 chance of understanding the task, the chance all work toward the same task is about:",
+   "options": [
+    "0.17",
+    "0.8",
+    "0.5",
+    "0.64"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: So clarifying the task is the group's first responsibility."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Blair, how should a group handle failure?",
+   "options": [
+    "Explore its causes without blame and devise ways to prevent repetition",
+    "Brush it off and move on",
+    "Punish the person responsible",
+    "Disband the group"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Delegating the fix to whoever erred shows continued trust."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is Blair's advice on feedback?",
+   "options": [
+    "Every criticism must focus on the task and come with a positive suggestion",
+    "Criticise personalities directly",
+    "Never praise",
+    "Give feedback only at the end"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Frequent small feedback works as mutual coaching."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should a group facilitator be only a short-term strategy?",
+   "options": [
+    "A single facilitator may stop the group taking collective responsibility",
+    "Facilitators are expensive",
+    "Facilitators cause conflict",
+    "It is illegal"
+   ],
+   "answer": 0,
+   "explanation": "M3U4: Every member should eventually facilitate."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, the 'evaluation' approach to decision-making ranks options by:",
+   "options": [
+    "Their overall stored favourability, without the original reasons",
+    "Weighted criteria",
+    "How they make you feel at the moment",
+    "Majority vote"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: Attitudes are often stored as evaluations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When is 'authority without discussion' a useful decision-making method?",
+   "options": [
+    "When decisions are simple, need specialised expertise, or must be made very quickly",
+    "When everyone must be committed",
+    "For very important group decisions",
+    "When time is plentiful"
+   ],
+   "answer": 0,
+   "explanation": "M3U5: The risk is low commitment."
+  },
+  {
+   "difficulty": "easy",
+   "question": "An attitude is defined as a psychological tendency that expresses:",
+   "options": [
+    "Like or dislike for an entity",
+    "Physical strength",
+    "Intelligence",
+    "Wealth"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: It develops through evaluation."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The ABC model of attitude stands for:",
+   "options": [
+    "Affect, behavioural change and cognition",
+    "Action, belief and conduct",
+    "Attitude, behaviour and culture",
+    "Ability, benevolence and character"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Attitudes form through these components."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Persuasion is the process of a source attempting to change the target's:",
+   "options": [
+    "Attitude",
+    "Height",
+    "Income",
+    "Nationality"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Source, message, target and cognitive factors matter."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The major source characteristics in persuasion are expertise, trustworthiness and:",
+   "options": [
+    "Attractiveness",
+    "Wealth",
+    "Age",
+    "Height"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: These affect how persuasive a source is."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When inconsistency exists among attitude components or between attitude and behaviour, this is called:",
+   "options": [
+    "Cognitive dissonance",
+    "Groupthink",
+    "Empathy",
+    "Categorisation"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: People are motivated to reduce it."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Feeling helpless, anxious or overwhelmed after a disaster is described as:",
+   "options": [
+    "Normal reactions to traumatic events",
+    "Mental illness",
+    "Weakness",
+    "Mind control"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: There's no right or wrong way to react."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which hormone is described as an essential fight-or-flight hormone secreted under stress?",
+   "options": [
+    "Cortisol",
+    "Insulin",
+    "Melatonin",
+    "Oestrogen"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: It comes from the adrenal glands."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Endorphins are said by some to be nature's cure for:",
+   "options": [
+    "High stress levels",
+    "Hunger",
+    "Thirst",
+    "Sleep"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: They reduce our perception of pain, like morphine."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The 'fight or flight' reaction occurs when the body faces:",
+   "options": [
+    "A sudden, unexpected threat or stress",
+    "Boredom",
+    "Sleep",
+    "A meal"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Epinephrine and norepinephrine are released."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Trust is described as the 'glue or cement' of:",
+   "options": [
+    "Relationships",
+    "Laws",
+    "Buildings",
+    "Economies"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It lets you need others to fulfil yourself."
+  },
+  {
+   "difficulty": "easy",
+   "question": "According to the course, credibility is intellectual while trust is:",
+   "options": [
+    "Visceral",
+    "Financial",
+    "Legal",
+    "Political"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Trust is felt deeply."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The trust-building exercise where one person is blindfolded and led by another is the:",
+   "options": [
+    "Trust walk",
+    "Letter writing",
+    "Hostility log",
+    "Role play"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Each takes 30-minute turns."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who researched 'Peace Building and Transformation from Below: Indigenous Approaches' in Eastern Africa?",
+   "options": [
+    "Josiah Osamba",
+    "John Mbiti",
+    "William Ury",
+    "John Burton"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Of Egerton University, Kenya."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which of these is a pastoral community studied in the course?",
+   "options": [
+    "Turkana",
+    "Yoruba",
+    "Zulu",
+    "Igbo"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Also the Pokot, Samburu, Somali, Boran and Karamojong."
+  },
+  {
+   "difficulty": "easy",
+   "question": "'Rustling' or 'raid' in the course refers to armed attacks to:",
+   "options": [
+    "Steal livestock",
+    "Take territory",
+    "Spread religion",
+    "Collect taxes"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Not necessarily for territorial expansion (Markakis)."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In traditional pastoral societies, who played the key role in defusing conflicts?",
+   "options": [
+    "The elders",
+    "The warriors",
+    "Foreign governments",
+    "Traders"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: Through the council of elders and age-sets."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which African philosopher stated the principle 'I am because we are'?",
+   "options": [
+    "John Mbiti",
+    "Josiah Osamba",
+    "Ali Mazrui",
+    "Desmond Tutu"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: Disputes affect the whole community."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, a positive attitude toward blood donation may not lead to donating because:",
+   "options": [
+    "The attitude-behaviour link depends on specificity, relevance, personality, social constraints and timing",
+    "Attitudes never affect behaviour",
+    "Blood banks are closed",
+    "Attitudes are random"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Several factors moderate the link."
+  },
+  {
+   "difficulty": "medium",
+   "question": "People with higher self-esteem, compared with those with lower self-esteem, are:",
+   "options": [
+    "Less easily persuaded",
+    "More easily persuaded",
+    "Equally persuaded",
+    "Never persuaded"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Target characteristics affect persuasion."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the central route to persuasion, the individual:",
+   "options": [
+    "Evaluates the data and reaches an attitude-changing conclusion",
+    "Focuses on source characteristics only",
+    "Ignores the message",
+    "Obeys authority"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: The peripheral route focuses on the source, not content."
+  },
+  {
+   "difficulty": "medium",
+   "question": "To influence decision-making, the course says we must influence one of three components:",
+   "options": [
+    "Criteria, alternatives and cause/effect beliefs",
+    "Money, power and fame",
+    "Law, religion and custom",
+    "Speed, cost and quality"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Cognitions are the cause/effect beliefs."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Whether a target changes his cognition or discredits the communicator depends largely on the communicator's:",
+   "options": [
+    "Credibility",
+    "Age",
+    "Voice",
+    "Clothing"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Credibility means expertise plus trustworthiness."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A speaker who appears to argue against her own self-interest usually gets:",
+   "options": [
+    "High initial trust",
+    "Low trust",
+    "No trust",
+    "Moderate trust"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Arguing for one's own interest draws low trust."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which categorisation model represents a category with memories of specific people or objects encountered?",
+   "options": [
+    "Exemplar model",
+    "Prototype model",
+    "Classical/rule model",
+    "Mixed model"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: E.g. Commander Data as an exemplar of a Thinking type."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which crisis category is suitable for a school crisis response team?",
+   "options": [
+    "Death of a student or staff member affecting much of the school",
+    "A quarrel between two pupils",
+    "A missed homework",
+    "A single private counselling issue"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Small, private situations go to counsellors."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The school crisis response plan recommends three organisations. Which is one of them?",
+   "options": [
+    "A regional resource group",
+    "A national army unit",
+    "A parents' choir",
+    "A sports club"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: The others are school-based and district-level teams."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which organisation formed a regional resource group in 1991 with the Haven school districts in Connecticut?",
+   "options": [
+    "The National Center for Children Exposed to Violence",
+    "The Red Cross",
+    "UNICEF",
+    "The FBI"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: East Haven, New Haven, North Haven and West Haven."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Tim Birmingham's first step to emotional preparedness is:",
+   "options": [
+    "Knowledge",
+    "Physical training",
+    "Experiencing",
+    "Mental skills conditioning"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: You can't control what you don't understand."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Tim Birmingham, mental skills conditioning does for the mind what:",
+   "options": [
+    "Physical exercise does for the body",
+    "Sleep does for the body",
+    "Food does for the body",
+    "Medicine does for disease"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Breathing, relaxation and imagery skills."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is a reason people have trouble trusting others?",
+   "options": [
+    "Past emotional or physical abuse or neglect",
+    "Too much happiness",
+    "Wealth",
+    "Good relationships"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Also grief, bitter divorce and low self-esteem."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The 'boomerang belief' refers to:",
+   "options": [
+    "Faith in the fairness of life: what you give comes back to you",
+    "Fear of rejection",
+    "Competition",
+    "Distrust"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It helps people risk being open."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Trust between a manager and an employee is based on the trustor's perception of the trustee's:",
+   "options": [
+    "Ability, benevolence and integrity",
+    "Wealth, age and status",
+    "Height, looks and voice",
+    "Education, religion and tribe"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: A reputation for honesty influences integrity."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Indigenous cultures viewed conflict as a communal concern, while the western approach emphasises:",
+   "options": [
+    "Personal and individual ownership, often win-lose",
+    "Communal ownership",
+    "Spiritual rituals",
+    "Elders' authority"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: The study critiques the western legal framework."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which strategy does the course call the 'hard job' of changing attitudes attached to categories?",
+   "options": [
+    "Changing the attitudes associated with the whole category",
+    "Moving the object into a more desirable category",
+    "Creating a subcategory",
+    "Differentiation"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Differentiation moves the object out of the category instead."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the classical model of categorisation, membership is decided by:",
+   "options": [
+    "Rules specifying properties that are individually necessary and jointly sufficient",
+    "Similarity to a remembered example",
+    "An average representation",
+    "Emotions"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Prototype models use a single averaged representation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which distinguishes 'value conflict' from 'theory conflict' in audience resistance?",
+   "options": [
+    "Value conflict disagrees with goals; theory conflict disagrees with assumptions or beliefs",
+    "They are identical",
+    "Theory conflict is about money",
+    "Value conflict is about data"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: 'Saving money isn't important to me' versus 'I don't see how this saves money'."
+  },
+  {
+   "difficulty": "hard",
+   "question": "An audience that is predominantly Intuitive or Sensing affects whether the speaker uses:",
+   "options": [
+    "An inductive or deductive strategy and literal or figurative terms",
+    "Loud or soft voice",
+    "Long or short slides",
+    "Formal or casual dress"
+   ],
+   "answer": 0,
+   "explanation": "M4U1: Thinking or Feeling decides a cognitive versus affective approach."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When should you consider seeing a professional after a disaster, according to the course?",
+   "options": [
+    "When reactions last too long, worsen or interfere with functioning",
+    "Immediately for any sadness",
+    "Never",
+    "Only after a year"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Most people are resilient and cope with support."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say a school-based team needs district and regional backing?",
+   "options": [
+    "During a crisis the school is personally affected and struggles to organise a response while keeping a long-range view",
+    "Schools have no staff",
+    "Districts control all teaching",
+    "Regions pay salaries"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: A three-level model shares the load."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Tim Birmingham believes that reality stress:",
+   "options": [
+    "Cannot be duplicated, but understanding it gives a degree of control",
+    "Can be fully simulated",
+    "Should be avoided entirely",
+    "Is imaginary"
+   ],
+   "answer": 0,
+   "explanation": "M4U2: Emotional preparedness is an individual journey."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is NOT one of the behavioural traits the course says people need to develop trust?",
+   "options": [
+    "Increasing competition with significant others",
+    "Hope in the goodness of mankind",
+    "Self-disclosure of negative self-scripts",
+    "Letting go of fear"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Reducing competition is the trait."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the trust letter-writing exercise, after writing the letter you may:",
+   "options": [
+    "Send it, save it, or tear it up",
+    "Only send it",
+    "Publish it",
+    "Read it aloud in public"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: Writing it is itself part of the process."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is trust described as a sustainable competitive advantage that is 'costly to imitate'?",
+   "options": [
+    "It is causally ambiguous and socially complex",
+    "It is cheap",
+    "It is patented",
+    "It is visible to rivals"
+   ],
+   "answer": 0,
+   "explanation": "M4U3: It is also valuable, rare and non-substitutable."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Burton says culture is vital in conflict resolution because it is a:",
+   "options": [
+    "Satisfier",
+    "Weapon",
+    "Barrier",
+    "Law"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Indigenous societies favoured rituals for cooperative problem-solving."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Salih, killing in traditional pastoral conflicts was limited partly because:",
+   "options": [
+    "Compensation to the aggrieved could be very costly in livestock",
+    "There were no weapons",
+    "Elders banned all conflict",
+    "Colonial police intervened"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: Conflicts were soon followed by pressure for truce."
+  },
+  {
+   "difficulty": "hard",
+   "question": "How did colonial borders worsen pastoral conflict, according to the course?",
+   "options": [
+    "They limited access to grazing land and water, increasing competition",
+    "They created more grazing land",
+    "They ended raiding",
+    "They united the pastoralists"
+   ],
+   "answer": 0,
+   "explanation": "M4U4: They ignored seasonal migration needs."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In the Luo-Maasai reconciliation ritual, which act created 'blood brotherhood'?",
+   "options": [
+    "Mothers exchanging and suckling the other group's babies",
+    "Signing a written treaty",
+    "Paying cash",
+    "Sharing a market"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: Warriors exchanged spears and a dog was slain at the border."
+  },
+  {
+   "difficulty": "hard",
+   "question": "What modern change has turned raiding into bloody warfare, according to Osamba?",
+   "options": [
+    "Raids for individual accumulation and commercial 'cattle warlords'",
+    "More respect for elders",
+    "Ban on firearms",
+    "Women joining councils"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: Traditional raids served community survival."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Lederach, reconciliation is both a focus and a locus where:",
+   "options": [
+    "Truth and forgiveness are validated and joined",
+    "One side must win",
+    "The law is enforced",
+    "Elders punish offenders"
+   ],
+   "answer": 0,
+   "explanation": "M4U5: It creates social space for both."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Maasai word for peace, meaning 'a gift out of relationship', is:",
+   "options": [
+    "Osotua",
+    "Oloip",
+    "Leketio",
+    "Mato-oput"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: The umbilical cord is also called Osotua."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Among the Maasai, when someone picks up grass during a fight:",
+   "options": [
+    "The fighting stops",
+    "The fight intensifies",
+    "Cattle are given",
+    "Elders are summoned to punish"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: They believe they all come from one womb."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Among the Pokot, the pregnancy belt that symbolises peace is called:",
+   "options": [
+    "Leketio",
+    "Osotua",
+    "Oloip",
+    "Agacaca"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It supports the unborn child."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The shade of the tree under which the Maasai make peace is called:",
+   "options": [
+    "Oloip",
+    "Keri",
+    "Osotua",
+    "Mahoka"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Weapons are dropped before sitting."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Mato-oput is a reconciliation ceremony of the:",
+   "options": [
+    "Acholi of Uganda",
+    "Maasai of Kenya",
+    "Banyarwanda of Rwanda",
+    "Wamakua of Tanzania"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Elders find the root cause and the guilty party."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Agacaca is a traditional grassroots conflict-resolution mechanism of the:",
+   "options": [
+    "Banyarwanda of Rwanda",
+    "Acholi",
+    "Karamojong",
+    "Pokot"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Resolution through dialogue."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The Karamojong of Uganda are known for:",
+   "options": [
+    "Cattle rustling",
+    "Fishing",
+    "Trading gold",
+    "Farming cocoa"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Yet they have ways of resolving conflicts through elders."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The spirits of the dead among the Wamakua, Wamwera, Wamakonde and Wayao are called:",
+   "options": [
+    "Mahoka",
+    "Osotua",
+    "Agacaca",
+    "Oloip"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: They can intercede with God and punish wrongdoing."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The article 'African and Feminist Approaches to Peace Education: Meeting on the Margins' was written by:",
+   "options": [
+    "Alison Lazarus",
+    "Betty Reardon",
+    "Ptika Ntuli",
+    "Zena Zumeta"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: University of Natal, Durban."
+  },
+  {
+   "difficulty": "easy",
+   "question": "ACCORD stands for:",
+   "options": [
+    "African Centre for the Constructive Resolution of Disputes",
+    "African Council for Conflict and Order",
+    "Association of Conflict Resolution Directors",
+    "African Commission on Rights and Development"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It publishes Conflict Trends."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Mediation is described as an informal, voluntary and confidential process in which a trained third party:",
+   "options": [
+    "Facilitates communication and helps parties reach their own resolution",
+    "Imposes a binding decision",
+    "Acts as judge",
+    "Represents one party"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Parties keep control of the outcome."
+  },
+  {
+   "difficulty": "easy",
+   "question": "BATNA stands for:",
+   "options": [
+    "Best Alternative To a Negotiated Agreement",
+    "Basic Agreement Toward National Arbitration",
+    "Bargaining And Trust Negotiation Approach",
+    "Binding Arbitration Terms and Notices"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Part of the problem-solving approach."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The three styles of mediation discussed by Zena Zumeta are:",
+   "options": [
+    "Facilitative, evaluative and transformative",
+    "Hard, soft and principled",
+    "Legal, social and religious",
+    "Formal, informal and binding"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Facilitative was the original style."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who coined the term 'Track Two Diplomacy' in 1981?",
+   "options": [
+    "Joseph Montville",
+    "Louise Diamond",
+    "John McDonald",
+    "Joseph Folger"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Track One is official government diplomacy."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many tracks does multi-track diplomacy include?",
+   "options": [
+    "Nine",
+    "Two",
+    "Five",
+    "Three"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Coined by Louise Diamond and John McDonald."
+  },
+  {
+   "difficulty": "easy",
+   "question": "In mediation, who determines the outcome?",
+   "options": [
+    "The parties",
+    "The mediator",
+    "The judge",
+    "The lawyers"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: This is a key reason people find it satisfying."
+  },
+  {
+   "difficulty": "easy",
+   "question": "When is the best time to look into mediation, according to the course?",
+   "options": [
+    "At any stage of conflict",
+    "Only before conflict",
+    "Only after court",
+    "Never"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: 'It is never too late!'"
+  },
+  {
+   "difficulty": "easy",
+   "question": "The final step in Santa Maria and Greg's seven steps to effective mediation is:",
+   "options": [
+    "Seal the deal in writing",
+    "Choose a mediator",
+    "Prepare the mediator",
+    "Share information"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: One person should write the agreement."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to the course, western conflict resolution assumes that conflict:",
+   "options": [
+    "Can and should be fully resolved",
+    "Is always intractable",
+    "Should be ignored",
+    "Belongs to the community"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: African and Arab-Islamic cultures see many conflicts as intractable."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In western contexts, conflict is commonly seen as arising between:",
+   "options": [
+    "Individuals acting as free agents pursuing their own interests",
+    "Communities as a whole",
+    "Ancestors and the living",
+    "Clans only"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Africans see it as communal."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why is the Maasai umbilical cord cut 'reluctantly' with three mock cuts?",
+   "options": [
+    "Because all relationships are sacred and may not be severed",
+    "It is dangerous",
+    "It is the mother's wish",
+    "It brings rain"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: This expresses Osotua."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why do the Maasai meet under a dead tree with no 'oloip'?",
+   "options": [
+    "To discuss something very grave, such as a murder in the clan",
+    "For weddings",
+    "For trade",
+    "For initiation"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Shade (oloip) is for ordinary peace talks."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Mount Kenya is called 'Ol Donyio Keri' by the Maasai because:",
+   "options": [
+    "Its contrasting white glaciers and dark valleys reflect harmony living with difference",
+    "It is the highest mountain",
+    "It is a battlefield",
+    "It has no snow"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: 'In disorder, there is order.'"
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Freda Nkuttu, contrary to popular view the Acholi people are:",
+   "options": [
+    "Among the greatest peace lovers in Uganda",
+    "Warlike",
+    "Cattle raiders",
+    "Nomads"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Their culture respects traditional conflict resolution."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Karamojong cattle raids are carried out when:",
+   "options": [
+    "A father loses livestock or a young man hasn't finished paying bride price",
+    "Elders order war",
+    "Rain fails to fall",
+    "Government taxes cattle"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Ceremonies after raids try to atone for lives lost."
+  },
+  {
+   "difficulty": "medium",
+   "question": "In the Tanzanian reconciliation meeting, parties promise to abide by the elders' decision by:",
+   "options": [
+    "Sipping from a calabash of water before the crowd",
+    "Signing a paper",
+    "Paying cattle",
+    "Swearing on a book"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Taboos are also customary rules."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is a recommendation of the workshop on African traditional methods?",
+   "options": [
+    "Incorporate traditional approaches into the African legal system",
+    "Abolish elders' councils",
+    "Use only courts",
+    "Ban traditional music"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Also record elders' knowledge and add it to school curricula."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Feminists and peace activists challenge realpolitik with a method Betty Reardon calls:",
+   "options": [
+    "Intentionally imaging peace",
+    "Balance of power",
+    "Coercive diplomacy",
+    "Litigation"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Transition scenarios are 'histories of the future'."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Mediation differs from arbitration in that the mediator:",
+   "options": [
+    "Makes no decision on how the case should be resolved",
+    "Imposes a binding award",
+    "Acts as judge",
+    "Represents one side"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: The mediator guides the parties."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Evaluative mediation is modelled on:",
+   "options": [
+    "Settlement conferences held by judges",
+    "Religious rituals",
+    "Family meetings",
+    "Diplomatic summits"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It points out case weaknesses and predicts court outcomes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Transformative mediation was named by Folger and Bush in 1994 and is based on:",
+   "options": [
+    "Empowerment and recognition",
+    "Legal rights",
+    "Winning",
+    "Speed"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: In their book The Promise of Mediation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which statement about Michigan's August 2000 court rule is correct?",
+   "options": [
+    "Courts may order parties to facilitative but not evaluative processes",
+    "Courts must order evaluative mediation",
+    "Mediation was banned",
+    "Only transformative mediation is allowed"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It differentiated the two processes."
+  },
+  {
+   "difficulty": "medium",
+   "question": "The Treaty of Portsmouth negotiations used multi-track diplomacy between which delegates?",
+   "options": [
+    "Russian and Japanese",
+    "American and British",
+    "French and German",
+    "Chinese and Korean"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Local people hosted informal social events."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Jocelyn Wurzburg, why is sexual harassment especially suited to mediation?",
+   "options": [
+    "Confidentiality is prized and the conflict may be resolved without firing everyone",
+    "It is quick to prove",
+    "Courts refuse it",
+    "It is a criminal matter"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Mediation keeps relationships intact."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Mediation offers two layers of confidentiality. The second is:",
+   "options": [
+    "Private separate meetings with the mediator",
+    "Sealed court records",
+    "Police protection",
+    "Anonymous voting"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: The process itself is the first layer."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Santa Maria and Greg identify four personality types in negotiation:",
+   "options": [
+    "Directors, influencers, steady types and compliant types",
+    "Introverts, extroverts, thinkers and feelers",
+    "Hawks, doves, owls and foxes",
+    "Leaders, followers, rebels and loners"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Choose a mediator to suit the parties' types."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to US scholars cited in the course, conflict has a positive dimension because it:",
+   "options": [
+    "Acts as a catharsis for social tensions and helps redefine relationships",
+    "Always leads to war",
+    "Prevents change",
+    "Has no benefits"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: It erupts from differing data, issues, values, interests, relationships or unmet needs."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is reconciliation among the Maasai and Pokot described as not a one-time event?",
+   "options": [
+    "It happens in a series, affirming peace symbols with rituals tied to the community's memories",
+    "It is done by court order",
+    "It requires foreign mediators",
+    "It happens only once a decade"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Presented by Dr Somjee Sultan of Peace Museums Kenya."
+  },
+  {
+   "difficulty": "hard",
+   "question": "To the Kalenjin, grass symbolises peace because:",
+   "options": [
+    "Grass is pasture, pasture is milk, so grass sustains life",
+    "Grass is sacred to the gods",
+    "Grass hides warriors",
+    "Grass is used for roofing"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Neighbouring groups often share symbols."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is the Agacaca dialogue preferred at the inter-family or inter-clan level?",
+   "options": [
+    "Outside forces may misread, politicise or aggravate the conflict",
+    "It is cheaper than courts",
+    "Elders demand payment",
+    "It is required by law"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Resolve differences as soon as they arise."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which question raised by workshop participants concerns African vs western philosophy of human nature?",
+   "options": [
+    "In the West man is seen as evil by nature; what is the African view?",
+    "Who pays for mediation?",
+    "How many elders are needed?",
+    "What weapons are allowed?"
+   ],
+   "answer": 0,
+   "explanation": "M5U1: Other questions included the role of women and food and brew."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why did the workshop say African traditional methods should be lobbied for?",
+   "options": [
+    "They are simple, flexible, easy to apply and inexpensive",
+    "They are foreign",
+    "They are legally binding everywhere",
+    "They need lawyers"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: They also promote people's image and self-esteem."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Feminist epistemology differs from realpolitik ideology in that it:",
+   "options": [
+    "Is openly value-laden and takes subjectivity as its starting point",
+    "Claims complete objectivity",
+    "Sees the world as a competition of states",
+    "Rejects dialogue"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: It is reflexive and states its own position."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Belenky et al., for women confirmation and community are:",
+   "options": [
+    "Prerequisites rather than consequences of development",
+    "Irrelevant",
+    "Consequences of development",
+    "Obstacles to learning"
+   ],
+   "answer": 0,
+   "explanation": "M5U2: Unlike traditional male learning models."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In facilitative mediation, the mediator:",
+   "options": [
+    "Asks questions, seeks interests behind positions, and does not recommend outcomes",
+    "Predicts court results",
+    "Gives legal opinions",
+    "Decides the case"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: It grew up in volunteer community dispute centres."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Critics of evaluative mediation call it:",
+   "options": [
+    "Coercive, top-down, heavy-handed and not impartial",
+    "Too idealistic",
+    "Too slow",
+    "Not legal enough"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Transformative mediation is criticised as too idealistic."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Imperati and Riskin argue that the mediation styles are:",
+   "options": [
+    "A continuum from least to most interventionist",
+    "Completely distinct",
+    "Illegal",
+    "Identical"
+   ],
+   "answer": 0,
+   "explanation": "M5U3: Folger and Bush see more distinct differences."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why do Santa Maria and Greg warn against disclosing too much early in mediation?",
+   "options": [
+    "The opponent will make an offer based on that early understanding",
+    "It's illegal",
+    "The mediator will leave",
+    "It wastes paper"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Reveal your position in stages."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to Santa Maria and Greg, a directing-type mediator with directing parties may produce:",
+   "options": [
+    "A quick but perhaps premature settlement that shortchanges the client",
+    "No settlement",
+    "A perfect settlement",
+    "A court case"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: An influencing-type mediator keeps directors talking."
+  },
+  {
+   "difficulty": "hard",
+   "question": "When making counteroffers in mediation, which should you NOT consider?",
+   "options": [
+    "How long the mediation has already taken",
+    "The client's bottom line",
+    "The last offer discussed",
+    "The history of give and take"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Good results can come at any hour."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should the written case overview for the mediator be stamped confidential?",
+   "options": [
+    "It is the lawyer's work product reflecting mental impressions of the case",
+    "It contains secret prices",
+    "The law forbids sharing",
+    "It is incomplete"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Hand-deliver it just before mediation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which state is said to have adopted mediator qualification requirements and a disciplinary process for mediators?",
+   "options": [
+    "Florida",
+    "Texas",
+    "Michigan",
+    "Illinois"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Impartiality is mandatory there."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why should one person write the mediated agreement?",
+   "options": [
+    "It reduces errors from too many hands creating the document",
+    "It saves money",
+    "It is required by law",
+    "The mediator insists"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: All parties give input and sign it."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the course, a 'non-negotiable' point is best conveyed to the other side:",
+   "options": [
+    "Through the mediator, to avoid provoking an equally non-negotiable response",
+    "Directly and forcefully",
+    "Never",
+    "In writing only"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Use the mediator as a messenger."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Mediation is described as a non-adversarial process that can combine elements of:",
+   "options": [
+    "Show-and-tell and poker",
+    "War and peace",
+    "Law and religion",
+    "Trade and diplomacy"
+   ],
+   "answer": 0,
+   "explanation": "M5U4: Each side wants to mould the settlement to its benefit."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Conflict used as a strategy is described as an attempt to:",
+   "options": [
+    "Coerce power after understanding and reason fail",
+    "Avoid all change",
+    "Keep the status quo",
+    "Hide problems"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Groups use it to gain recognition and draw attention."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which community organiser advocated using conflict to 'establish a creative tension within the establishment'?",
+   "options": [
+    "Saul Alinsky",
+    "Kenneth Boulding",
+    "Alvin Toffler",
+    "Hadyn Olsen"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Robinson and Clifford, 1974."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Boycotts and sit-ins are examples of:",
+   "options": [
+    "Non-violent disruptive tactics",
+    "Violent tactics",
+    "Mediation",
+    "Adjudication"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Tactics range from non-violent protest to violence."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Boulding's three methods of ending conflict are avoidance, conquest and:",
+   "options": [
+    "Procedural resolution (reconciliation, compromise or award)",
+    "War",
+    "Litigation only",
+    "Silence"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Procedural resolution suits community development best."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The first step in managing conflict, according to the course, is to:",
+   "options": [
+    "Recognise and acknowledge that conflict exists",
+    "Negotiate",
+    "Live with conflict",
+    "Make adjustments"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Know exactly what the conflict is about."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The last suggestion for managing conflict in the course is:",
+   "options": [
+    "Live with conflict; not all conflicts can be resolved",
+    "Always win",
+    "Avoid every conflict",
+    "Call the police"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Some parties won't compromise or capitulate."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who is the workplace adviser quoted on conflict and harassment in the workplace?",
+   "options": [
+    "Hadyn Olsen",
+    "Andrea Needham",
+    "Charlotte Raynor",
+    "Alvin Toffler"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Conflict in the workplace takes many forms."
+  },
+  {
+   "difficulty": "easy",
+   "question": "One of the most common forms of complex harmful behaviour at work is:",
+   "options": [
+    "Workplace bullying",
+    "Overtime",
+    "Teamwork",
+    "Training"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: It is as common and complex in adults as in children."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Griffith University research suggests how many people experience workplace bullying?",
+   "options": [
+    "One in four",
+    "One in ten",
+    "One in a hundred",
+    "Everyone"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: In some workplaces it can be as high as 80%."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'A Summary Review of Literature Relating to Workplace Bullying' (1997)?",
+   "options": [
+    "Charlotte Raynor and Helge Hoel",
+    "Fisher and Ury",
+    "Folger and Bush",
+    "Bull and Watson"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: They list five common forms of bullying."
+  },
+  {
+   "difficulty": "easy",
+   "question": "The International Labour Organisation estimates workplace bullying to be how much more common than sexual harassment?",
+   "options": [
+    "Four times",
+    "Twice",
+    "Ten times",
+    "Half as common"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: ILO estimate."
+  },
+  {
+   "difficulty": "easy",
+   "question": "How many principles for constructive conflict does the course give?",
+   "options": [
+    "Three",
+    "Five",
+    "Seven",
+    "Two"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Positive mentality, open communication, management systems."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Which company is cited as leading the way in conflict management systems?",
+   "options": [
+    "Levi-Strauss",
+    "Coca-Cola",
+    "Shell",
+    "Nokia"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Including in-house mediators and neutral mediation."
+  },
+  {
+   "difficulty": "easy",
+   "question": "Who wrote 'Future Shock', 'The Third Wave' and 'Powershift'?",
+   "options": [
+    "Alvin Toffler",
+    "Saul Alinsky",
+    "Kenneth Boulding",
+    "Andrea Needham"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: He calls for new ideas in conflict theory."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Steuart (1974) told community development professionals that conflict:",
+   "options": [
+    "Is a major determinant of change and may even be appropriate to stimulate",
+    "Must always be avoided",
+    "Has no role in change",
+    "Is always violent"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Professionals are divided on its use."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which risk of using conflict did Schaller identify?",
+   "options": [
+    "Non-violent conflict may turn violent, or the wrong 'enemy' may be identified",
+    "It never works",
+    "It is illegal",
+    "It is too cheap"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Conflict may also produce unexpected results."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Robinson and Clifford advocate:",
+   "options": [
+    "Managing conflict toward constructive action, since it can seldom be completely resolved",
+    "Eliminating all conflict",
+    "Ignoring conflict",
+    "Using force"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Managed conflict becomes a positive force."
+  },
+  {
+   "difficulty": "medium",
+   "question": "According to Parker (1974), unmanaged conflict leads to:",
+   "options": [
+    "Delays, disinterest, lack of action and even breakdown of the group",
+    "Faster decisions",
+    "More participation",
+    "Higher morale"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Individuals may withdraw from groups."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Boulding said the biggest problem in developing institutions of conflict control is:",
+   "options": [
+    "Catching conflicts young",
+    "Funding them",
+    "Finding judges",
+    "Writing laws"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Conflicts are often left until too late to resolve peacefully."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Why does the course say conquest is seldom applicable to community development?",
+   "options": [
+    "It means eliminating all other points of view",
+    "It is too slow",
+    "It is too cheap",
+    "It needs a mediator"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Procedural resolution is more appropriate."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Nierenberg (1968) defines negotiating as:",
+   "options": [
+    "Whenever people exchange ideas with the intention of changing relationships",
+    "Only formal labour bargaining",
+    "Going to court",
+    "Voting"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Labour dispute techniques can aid community problem-solving."
+  },
+  {
+   "difficulty": "medium",
+   "question": "What does the course say about the Western middle class's anti-conflict orientation?",
+   "options": [
+    "It is especially useful to those who use a conflict strategy",
+    "It ends all conflict",
+    "It encourages violence",
+    "It has no effect"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Leaders find conflict embarrassing and distasteful."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Hadyn Olsen places workplace conflict on a spectrum from opposing needs, goals and values to:",
+   "options": [
+    "Human dysfunctions like prejudice, misplaced aggression and power plays",
+    "Simple misunderstandings only",
+    "Pay disputes only",
+    "Holidays"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: The dysfunctional end is much harder to manage."
+  },
+  {
+   "difficulty": "medium",
+   "question": "One study found that what share of work-related stress came from harmful relationship problems at work?",
+   "options": [
+    "30-50%",
+    "5-10%",
+    "80-90%",
+    "None"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: These problems are often not identified or addressed."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Which is one of Raynor and Hoel's five forms of workplace bullying?",
+   "options": [
+    "Isolation",
+    "Promotion",
+    "Bonuses",
+    "Training"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Others are threats to professional status, threats to personal standing, overwork and destabilisation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Name-calling, insults and teasing are classed by Raynor and Hoel as:",
+   "options": [
+    "Threats to personal standing",
+    "Destabilisation",
+    "Overwork",
+    "Isolation"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Belittling opinions counts as a threat to professional status."
+  },
+  {
+   "difficulty": "medium",
+   "question": "Griffith University estimated that bullying costs the Australian economy:",
+   "options": [
+    "$13-36 billion a year",
+    "$1 million a year",
+    "$500 billion a year",
+    "Nothing"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Through absenteeism, turnover, stress and litigation."
+  },
+  {
+   "difficulty": "medium",
+   "question": "A 'Learning Organisation' views conflict as:",
+   "options": [
+    "A means of continuous improvement",
+    "Something to suppress",
+    "A firing offence",
+    "Irrelevant"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Conflict-avoidant workplaces let bullying thrive."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say avoidance of conflict should only be chosen after explicit recognition?",
+   "options": [
+    "Avoidance often intensifies hostility and causes bigger problems later",
+    "Avoidance is illegal",
+    "Avoidance always works",
+    "Avoidance is cheapest"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: It may sometimes be best, but only after examining alternatives."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Redefining a goal in terms of new means, such as a new bond issue instead of depleting existing funds, is an example of:",
+   "options": [
+    "Compromise through adjusting means toward an accepted goal",
+    "Conquest",
+    "Avoidance",
+    "Escalation"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Compromise modifies territories, values, goals or policies."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Which is advised when facilitating communication in conflict?",
+   "options": [
+    "Stay on issues, not people, and provide tact so parties can save face",
+    "Suppress constructive disagreement",
+    "Keep discussion emotional",
+    "Limit who may speak"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Accurate communication and feedback are essential for negotiation."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In negotiation, the course advises converting divergent interests into:",
+   "options": [
+    "Channels of common desire, emphasising points of agreement",
+    "Legal claims",
+    "Threats",
+    "Separate deals"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Don't dwell on points of difference."
+  },
+  {
+   "difficulty": "hard",
+   "question": "The course's overall view of conflict as a strategy for social change is that conflict:",
+   "options": [
+    "Can act as a healer in society, balancing its negative image",
+    "Is always destructive",
+    "Should be banned",
+    "Is only used selfishly"
+   ],
+   "answer": 0,
+   "explanation": "M6U1: Understanding it helps handle conflict situations."
+  },
+  {
+   "difficulty": "hard",
+   "question": "According to the quote in the course, what is often 'virtually irrelevant' once the bullying cycle starts?",
+   "options": [
+    "The original conflict or disagreement that set it off",
+    "The bully's personality",
+    "The victim",
+    "The workplace"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: The bullying takes on a life of its own."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course call some bullying 'psycho-pathological'?",
+   "options": [
+    "It is so deeply ingrained it can't change without specific long-term treatment",
+    "It is caused by illness",
+    "It is legal",
+    "It only occurs in schools"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Such bullies need specialised intervention."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Setting impossible deadlines, isolating people, then using poor performance against them illustrates bullying that is:",
+   "options": [
+    "Subtle and complex, often in senior management",
+    "Obvious verbal abuse",
+    "Physical violence",
+    "Sexual harassment"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Studied by Andrea Needham in New Zealand."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Raynor and Hoel's 'destabilisation' includes:",
+   "options": [
+    "Failing to give credit, meaningless tasks, removing responsibility and shifting goalposts",
+    "Name-calling",
+    "Blocking training",
+    "Impossible deadlines"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Blocking training is isolation; impossible deadlines are overwork."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why is bullying in senior management especially harmful?",
+   "options": [
+    "Culture is set by those at the top, so it sets the tone for the whole organisation",
+    "Managers are paid more",
+    "It is easier to detect",
+    "It is legal"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Studies show managers are responsible for 80% of bullying."
+  },
+  {
+   "difficulty": "hard",
+   "question": "In one organisation, a department with a bullying manager had a staff turnover rate:",
+   "options": [
+    "Four times higher than elsewhere",
+    "The same as elsewhere",
+    "Lower than elsewhere",
+    "Twice as low"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Turnover can cost 50-150% of a salary."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why does the course say many managers handle conflict badly?",
+   "options": [
+    "They lack people skills, so they become conflict-avoidant or aggressive",
+    "They are too busy",
+    "They are too young",
+    "They have no authority"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: True leadership inspires, models values and facilitates solutions."
+  },
+  {
+   "difficulty": "hard",
+   "question": "After developing conflict management systems, the National Bank of Canada reduced legal costs by:",
+   "options": [
+    "85%",
+    "10%",
+    "50%",
+    "100%"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Disputes fell 50% and dispute calls 55%."
+  },
+  {
+   "difficulty": "hard",
+   "question": "A 1998 survey of 100 US HR executives found what share had written conflict policies?",
+   "options": [
+    "86%",
+    "10%",
+    "50%",
+    "100%"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: 63% trained managers and 57% had grievance procedures."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Why do staff often avoid using workplace complaints systems?",
+   "options": [
+    "They see them as biased, unsafe or ineffective",
+    "They prefer litigation",
+    "They are too expensive",
+    "They don't need them"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: Few organisations have effective staff complaints procedures."
+  },
+  {
+   "difficulty": "hard",
+   "question": "Toffler says the real weakness is the lack of conflict resolution methods other than:",
+   "options": [
+    "Litigation and guns",
+    "Mediation",
+    "Negotiation",
+    "Dialogue"
+   ],
+   "answer": 0,
+   "explanation": "M6U2: New ideas in conflict theory are needed."
+  }
+ ]
+}

@@ -153,3 +153,7 @@ button:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
 .music-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
 .vol { margin-top: 14px; }
 input[type=range] { padding: 0; height: 6px; accent-color: var(--coral); background: var(--line); border: 0; }
+
+.exam-info { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.exam-info span { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-size: 13px; color: var(--muted); }
+.exam-info b { color: var(--ink); font-size: 15px; margin-right: 4px; }
