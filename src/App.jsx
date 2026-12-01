@@ -33,6 +33,26 @@ function getSession() {
   try { return JSON.parse(localStorage.getItem(SESSION_KEY)); } catch { return null; }
 }
 
+function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+}
+
+// Study streak: consecutive days with at least one finished test.
+function getStreak() {
+  try {
+    const s = JSON.parse(localStorage.getItem("cbt-streak")) || { last: "", count: 0 };
+    const y = new Date(); y.setDate(y.getDate() - 1);
+    const yesterday = `${y.getFullYear()}-${y.getMonth() + 1}-${y.getDate()}`;
+    return s.last === today() || s.last === yesterday ? s : { last: s.last, count: 0 };
+  } catch { return { last: "", count: 0 }; }
+}
+
+function greeting() {
+  const h = new Date().getHours();
+  return h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
+}
+
 function getHistory() {
   try { return JSON.parse(localStorage.getItem("cbt-history") || "[]"); } catch { return []; }
 }
@@ -52,6 +72,7 @@ export default function App() {
   // The love note shows every time the site is opened or refreshed.
   const [splash, setSplash] = useState(true);
   const [history, setHistory] = useState(getHistory);
+  const [streak, setStreak] = useState(getStreak);
   const [confirming, setConfirming] = useState(false);
 
   const selected = courses.find((c) => c.code === course);
@@ -98,6 +119,11 @@ export default function App() {
     setHistory(next);
     store.set("cbt-history", JSON.stringify(next));
     store.remove(SESSION_KEY);
+    if (streak.last !== today()) {
+      const s = { last: today(), count: streak.count + 1 };
+      setStreak(s);
+      store.set("cbt-streak", JSON.stringify(s));
+    }
     setScreen("result");
   }
 
@@ -148,7 +174,22 @@ export default function App() {
   if (screen === "home") {
     return (
       <div className="container">
-        <h1>{SITE_NAME} <span className="heart">♥</span></h1>
+        <div className="hello">
+          <small>{greeting()}</small>
+          <h1>Homie <span className="heart">♥</span></h1>
+          <p className="muted">{SITE_NAME}</p>
+        </div>
+        <div className="stats">
+          <div className="stat">
+            <b>{streak.count}</b><span>day streak</span>
+            <div className="bar"><i style={{ width: `${Math.min(streak.count, 7) / 7 * 100}%` }} /></div>
+          </div>
+          <div className="stat"><b>{history.length}</b><span>tests taken</span></div>
+          <div className="stat">
+            <b>{history.length ? Math.max(...history.map((h) => Math.round((h.score / h.total) * 100))) : 0}%</b>
+            <span>best score</span>
+          </div>
+        </div>
         {paused && (
           <div className="card resume">
             <h3>Test in progress</h3>
@@ -210,6 +251,7 @@ export default function App() {
           <span>{course} · Question {current + 1} of {quiz.length}</span>
           {minutes > 0 && <span className={`timer ${timeLeft < 60 ? "low" : ""}`}>{mm}:{ss}</span>}
         </div>
+        <div className="progress"><i style={{ width: `${((current + 1) / quiz.length) * 100}%` }} /></div>
         <div className="card">
           <span className={`badge ${q.difficulty}`}>{q.difficulty}</span>
           <h2>{q.question}</h2>
@@ -274,7 +316,9 @@ export default function App() {
   return (
     <div className="container">
       <div className="card center">
-        <h1>{score} / {quiz.length}</h1>
+        <div className="score-ring" style={{ background: `conic-gradient(${pct >= 50 ? "var(--mint)" : "var(--coral)"} ${pct * 3.6}deg, var(--line) 0)` }}>
+          <div><b>{score}/{quiz.length}</b></div>
+        </div>
         <p className={`pct ${pct >= 50 ? "pass" : "fail"}`}>{pct}%</p>
         <button className="primary" onClick={() => setScreen("home")}>Back to home</button>
       </div>
