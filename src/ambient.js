@@ -1,5 +1,5 @@
 // Calm focus sounds generated live with the Web Audio API (no audio files).
-// Modes: "pads" (slow, soft chords), "rain" (gentle rainfall), "brown" (deep steady noise).
+// Modes: "pads" (slow, soft chords) and "piano" (gentle, sparse piano notes).
 
 const CHORDS = [
   [130.81, 196.0, 246.94, 329.63], // Cmaj7
@@ -23,44 +23,69 @@ function ensureCtx() {
   if (ctx.state === "suspended") ctx.resume();
 }
 
-function noiseBuffer(brown) {
-  const len = ctx.sampleRate * 4;
-  const buf = ctx.createBuffer(1, len, ctx.sampleRate);
-  const data = buf.getChannelData(0);
-  let last = 0;
-  for (let i = 0; i < len; i++) {
-    const white = Math.random() * 2 - 1;
-    if (brown) {
-      last = (last + 0.02 * white) / 1.02;
-      data[i] = last * 3.5;
-    } else data[i] = white;
-  }
-  return buf;
+// Soft piano: sparse notes from a calm C major pentatonic scale, each with a
+// gentle hammer attack and long natural decay, through a light echo.
+const PIANO_NOTES = [261.63, 293.66, 329.63, 392.0, 440.0, 523.25, 587.33, 659.25];
+const PIANO_BASS = [130.81, 110.0, 87.31, 98.0];
+
+function makeEcho() {
+  const delay = ctx.createDelay();
+  delay.delayTime.value = 0.45;
+  const feedback = ctx.createGain();
+  feedback.gain.value = 0.28;
+  const wet = ctx.createGain();
+  wet.gain.value = 0.35;
+  delay.connect(feedback).connect(delay);
+  delay.connect(wet).connect(master);
+  return delay;
 }
 
-function startNoise(brown) {
-  const src = ctx.createBufferSource();
-  src.buffer = noiseBuffer(brown);
-  src.loop = true;
-  const filter = ctx.createBiquadFilter();
-  filter.type = brown ? "lowpass" : "bandpass";
-  filter.frequency.value = brown ? 500 : 1200;
-  filter.Q.value = brown ? 0.5 : 0.4;
-  const g = ctx.createGain();
-  g.gain.value = brown ? 0.9 : 0.5;
-  src.connect(filter).connect(g).connect(master);
-  src.start();
-  nodes.push(src);
-  if (!brown) {
-    // Slowly vary the rain's intensity so it feels natural.
-    const lfo = ctx.createOscillator();
-    const depth = ctx.createGain();
-    lfo.frequency.value = 0.07;
-    depth.gain.value = 0.15;
-    lfo.connect(depth).connect(g.gain);
-    lfo.start();
-    nodes.push(lfo);
-  }
+function pianoNote(freq, when, loud, echo) {
+  const tone = ctx.createBiquadFilter();
+  tone.type = "lowpass";
+  tone.frequency.setValueAtTime(2200, when);
+  tone.frequency.exponentialRampToValueAtTime(600, when + 2.5);
+  const env = ctx.createGain();
+  env.gain.setValueAtTime(0, when);
+  env.gain.linearRampToValueAtTime(loud, when + 0.015);
+  env.gain.exponentialRampToValueAtTime(loud * 0.35, when + 0.6);
+  env.gain.exponentialRampToValueAtTime(0.0001, when + 4.5);
+  tone.connect(env);
+  env.connect(master);
+  env.connect(echo);
+  // Fundamental plus two quiet overtones gives a warm piano-like timbre.
+  [[1, 1], [2, 0.25], [3, 0.08]].forEach(([mult, level]) => {
+    const osc = ctx.createOscillator();
+    osc.type = mult === 1 ? "triangle" : "sine";
+    osc.frequency.value = freq * mult;
+    const g = ctx.createGain();
+    g.gain.value = level;
+    osc.connect(g).connect(tone);
+    osc.start(when);
+    osc.stop(when + 4.6);
+    nodes.push(osc);
+  });
+}
+
+function startPiano() {
+  const echo = makeEcho();
+  let bar = 0;
+  const phrase = () => {
+    const now = ctx.currentTime + 0.05;
+    pianoNote(PIANO_BASS[bar % PIANO_BASS.length], now, 0.16, echo);
+    let t = now + 0.9;
+    const count = 2 + Math.floor(Math.random() * 3);
+    let idx = Math.floor(Math.random() * PIANO_NOTES.length);
+    for (let i = 0; i < count; i++) {
+      // Move by small steps so the melody wanders gently.
+      idx = Math.max(0, Math.min(PIANO_NOTES.length - 1, idx + Math.floor(Math.random() * 5) - 2));
+      pianoNote(PIANO_NOTES[idx], t, 0.09 + Math.random() * 0.04, echo);
+      t += 0.8 + Math.random() * 0.9;
+    }
+    bar++;
+  };
+  phrase();
+  timers.push(setInterval(phrase, 5200));
 }
 
 function playChord(chord) {
@@ -97,8 +122,8 @@ export function startAmbient(mode, volume) {
   try {
     ensureCtx();
     stopSources();
-    if (mode === "pads") startPads();
-    else startNoise(mode === "brown");
+    if (mode === "piano") startPiano();
+    else startPads();
     master.gain.cancelScheduledValues(ctx.currentTime);
     master.gain.setTargetAtTime(volume, ctx.currentTime, 0.8);
     return true;

@@ -3,7 +3,7 @@ import { courses, summaries } from "./data/index.js";
 import Splash, { SITE_NAME } from "./Splash.jsx";
 import { startAmbient, stopAmbient, setAmbientVolume } from "./ambient.js";
 
-const SOUNDS = [["pads", "Soft pads"], ["rain", "Rain"], ["brown", "Deep hum"]];
+const SOUNDS = [["pads", "Soft pads"], ["piano", "Piano"]];
 
 const LEVELS = ["easy", "medium", "hard", "mixed"];
 const MIXED_COUNT = 80; // mixed tests draw this many questions from all levels
@@ -78,7 +78,11 @@ export default function App() {
   const [streak, setStreak] = useState(getStreak);
   // Focus music: off by default; mode and volume are remembered.
   const [music, setMusic] = useState(() => {
-    try { return { mode: "pads", volume: 0.5, ...JSON.parse(localStorage.getItem("cbt-music")), on: false }; }
+    try {
+      const saved = { mode: "pads", volume: 0.5, ...JSON.parse(localStorage.getItem("cbt-music")) };
+      if (!["pads", "piano"].includes(saved.mode)) saved.mode = "pads";
+      return { ...saved, on: false };
+    }
     catch { return { mode: "pads", volume: 0.5, on: false }; }
   });
   const [musicOpen, setMusicOpen] = useState(false);
