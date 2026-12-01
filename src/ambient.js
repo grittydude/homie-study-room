@@ -13,6 +13,15 @@ let master = null;
 let nodes = [];
 let timers = [];
 
+// Keep a list of playing oscillators so they can be stopped; drop each when it ends.
+function track(osc) {
+  nodes.push(osc);
+  osc.onended = () => {
+    const i = nodes.indexOf(osc);
+    if (i >= 0) nodes.splice(i, 1);
+  };
+}
+
 function ensureCtx() {
   if (!ctx) {
     ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -23,10 +32,17 @@ function ensureCtx() {
   if (ctx.state === "suspended") ctx.resume();
 }
 
-// Soft piano: sparse notes from a calm C major pentatonic scale, each with a
-// gentle hammer attack and long natural decay, through a light echo.
-const PIANO_NOTES = [261.63, 293.66, 329.63, 392.0, 440.0, 523.25, 587.33, 659.25];
-const PIANO_BASS = [130.81, 110.0, 87.31, 98.0];
+// Soft piano: a steady, flowing arpeggio over a looping four-chord progression
+// (Cmaj7, Am7, Fmaj7, G6). An even, predictable rhythm is easy to tune out.
+const PIANO_PROGRESSION = [
+  { bass: 65.41, tones: [261.63, 329.63, 392.0, 493.88] }, // Cmaj7
+  { bass: 55.0, tones: [220.0, 261.63, 329.63, 392.0] }, // Am7
+  { bass: 43.65, tones: [220.0, 261.63, 349.23, 440.0] }, // Fmaj7
+  { bass: 49.0, tones: [246.94, 293.66, 392.0, 329.63] }, // G6
+];
+// Up-and-down pattern through the four chord tones (indexes), 8 notes per chord.
+const ARP = [0, 1, 2, 3, 2, 1, 2, 1];
+const STEP = 0.6; // seconds between notes
 
 function makeEcho() {
   const delay = ctx.createDelay();
@@ -40,21 +56,21 @@ function makeEcho() {
   return delay;
 }
 
-function pianoNote(freq, when, loud, echo) {
+function pianoNote(freq, when, loud, echo, decay = 4.5) {
   const tone = ctx.createBiquadFilter();
   tone.type = "lowpass";
-  tone.frequency.setValueAtTime(2200, when);
-  tone.frequency.exponentialRampToValueAtTime(600, when + 2.5);
+  tone.frequency.setValueAtTime(1500, when);
+  tone.frequency.exponentialRampToValueAtTime(500, when + 2);
   const env = ctx.createGain();
   env.gain.setValueAtTime(0, when);
-  env.gain.linearRampToValueAtTime(loud, when + 0.015);
+  env.gain.linearRampToValueAtTime(loud, when + 0.03);
   env.gain.exponentialRampToValueAtTime(loud * 0.35, when + 0.6);
-  env.gain.exponentialRampToValueAtTime(0.0001, when + 4.5);
+  env.gain.exponentialRampToValueAtTime(0.0001, when + decay);
   tone.connect(env);
   env.connect(master);
   env.connect(echo);
   // Fundamental plus two quiet overtones gives a warm piano-like timbre.
-  [[1, 1], [2, 0.25], [3, 0.08]].forEach(([mult, level]) => {
+  [[1, 1], [2, 0.18], [3, 0.05]].forEach(([mult, level]) => {
     const osc = ctx.createOscillator();
     osc.type = mult === 1 ? "triangle" : "sine";
     osc.frequency.value = freq * mult;
@@ -62,30 +78,33 @@ function pianoNote(freq, when, loud, echo) {
     g.gain.value = level;
     osc.connect(g).connect(tone);
     osc.start(when);
-    osc.stop(when + 4.6);
-    nodes.push(osc);
+    osc.stop(when + decay + 0.1);
+    track(osc);
   });
 }
 
 function startPiano() {
   const echo = makeEcho();
   let bar = 0;
-  const phrase = () => {
-    const now = ctx.currentTime + 0.05;
-    pianoNote(PIANO_BASS[bar % PIANO_BASS.length], now, 0.16, echo);
-    let t = now + 0.9;
-    const count = 2 + Math.floor(Math.random() * 3);
-    let idx = Math.floor(Math.random() * PIANO_NOTES.length);
-    for (let i = 0; i < count; i++) {
-      // Move by small steps so the melody wanders gently.
-      idx = Math.max(0, Math.min(PIANO_NOTES.length - 1, idx + Math.floor(Math.random() * 5) - 2));
-      pianoNote(PIANO_NOTES[idx], t, 0.09 + Math.random() * 0.04, echo);
-      t += 0.8 + Math.random() * 0.9;
-    }
+  let next = ctx.currentTime + 0.1;
+  const scheduleBar = () => {
+    const chord = PIANO_PROGRESSION[bar % PIANO_PROGRESSION.length];
+    // Soft, long bass note under each chord.
+    pianoNote(chord.bass * 2, next, 0.1, echo, 6);
+    ARP.forEach((idx, i) => {
+      const accent = i % 4 === 0 ? 0.075 : 0.055;
+      const humanize = (Math.random() - 0.5) * 0.02;
+      pianoNote(chord.tones[idx], next + i * STEP + humanize, accent, echo, 3.5);
+    });
+    next += ARP.length * STEP;
     bar++;
   };
-  phrase();
-  timers.push(setInterval(phrase, 5200));
+  // Schedule a little ahead so timing stays smooth.
+  scheduleBar();
+  scheduleBar();
+  timers.push(setInterval(() => {
+    if (next - ctx.currentTime < ARP.length * STEP) scheduleBar();
+  }, 500));
 }
 
 function playChord(chord) {
@@ -107,7 +126,7 @@ function playChord(chord) {
     osc.connect(g).connect(filter);
     osc.start(now);
     osc.stop(now + 11.5);
-    nodes.push(osc);
+    track(osc);
   });
 }
 
