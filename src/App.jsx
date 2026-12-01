@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
 import { courses, summaries } from "./data/index.js";
 import Splash, { SITE_NAME } from "./Splash.jsx";
+import { startAmbient, stopAmbient, setAmbientVolume } from "./ambient.js";
+
+const SOUNDS = [["pads", "Soft pads"], ["rain", "Rain"], ["brown", "Deep hum"]];
 
 const LEVELS = ["easy", "medium", "hard", "mixed"];
 const MIXED_COUNT = 80; // mixed tests draw this many questions from all levels
@@ -73,6 +76,26 @@ export default function App() {
   const [splash, setSplash] = useState(true);
   const [history, setHistory] = useState(getHistory);
   const [streak, setStreak] = useState(getStreak);
+  // Focus music: off by default; mode and volume are remembered.
+  const [music, setMusic] = useState(() => {
+    try { return { mode: "pads", volume: 0.5, ...JSON.parse(localStorage.getItem("cbt-music")), on: false }; }
+    catch { return { mode: "pads", volume: 0.5, on: false }; }
+  });
+  const [musicOpen, setMusicOpen] = useState(false);
+
+  function updateMusic(next) {
+    const m = { ...music, ...next };
+    if (m.on && (!music.on || m.mode !== music.mode)) {
+      if (!startAmbient(m.mode, m.volume * 0.6)) m.on = false;
+    } else if (!m.on && music.on) stopAmbient();
+    else if (m.on && m.volume !== music.volume) setAmbientVolume(m.volume * 0.6);
+    setMusic(m);
+    store.set("cbt-music", JSON.stringify({ mode: m.mode, volume: m.volume }));
+  }
+
+  useEffect(() => {
+    if (screen !== "quiz" && music.on) { stopAmbient(); setMusic((m) => ({ ...m, on: false })); }
+  }, [screen]); // eslint-disable-line react-hooks/exhaustive-deps
   const [confirming, setConfirming] = useState(false);
 
   const selected = courses.find((c) => c.code === course);
@@ -249,8 +272,34 @@ export default function App() {
       <div className="container">
         <div className="topbar">
           <span>{course} · Question {current + 1} of {quiz.length}</span>
-          {minutes > 0 && <span className={`timer ${timeLeft < 60 ? "low" : ""}`}>{mm}:{ss}</span>}
+          <span className="topbar-right">
+            <button className={`music-btn ${music.on ? "on" : ""}`} onClick={() => setMusicOpen(!musicOpen)}
+              aria-label="Focus music" aria-expanded={musicOpen}>
+              <span className="eq" aria-hidden="true"><i /><i /><i /></span>{music.on ? "Playing" : "Music"}
+            </button>
+            {minutes > 0 && <span className={`timer ${timeLeft < 60 ? "low" : ""}`}>{mm}:{ss}</span>}
+          </span>
         </div>
+        {musicOpen && (
+          <div className="card music-panel">
+            <div className="music-row">
+              <b>Focus music</b>
+              <button className={music.on ? "primary" : ""} onClick={() => updateMusic({ on: !music.on })}>
+                {music.on ? "Pause" : "Play"}
+              </button>
+            </div>
+            <div className="chips">
+              {SOUNDS.map(([id, name]) => (
+                <button key={id} className={`chip ${music.mode === id ? "active" : ""}`}
+                  onClick={() => updateMusic({ mode: id, on: true })}>{name}</button>
+              ))}
+            </div>
+            <label className="vol">Volume
+              <input type="range" min="0" max="1" step="0.05" value={music.volume}
+                onChange={(e) => updateMusic({ volume: +e.target.value })} />
+            </label>
+          </div>
+        )}
         <div className="progress"><i style={{ width: `${((current + 1) / quiz.length) * 100}%` }} /></div>
         <div className="card">
           <span className={`badge ${q.difficulty}`}>{q.difficulty}</span>

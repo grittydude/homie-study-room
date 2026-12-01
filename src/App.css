@@ -138,3 +138,18 @@ button:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 @media (max-width: 480px) { .stats { gap: 6px; } .stat { padding: 10px; } .stat b { font-size: 18px; } .card h2 { font-size: 18px; } }
+
+/* Focus music */
+.topbar-right { display: flex; gap: 8px; align-items: center; }
+.music-btn { display: flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 10px; font-size: 13px; }
+.music-btn.on { border-color: var(--coral); color: var(--coral); }
+.eq { display: inline-flex; gap: 2px; align-items: flex-end; height: 12px; }
+.eq i { width: 3px; height: 4px; background: currentColor; border-radius: 2px; }
+.music-btn.on .eq i { animation: eq 1s ease-in-out infinite; }
+.music-btn.on .eq i:nth-child(2) { animation-delay: .2s; }
+.music-btn.on .eq i:nth-child(3) { animation-delay: .4s; }
+@keyframes eq { 0%,100% { height: 4px; } 50% { height: 12px; } }
+.music-panel { padding: 16px; }
+.music-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.vol { margin-top: 14px; }
+input[type=range] { padding: 0; height: 6px; accent-color: var(--coral); background: var(--line); border: 0; }
