@@ -1,11 +1,11 @@
 import { useEffect, useState } from "react";
 
 // Change these to make it yours.
-export const SITE_NAME = "Favvysmiles's Study Room";
+export const SITE_NAME = "Homie's Study Room";
 const SIGNED_BY = "Yours, always";
 
 const LINES = [
-  "Hey Favvysmiles,",
+  "Hey Homie,",
   "I built this little place just for you.",
   "Every question, every note, every line of it was made thinking of you: your late nights, your tired eyes, and that brilliant mind I'm always proud of.",
   "I can't sit the exam for you, but I can sit beside you in every question here.",
