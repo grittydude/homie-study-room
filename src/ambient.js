@@ -22,6 +22,43 @@ function track(osc) {
   };
 }
 
+// A short silent WAV, looped through an <audio> element while music plays.
+// On iPhone/iPad this moves Safari into "media playback" mode, so the music
+// is heard even when the ring/silent switch is on.
+let silentEl = null;
+function silentWavUrl() {
+  const rate = 8000, samples = 4000; // 0.5 s, 8-bit mono
+  const buf = new Uint8Array(44 + samples);
+  const v = new DataView(buf.buffer);
+  const str = (o, s) => [...s].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+  str(0, "RIFF"); v.setUint32(4, 36 + samples, true); str(8, "WAVE");
+  str(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true);
+  str(36, "data"); v.setUint32(40, samples, true);
+  buf.fill(128, 44); // 128 = silence for 8-bit audio
+  return URL.createObjectURL(new Blob([buf], { type: "audio/wav" }));
+}
+
+function unlockSafari() {
+  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch { /* unsupported */ }
+  try {
+    if (!silentEl) {
+      silentEl = new Audio(silentWavUrl());
+      silentEl.loop = true;
+      silentEl.setAttribute("playsinline", "");
+    }
+    silentEl.play().catch(() => {});
+  } catch { /* ignore */ }
+  // Play one silent sample through Web Audio inside the tap to wake it up.
+  try {
+    const b = ctx.createBuffer(1, 1, 22050);
+    const s = ctx.createBufferSource();
+    s.buffer = b;
+    s.connect(ctx.destination);
+    s.start(0);
+  } catch { /* ignore */ }
+}
+
 function ensureCtx() {
   if (!ctx) {
     ctx = new (window.AudioContext || window.webkitAudioContext)();
@@ -29,7 +66,8 @@ function ensureCtx() {
     master.gain.value = 0;
     master.connect(ctx.destination);
   }
-  if (ctx.state === "suspended") ctx.resume();
+  unlockSafari();
+  if (ctx.state !== "running") ctx.resume();
 }
 
 // Soft piano: a steady, flowing arpeggio over a looping four-chord progression
@@ -164,6 +202,7 @@ function stopSources() {
 
 export function stopAmbient() {
   if (!ctx) return;
+  if (silentEl) silentEl.pause();
   master.gain.setTargetAtTime(0, ctx.currentTime, 0.4);
   const t = setTimeout(stopSources, 1500);
   timers.push(t);
